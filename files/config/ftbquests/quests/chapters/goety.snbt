@@ -93,7 +93,7 @@
 			]
 			title: "Make Your Own"
 			x: 2.1d
-			y: -6.12d
+			y: -6.75d
 		}
 		{
 			dependencies: ["3010F6211793874C"]
@@ -134,7 +134,7 @@
 			]
 			title: "Oh, the Pointing Again."
 			x: 5.7d
-			y: -6.12d
+			y: -6.75d
 		}
 		{
 			dependencies: ["27F84E7BA962D983"]
@@ -174,7 +174,7 @@
 			]
 			title: "What is This, Thaumcraft?"
 			x: 7.55d
-			y: -6.12d
+			y: -6.75d
 		}
 		{
 			dependencies: ["347D0748B08A78F7"]
@@ -214,8 +214,8 @@
 				}
 			]
 			title: "This Vexes Me"
-			x: 9.3d
-			y: -6.12d
+			x: 9.4d
+			y: -6.75d
 		}
 		{
 			dependencies: ["5E411B3D9E7552F0"]
@@ -255,8 +255,8 @@
 				}
 			]
 			title: "That's a Spicy Meatball!"
-			x: 11.15d
-			y: -6.12d
+			x: 11.5d
+			y: -6.75d
 		}
 		{
 			dependencies: ["7035A6C1ED7AE155"]
@@ -296,8 +296,8 @@
 				}
 			]
 			title: "Ka-Chow!"
-			x: 13.25d
-			y: -6.12d
+			x: 13.6d
+			y: -6.75d
 		}
 		{
 			dependencies: ["5B13C4D9F48F487A"]
@@ -346,8 +346,8 @@
 				}
 			]
 			title: "Hyperfocus"
-			x: 15.35d
-			y: -6.12d
+			x: 15.7d
+			y: -6.75d
 		}
 		{
 			dependencies: ["5D24D999FA88CF7F"]
@@ -516,7 +516,7 @@
 			]
 			title: "Dark, Darker, yet Darker"
 			x: 7.55d
-			y: -2.62d
+			y: -5.0d
 		}
 		{
 			dependencies: ["583954876A2B003B"]
@@ -564,8 +564,8 @@
 				}
 			]
 			title: "Forged In Darkness"
-			x: 11.15d
-			y: -2.62d
+			x: 11.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4FC42D3BF529A242"]
@@ -604,8 +604,8 @@
 				}
 			]
 			title: "Look at Me, I'm the Evoker Now"
-			x: 15.35d
-			y: -2.62d
+			x: 15.7d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3278E341340CC6C1"]
@@ -647,8 +647,8 @@
 				}
 			]
 			title: "Really Late Healer"
-			x: 11.15d
-			y: 2.62d
+			x: 11.5d
+			y: 4.92d
 		}
 		{
 			dependencies: ["61C382F7A8F11D7D"]
@@ -687,8 +687,8 @@
 				}
 			]
 			title: "Night of the Living Dead"
-			x: 13.25d
-			y: 2.62d
+			x: 13.6d
+			y: 4.92d
 		}
 		{
 			dependencies: ["1AD3B57F6F879F2C"]
@@ -727,8 +727,8 @@
 				}
 			]
 			title: "A Skeleton Popped Out!"
-			x: 15.35d
-			y: 2.62d
+			x: 15.7d
+			y: 4.92d
 		}
 		{
 			dependencies: ["5E8C062B081C5516"]
@@ -767,8 +767,8 @@
 				}
 			]
 			title: "Peek-A-Boo"
-			x: 17.45d
-			y: 2.62d
+			x: 17.8d
+			y: 4.92d
 		}
 		{
 			dependencies: ["44B9E06E0C37219F"]
@@ -818,8 +818,8 @@
 				}
 			]
 			title: "The Great Necromancer"
-			x: 21.15d
-			y: 2.62d
+			x: 21.5d
+			y: 4.92d
 		}
 		{
 			dependencies: ["3D7E033416D6F960"]
@@ -859,7 +859,7 @@
 			]
 			title: "The Animated Series"
 			x: 7.55d
-			y: -0.88d
+			y: 1.5d
 		}
 		{
 			dependencies: ["106D18A965F37F03"]
@@ -898,8 +898,8 @@
 				}
 			]
 			title: "Gravedigger"
-			x: 9.3d
-			y: -0.88d
+			x: 9.4d
+			y: -0.25d
 		}
 		{
 			dependencies: ["4176BAF366F65E13"]
@@ -938,8 +938,8 @@
 				}
 			]
 			title: "Warforged"
-			x: 11.15d
-			y: -0.88d
+			x: 11.5d
+			y: -0.25d
 		}
 		{
 			dependencies: ["202C9B9253761699"]
@@ -986,8 +986,8 @@
 				}
 			]
 			title: "The Ultimate War Machine"
-			x: 13.25d
-			y: -0.88d
+			x: 13.6d
+			y: -0.25d
 		}
 		{
 			dependencies: ["11779AF94C7C1781"]
@@ -1027,8 +1027,8 @@
 				}
 			]
 			title: "Golemancy"
-			x: 15.35d
-			y: -0.88d
+			x: 15.7d
+			y: -0.25d
 		}
 		{
 			dependencies: ["68C1301DC34DB6AF"]
@@ -1070,8 +1070,8 @@
 				}
 			]
 			title: "Slice and Dice"
-			x: 13.25d
-			y: -4.38d
+			x: 13.6d
+			y: -3.25d
 		}
 		{
 			dependencies: ["242317636036B2F6"]
@@ -1121,8 +1121,8 @@
 				}
 			]
 			title: "Grim Reaper"
-			x: 17.45d
-			y: -4.38d
+			x: 17.8d
+			y: -3.25d
 		}
 		{
 			dependencies: ["7D4BBBADB72EAC8A"]
@@ -1164,8 +1164,8 @@
 				}
 			]
 			title: "Hammer Time!"
-			x: 19.3d
-			y: -4.38d
+			x: 19.65d
+			y: -3.25d
 		}
 		{
 			dependencies: ["717F32C5280CDB8E"]
@@ -1205,8 +1205,8 @@
 				}
 			]
 			title: "Midas Touch"
-			x: 21.15d
-			y: -4.38d
+			x: 21.5d
+			y: -3.25d
 		}
 		{
 			dependencies: ["20FB5247AF67EE98"]
@@ -1253,8 +1253,8 @@
 				}
 			]
 			title: "Power of the Storm"
-			x: 23.25d
-			y: -4.38d
+			x: 23.6d
+			y: -3.25d
 		}
 		{
 			dependencies: ["0E45BE0AF3F023B3"]
@@ -1293,8 +1293,8 @@
 				}
 			]
 			title: "Grandma's Secret Recipe"
-			x: 23.25d
-			y: 2.62d
+			x: 23.6d
+			y: 4.92d
 		}
 		{
 			dependencies: ["434A01483D902E54"]
@@ -1343,8 +1343,8 @@
 				}
 			]
 			title: "I am Beyond Strength"
-			x: 25.35d
-			y: 2.62d
+			x: 25.7d
+			y: 4.92d
 		}
 		{
 			dependencies: ["106D18A965F37F03"]
@@ -1384,8 +1384,8 @@
 				}
 			]
 			title: "The Cataclysm Arts"
-			x: 9.3d
-			y: 0.88d
+			x: 9.4d
+			y: 1.5d
 		}
 		{
 			dependencies: ["55AA57A5C9082AEC"]
@@ -1425,8 +1425,8 @@
 				}
 			]
 			title: "We Have Technology!"
-			x: 11.15d
-			y: 0.88d
+			x: 11.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["236A0C73956BE34F"]
@@ -1473,8 +1473,8 @@
 				}
 			]
 			title: "Playing with Firepower"
-			x: 13.25d
-			y: 0.88d
+			x: 13.6d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1FB6BDAD5676BD3E"]
@@ -1514,8 +1514,8 @@
 				}
 			]
 			title: "Long Live the Monarch!"
-			x: 15.35d
-			y: 0.88d
+			x: 15.7d
+			y: 1.5d
 		}
 		{
 			dependencies: ["51CA43E2BBA089C5"]
@@ -1555,8 +1555,8 @@
 				}
 			]
 			title: "The Shrimp that Fried Rice"
-			x: 17.45d
-			y: 0.88d
+			x: 17.8d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1608,8 +1608,8 @@
 				}
 			]
 			title: "&4&lLord of the Dead"
-			x: 34.75d
-			y: 2.62d
+			x: 35.1d
+			y: 4.75d
 		}
 		{
 			dependencies: ["0E45BE0AF3F023B3"]
@@ -1649,8 +1649,8 @@
 				}
 			]
 			title: "Spiderman"
-			x: 23.25d
-			y: 4.38d
+			x: 23.6d
+			y: 8.17d
 		}
 		{
 			dependencies: ["28F637A10841F4AB"]
@@ -1690,8 +1690,8 @@
 				}
 			]
 			title: "You once died for this"
-			x: 25.35d
-			y: 4.38d
+			x: 25.7d
+			y: 8.17d
 		}
 		{
 			dependencies: ["6032F28F04D0821E"]
@@ -1730,8 +1730,8 @@
 				}
 			]
 			title: "Divine Artifice"
-			x: 27.2d
-			y: 4.38d
+			x: 27.55d
+			y: 8.17d
 		}
 		{
 			dependencies: [
@@ -1776,8 +1776,8 @@
 				}
 			]
 			title: "Ingots of Divinity Forging."
-			x: 28.95d
-			y: 4.38d
+			x: 29.3d
+			y: 8.17d
 		}
 		{
 			dependencies: ["47C55CC8FC73A679"]
@@ -1827,8 +1827,8 @@
 				}
 			]
 			title: "Divine Soul Forging"
-			x: 30.8d
-			y: 4.38d
+			x: 31.15d
+			y: 8.17d
 		}
 		{
 			dependencies: ["0B1215CF6FDAF64A"]
@@ -1868,8 +1868,168 @@
 				}
 			]
 			title: "Spear of Longinus"
-			x: 32.65d
-			y: 4.38d
+			x: 33.0d
+			y: 8.17d
+		}
+		{
+			dependencies: ["3D7E033416D6F960"]
+			description: [
+				"&5GoetyIron&f brings Iron's Spells' mages under Goety's rule. At the Dark Altar a ritual turns a servant you already own into one of Iron's: a &eHeretic&f into a Pyromancer, a &eMaverick&f into a Cultist, a villager into a Priest, a piglin into an Alchemist, an Icy Spider into a Frost Giant Spider."
+				""
+				"Each one casts its own school's spells. Give it a scroll to teach it another spell of that school, and Iron's upgrade orbs to make it stronger. Look the rituals up in JEI."
+				""
+				"Iron's own Raise Dead, Summon Vex and Summon Polar Bear now raise Goety servants: they follow Goety's orders, and still fade when the spell's time runs out."
+			]
+			id: "01A09DA549ACDA17"
+			rewards: [
+				{
+					id: "6FED098395BC7679"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "200373AE96A1BFA2"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "5E80DEFF4D7139CD"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "Servants of Another School"
+			x: 7.55d
+			y: -1.75d
+		}
+		{
+			dependencies: ["01A09DA549ACDA17"]
+			description: ["A Wicked Bone Ring bathed in four Blood Vials. Undead you summon while wearing it may carry a Sacrificial Mark, for Iron's Sacrifice spell to spend."]
+			id: "3F8694EF8F50A608"
+			rewards: [
+				{
+					id: "0F384C02660B0B87"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "5DACD1DA150D68D2"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "07E79303FF516AE9"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1CE08E34988BBDC3"
+					item: "goetyiron:hemolytic_ring"
+					type: "item"
+				}
+			]
+			title: "The Hemolytic Ring"
+			x: 9.4d
+			y: -1.75d
+		}
+		{
+			dependencies: ["434A01483D902E54"]
+			description: ["A focus that raises Iron's Necromancers to fight for you. It needs the forbidden research, and an Osseous Focus to start from."]
+			id: "07D17C90E25866DD"
+			rewards: [
+				{
+					id: "2794B191EBA180E9"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "1AA192BF0F3D4B28"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "5AED99C0BC717FFD"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0120A5F93E91B492"
+					item: "goetyiron:tarnished_focus"
+					type: "item"
+				}
+			]
+			title: "The Tarnished Focus"
+			x: 25.7d
+			y: 6.67d
+		}
+		{
+			dependencies: ["106D18A965F37F03"]
+			description: [
+				"Made from a Keeper's Flamberge, out of the Citadel, at the Dark Altar with an Animation Core: it calls an Ancient Knight to your side."
+				""
+				"The bravest go further. An Ancient Knight servant can become the &6First Flamebearer&f, and a Necromancer servant the &4Dead King&f, in rituals that cost a Tyros-tier hoard and a Necronomicon. You may keep one Flamebearer and two Kings."
+			]
+			id: "5E653B68CED274E5"
+			rewards: [
+				{
+					id: "078561BA5D1608EC"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "03816889D7CD5F27"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "399556846894674C"
+					table_id: 8945662656232876226L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s magic 100"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "07AF0D3E40D78747"
+					silent: true
+					title: "+100 Magic experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6D62C4CB5BE44584"
+					item: "goetyiron:fiery_focus"
+					type: "item"
+				}
+			]
+			title: "The Fiery Focus"
+			x: 9.4d
+			y: 3.25d
 		}
 		{
 			dependencies: ["3D7E033416D6F960"]
@@ -1908,7 +2068,7 @@
 			]
 			title: "Ectoplasm"
 			x: 7.55d
-			y: 2.62d
+			y: 4.92d
 		}
 		{
 			dependencies: ["4528E38EB17AECF6"]
@@ -1945,8 +2105,8 @@
 				}
 			]
 			title: "Occult Fabric"
-			x: 9.3d
-			y: 2.62d
+			x: 9.4d
+			y: 4.92d
 		}
 		{
 			dependencies: ["2610FEE854BCF126"]
@@ -1984,7 +2144,7 @@
 			]
 			title: "Magic Fabric"
 			x: 3.85d
-			y: -6.12d
+			y: -6.75d
 		}
 		{
 			dependencies: ["2F363602A375DF8F"]
@@ -2021,8 +2181,8 @@
 				}
 			]
 			title: "Dark Fabric"
-			x: 13.25d
-			y: -2.62d
+			x: 13.6d
+			y: -5.0d
 		}
 		{
 			dependencies: ["18CDDAC980FF86E6"]
@@ -2059,8 +2219,8 @@
 				}
 			]
 			title: "Spirit Fabric"
-			x: 9.3d
-			y: -2.62d
+			x: 9.4d
+			y: -5.0d
 		}
 		{
 			dependencies: ["18CDDAC980FF86E6"]
@@ -2097,8 +2257,8 @@
 				}
 			]
 			title: "Pale Steel"
-			x: 9.3d
-			y: -4.38d
+			x: 9.4d
+			y: -3.25d
 		}
 		{
 			dependencies: ["46908F6258E9112E"]
@@ -2134,8 +2294,8 @@
 				}
 			]
 			title: "A Savage Tooth"
-			x: 11.15d
-			y: -4.38d
+			x: 11.5d
+			y: -3.25d
 		}
 		{
 			dependencies: ["1C5C5C950E7342DD"]
@@ -2171,8 +2331,8 @@
 				}
 			]
 			title: "Unholy Blood"
-			x: 15.35d
-			y: -4.38d
+			x: 15.7d
+			y: -3.25d
 		}
 		{
 			dependencies: ["7C900D0D156F8C37"]
@@ -2209,8 +2369,8 @@
 				}
 			]
 			title: "A Forbidden Piece"
-			x: 19.3d
-			y: 2.62d
+			x: 19.65d
+			y: 4.92d
 		}
 	]
 	subtitle: ["Necromancy, foci and the souls that power them"]

@@ -1,6 +1,6 @@
 {
  "pack": "Eldermoor [RPG]",
- "version": "1.7.7",
+ "version": "1.7.8",
  "forge": "47.4.28",
  "minecraft": "1.20.1",
  "files_base": "https://raw.githubusercontent.com/Cthede11/eldermoor/main/files/",
@@ -47,6 +47,7 @@
   "JadeAddons-1.20.1-Forge-5.3.1.jar",
   "Kiwi-1.20.1-Forge-11.8.29.jar",
   "L_Enders_Cataclysm-2.63.jar",
+  "L_Enders_Cataclysm-3.16.jar",
   "MineColonies_Compatibility-1.20.1-2.70.jar",
   "MineColonies_Tweaks-1.20.1-2.59.jar",
   "NaturesCompass-1.20.1-1.11.2-forge.jar",
@@ -80,6 +81,7 @@
   "blessfulled-0.5.jar",
   "blockui-1.20.1-1.0.190-snapshot.jar",
   "born_in_chaos_[Forge]1.20.1_1.6.3.jar",
+  "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
   "cataclysmiccombat-1.4.jar",
   "cc-tweaked-1.20.1-forge-1.115.1.jar",
   "champions-forge-1.20.1-2.1.11.0.jar",
@@ -116,6 +118,7 @@
   "fzzy_config-0.6.8+1.20.1+forge.jar",
   "geckolib-forge-1.20.1-4.7.1.2.jar",
   "goblintraders-forge-1.20.1-1.9.3.jar",
+  "goety_cataclysm-1.20-1.6.4.jar",
   "great_scrollable_tooltips-15.3.2+forge.jar",
   "guardvillagers-1.20.1-1.6.10.jar",
   "healingcampfire-1.20.1-6.2.jar",
@@ -134,6 +137,7 @@
   "l2library-2.5.1.jar",
   "legendarycreatures-1.20.1-1.0.15.jar",
   "letmedespawn-1.20.x-forge-1.5.0.jar",
+  "lionfishapi-2.4-Fix.jar",
   "lithostitched-forge-1.20.1-1.4.4.jar",
   "littlelogistics-mc1.20.1-v1.20.1.1.jar",
   "loot_journal-forge-1.20.1-4.0.2.jar",
@@ -855,6 +859,11 @@
    "size": 824
   },
   {
+   "path": "config/ars_nouveau-client.toml",
+   "sha1": "c27f62b8baabd6404337d7f836e820ab341a5419",
+   "size": 32
+  },
+  {
    "path": "config/artifacts/client.json5",
    "sha1": "bef425caaadc687e5631e449d8ed04cbde91b811",
    "size": 551
@@ -951,7 +960,7 @@
   },
   {
    "path": "config/bcc-common.toml",
-   "sha1": "37ead6b767f3076a6d70f62e268ad0b73d0ba4a5",
+   "sha1": "95534bc3cceb77b4621e75655b6372d0a238f66a",
    "size": 351
   },
   {
@@ -1133,6 +1142,11 @@
    "path": "config/carryon-common.toml",
    "sha1": "95ab3c6c308c56a23fbb7eced763a64c8afd6849",
    "size": 7281
+  },
+  {
+   "path": "config/cataclysm-common.toml",
+   "sha1": "a4ab31eb933d6e6b1176031ca4fbd81eebe2faff",
+   "size": 25356
   },
   {
    "path": "config/cataclysm.toml",
@@ -1553,6 +1567,11 @@
    "path": "config/embeddium-options.json",
    "sha1": "b79bfc32f7dcf0cf66a89fde0f6040becb90a631",
    "size": 846
+  },
+  {
+   "path": "config/emi.css",
+   "sha1": "45a676140d9500f0e2d599a8b310a179eb3f7b8d",
+   "size": 50
   },
   {
    "path": "config/enchdesc.json",
@@ -2011,8 +2030,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/goety.snbt",
-   "sha1": "3a9c3d4d5978dc0904720122ac3080d5d29211b9",
-   "size": 47452
+   "sha1": "7c9871bae66a3554b4e1019fbde348b6f4c113a7",
+   "size": 51472
   },
   {
    "path": "config/ftbquests/quests/chapters/grudges.snbt",
@@ -2841,8 +2860,8 @@
   },
   {
    "path": "config/mastery-common.toml",
-   "sha1": "ddb346b816e06b4011f7b02b5c04423ab4e74e67",
-   "size": 801
+   "sha1": "dd5f2d9667981ce9b399bdd4f27d240107e58e74",
+   "size": 820
   },
   {
    "path": "config/Mekanism/additions.toml",
@@ -3053,6 +3072,11 @@
    "path": "config/Obscuria/obscure-tooltips-client.toml",
    "sha1": "0463337d8d017341363373ba8b0a9a6a799ff082",
    "size": 72
+  },
+  {
+   "path": "config/Obscuria/obscure_tooltips-client.toml",
+   "sha1": "1e71d25fb513dc41fb8a346dd37d93cb1b72ff64",
+   "size": 5242
   },
   {
    "path": "config/oculus.properties",
@@ -3583,6 +3607,21 @@
    "path": "config/paxi/datapacks/eldermoor_sparse/data/butcher/worldgen/structure_set/saltformationsmall.json",
    "sha1": "e59dd3c59a31b8292dc248ac1ddb2641c73a6ad6",
    "size": 242
+  },
+  {
+   "path": "config/paxi/datapacks/eldermoor_sparse/data/cataclysm/worldgen/structure_set/abandoned_structures.json",
+   "sha1": "3ea1ffb364f65da9e04dc872723a748db60c52d2",
+   "size": 543
+  },
+  {
+   "path": "config/paxi/datapacks/eldermoor_sparse/data/cataclysm/worldgen/structure_set/amethyst_nest.json",
+   "sha1": "f320fcc97f03dd7c6a742bb3368901dafc60e58b",
+   "size": 237
+  },
+  {
+   "path": "config/paxi/datapacks/eldermoor_sparse/data/cataclysm/worldgen/structure_set/desert_structures.json",
+   "sha1": "972c695312c849d006abcc6ee7cff4ec0eef5a4c",
+   "size": 457
   },
   {
    "path": "config/paxi/datapacks/eldermoor_sparse/data/dungeoncrawl/worldgen/structure_set/dungeons.json",
@@ -7780,6 +7819,11 @@
    "size": 5796
   },
   {
+   "path": "kubejs/server_scripts/eldermoor_goetyiron.js",
+   "sha1": "16e216e59ad4a93461d43c5047c9a13dac8ada1b",
+   "size": 188
+  },
+  {
    "path": "kubejs/server_scripts/eldermoor_login_guard.js",
    "sha1": "7a62a8923e9c4b565b7c44d56c8b884309664200",
    "size": 2846
@@ -8231,10 +8275,10 @@
    "asset": "v1.7.1/9999714ca3dd2f2401f0396ca44f3b27c3784c4f.jar"
   },
   {
-   "path": "mods/cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
-   "sha1": "57fbb161849fca19aa12632944b01ce12760c4c4",
-   "size": 1266452,
-   "asset": "v1.7.1/57fbb161849fca19aa12632944b01ce12760c4c4.jar"
+   "path": "mods/cataclysm_spellbooks-1.2.9-1.20.1-all-cata331.jar",
+   "sha1": "711dff980751c8338fdfbe612b74ab1087e2e495",
+   "size": 1266745,
+   "asset": "v1.7.8/711dff980751c8338fdfbe612b74ab1087e2e495.jar"
   },
   {
    "path": "mods/cataclysm_tools-2.0.0-forge-1.20.1.jar",
@@ -8639,10 +8683,10 @@
    "asset": "v1.7.1/323054485b7d511da2dfa7db71276f44794d1d24.jar"
   },
   {
-   "path": "mods/eldermoor_tweaks-1.0.4.jar",
-   "sha1": "f5f8ee8840a23adea88e02c503ff6940b6a9b9d0",
-   "size": 12930,
-   "asset": "v1.7.7/f5f8ee8840a23adea88e02c503ff6940b6a9b9d0.jar"
+   "path": "mods/eldermoor_tweaks-1.0.5.jar",
+   "sha1": "72fdc79a34f48f535ff889213bb86d61798325f6",
+   "size": 14616,
+   "asset": "v1.7.8/72fdc79a34f48f535ff889213bb86d61798325f6.jar"
   },
   {
    "path": "mods/elenaidodge2-1.1.jar",
@@ -8963,10 +9007,16 @@
    "asset": "v1.7.1/66c32ec52d06a64342f7ac09afe5b454b8db87af.jar"
   },
   {
-   "path": "mods/goety_cataclysm-1.20-1.6.4.jar",
-   "sha1": "5a88b59ea721c8e2852643db6c136f7cfec29942",
-   "size": 1701707,
-   "asset": "v1.7.1/5a88b59ea721c8e2852643db6c136f7cfec29942.jar"
+   "path": "mods/goety_cataclysm-1.20-1.9.3.jar",
+   "sha1": "734f489ec61bc44c9c236d98af33341794a6a2e1",
+   "size": 1836414,
+   "asset": "v1.7.8/734f489ec61bc44c9c236d98af33341794a6a2e1.jar"
+  },
+  {
+   "path": "mods/GoetyIron-1.20.1-Forge-2.2.jar",
+   "sha1": "eac77cedf4a9f79295ac790c4726f34a39882efe",
+   "size": 500929,
+   "asset": "v1.7.8/eac77cedf4a9f79295ac790c4726f34a39882efe.jar"
   },
   {
    "path": "mods/GoetyRevelation-2.3.6.jar",
@@ -9257,10 +9307,10 @@
    "asset": "v1.7.1/c22a1c4d47de71b840bbbbff2417360cacfc99d3.jar"
   },
   {
-   "path": "mods/L_Enders_Cataclysm-3.16.jar",
-   "sha1": "25d84c486a817ba54362ea1f4b82b6d3802cc074",
-   "size": 127993805,
-   "asset": "v1.7.1/25d84c486a817ba54362ea1f4b82b6d3802cc074.jar"
+   "path": "mods/L_Enders_Cataclysm-3.31.jar",
+   "sha1": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
+   "size": 73916104,
+   "asset": "v1.7.8/4f1165cb39521292e826b471b4808bb89f0f4f3f.jar"
   },
   {
    "path": "mods/legendarycreatures-1.20.1-1.1.4.0.jar",
@@ -9287,10 +9337,10 @@
    "asset": "v1.7.1/29f240c16ff1a1bc574d69162d379cc1c881e1ab.jar"
   },
   {
-   "path": "mods/lionfishapi-2.4-Fix.jar",
-   "sha1": "b198f38fb27dfc6db490b496d56aa1622d5a5b87",
-   "size": 162767,
-   "asset": "v1.7.1/b198f38fb27dfc6db490b496d56aa1622d5a5b87.jar"
+   "path": "mods/lionfishapi-3.0.jar",
+   "sha1": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
+   "size": 101931,
+   "asset": "v1.7.8/79d0404f87fa066480b18c844c1e0b1c5f5475f9.jar"
   },
   {
    "path": "mods/lithostitched-forge-1.20.1-1.4.12.jar",
@@ -9371,10 +9421,10 @@
    "asset": "v1.7.1/602bcad5fcb9f7a49c57f897cf4abe28bc8261d7.jar"
   },
   {
-   "path": "mods/mastery-1.1.4.jar",
-   "sha1": "ae189fad4551148643bde7dc4ede2af6b2b1d94a",
-   "size": 358529,
-   "asset": "v1.7.7/ae189fad4551148643bde7dc4ede2af6b2b1d94a.jar"
+   "path": "mods/mastery-1.1.5.jar",
+   "sha1": "b97d85d3f83ce37f92819ffc0ea8748aa4268515",
+   "size": 369739,
+   "asset": "v1.7.8/b97d85d3f83ce37f92819ffc0ea8748aa4268515.jar"
   },
   {
    "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
@@ -10529,8 +10579,8 @@
   },
   {
    "path": "resourcepacks/Eldermoor Lite Textures.zip",
-   "sha1": "d3dd4a18b5b379c5bb325453c71af7a9e37864dc",
-   "size": 13273639
+   "sha1": "a8ad8346c070b491f4c0cae4e9ab76c0085fe0cb",
+   "size": 13286625
   },
   {
    "path": "resourcepacks/EmbellishedStone-1.20.1-1.0.0.zip",
