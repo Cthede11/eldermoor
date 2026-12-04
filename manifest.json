@@ -1,6 +1,6 @@
 {
  "pack": "Eldermoor [RPG]",
- "version": "1.7.8",
+ "version": "1.7.9",
  "forge": "47.4.28",
  "minecraft": "1.20.1",
  "files_base": "https://raw.githubusercontent.com/Cthede11/eldermoor/main/files/",
@@ -960,7 +960,7 @@
   },
   {
    "path": "config/bcc-common.toml",
-   "sha1": "95534bc3cceb77b4621e75655b6372d0a238f66a",
+   "sha1": "e2fc3b35ec3540f31d385716903069c34b964c42",
    "size": 351
   },
   {
@@ -2447,6 +2447,11 @@
    "path": "config/immersive_paintings.json",
    "sha1": "3fda63d6a6fe8e4eafe9872c58fa8695283e3986",
    "size": 584
+  },
+  {
+   "path": "config/immersiveengineering-client.toml",
+   "sha1": "72360ef22492827ebc2bf6b5e711b600189eee56",
+   "size": 18
   },
   {
    "path": "config/immersivelanterns-client.toml",
@@ -9235,6 +9240,18 @@
    "asset": "v1.7.1/77928d15d797663846cba44de8f79e4e4c5fdbb7.jar"
   },
   {
+   "path": "mods/jeimultiblocks-1.20.1-1.0.6.jar",
+   "sha1": "e1aea2a60db221bbf2c2dc476b8969501186f48a",
+   "size": 15818,
+   "asset": "v1.7.9/e1aea2a60db221bbf2c2dc476b8969501186f48a.jar"
+  },
+  {
+   "path": "mods/JustEnoughMekanismMultiblocks-1.20.1-4.25.jar",
+   "sha1": "d2eb443739af3a481180b0d825f055640ef3bb76",
+   "size": 214822,
+   "asset": "v1.7.9/d2eb443739af3a481180b0d825f055640ef3bb76.jar"
+  },
+  {
    "path": "mods/JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
    "sha1": "19dc0c1f9f0a97fae7037f271651300b6850fb92",
    "size": 24607,
@@ -9421,10 +9438,10 @@
    "asset": "v1.7.1/602bcad5fcb9f7a49c57f897cf4abe28bc8261d7.jar"
   },
   {
-   "path": "mods/mastery-1.1.5.jar",
-   "sha1": "b97d85d3f83ce37f92819ffc0ea8748aa4268515",
-   "size": 369739,
-   "asset": "v1.7.8/b97d85d3f83ce37f92819ffc0ea8748aa4268515.jar"
+   "path": "mods/mastery-1.1.6.jar",
+   "sha1": "1f091e98de6a59d368a4d850e29fa09f074cca50",
+   "size": 393110,
+   "asset": "v1.7.9/1f091e98de6a59d368a4d850e29fa09f074cca50.jar"
   },
   {
    "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
@@ -10579,7 +10596,7 @@
   },
   {
    "path": "resourcepacks/Eldermoor Lite Textures.zip",
-   "sha1": "a8ad8346c070b491f4c0cae4e9ab76c0085fe0cb",
+   "sha1": "1cf645aa8f68bf2eb916ffc537911bd08ad04991",
    "size": 13286625
   },
   {

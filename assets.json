@@ -289,6 +289,11 @@
   "name": "lootr-forge-1.20-0.7.35.94.jar",
   "uploaded": true
  },
+ "1f091e98de6a59d368a4d850e29fa09f074cca50": {
+  "asset": "v1.7.9/1f091e98de6a59d368a4d850e29fa09f074cca50.jar",
+  "name": "mastery-1.1.6.jar",
+  "uploaded": true
+ },
  "1fc108ebf5f9fe34cf0366c7b71adf230400a74c": {
   "asset": "v1.7.1/1fc108ebf5f9fe34cf0366c7b71adf230400a74c.jar",
   "name": "multipiston-1.20-1.2.43-RELEASE.jar",
@@ -1904,6 +1909,11 @@
   "name": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
   "uploaded": true
  },
+ "d2eb443739af3a481180b0d825f055640ef3bb76": {
+  "asset": "v1.7.9/d2eb443739af3a481180b0d825f055640ef3bb76.jar",
+  "name": "JustEnoughMekanismMultiblocks-1.20.1-4.25.jar",
+  "uploaded": true
+ },
  "d376debf1f96f37dbedf56919baeb7da2dcef9ab": {
   "asset": "v1.7.1/d376debf1f96f37dbedf56919baeb7da2dcef9ab.jar",
   "name": "watut-forge-1.20.1-1.2.3.jar",
@@ -2007,6 +2017,11 @@
  "e17ebc9be0b3f0646f2de10563b72827442cc866": {
   "asset": "v1.7.1/e17ebc9be0b3f0646f2de10563b72827442cc866.jar",
   "name": "Dungeon Crawl-1.20.1-2.3.15.jar",
+  "uploaded": true
+ },
+ "e1aea2a60db221bbf2c2dc476b8969501186f48a": {
+  "asset": "v1.7.9/e1aea2a60db221bbf2c2dc476b8969501186f48a.jar",
+  "name": "jeimultiblocks-1.20.1-1.0.6.jar",
   "uploaded": true
  },
  "e2167a2e3e016cfb65a130d31c47cddcb765bd14": {
