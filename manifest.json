@@ -1,6 +1,6 @@
 {
  "pack": "Eldermoor [RPG]",
- "version": "1.8.0",
+ "version": "1.8.1",
  "forge": "47.4.28",
  "minecraft": "1.20.1",
  "files_base": "https://raw.githubusercontent.com/Cthede11/eldermoor/main/files/",
@@ -233,6 +233,11 @@
    "path": "config/aether/sun_altar_whitelist.json",
    "sha1": "97d170e1550eee4afc0af065b78cda302a97674c",
    "size": 2
+  },
+  {
+   "path": "config/aether_redux_client.toml",
+   "sha1": "625facfcaf18394d660f18e5382da9ae69e04fdf",
+   "size": 150
   },
   {
    "path": "config/aiimprovements-common.toml",
@@ -961,7 +966,7 @@
   },
   {
    "path": "config/bcc-common.toml",
-   "sha1": "807050c3e7f160c36992bc5352a351c07e459978",
+   "sha1": "a6d899b274645e89c08d93e1e2115a9b00e5f982",
    "size": 351
   },
   {
@@ -1321,8 +1326,8 @@
   },
   {
    "path": "config/cumulus_menus-client.toml",
-   "sha1": "c7b1516f468603c3c8b9fd4e630e2e7ee25a6b43",
-   "size": 313
+   "sha1": "07c14e116619e0ed75fb14b4bfe476e7e7ec0575",
+   "size": 413
   },
   {
    "path": "config/cupboard.json",
@@ -8838,10 +8843,10 @@
    "asset": "v1.7.1/323054485b7d511da2dfa7db71276f44794d1d24.jar"
   },
   {
-   "path": "mods/eldermoor_tweaks-1.0.11.jar",
-   "sha1": "becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5",
-   "size": 55699,
-   "asset": "v1.8.0/becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5.jar"
+   "path": "mods/eldermoor_tweaks-1.0.12.jar",
+   "sha1": "a00b372140d1d9ccfea46b751d9899b0cb5fc98d",
+   "size": 57467,
+   "asset": "v1.8.1/a00b372140d1d9ccfea46b751d9899b0cb5fc98d.jar"
   },
   {
    "path": "mods/elenaidodge2-1.1.jar",
@@ -10770,7 +10775,7 @@
   },
   {
    "path": "resourcepacks/Eldermoor Lite Textures.zip",
-   "sha1": "0446a373019f40d92842992cd749d1f14194b5b5",
+   "sha1": "8ba6db1925f9c215ea15f48e644dbff13a833a5d",
    "size": 13994509
   },
   {
