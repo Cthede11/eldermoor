@@ -15,6 +15,8 @@
 				"Little Logistics moves cargo the scenic way: &etugboats&f towing chains of barges along routes you draw, and &elocomotives&f pulling cars on ordinary rails."
 				""
 				"Perfect between a mine and a colony Warehouse, or a far-off outpost and home. The &eTug&f burns coal or charcoal."
+				""
+				"&7This chapter was opened by &fDeep Water&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "075ABA84641DA882"

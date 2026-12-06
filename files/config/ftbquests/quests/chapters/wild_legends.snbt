@@ -16,6 +16,8 @@
 				"the Sun's Blessing, the Earthrend Gauntlet, a Frostmaw's crystal."
 				""
 				"Nothing here is required. The Nether and End rows open when you have been there in the Acts."
+				""
+				"&7This chapter was opened by &fA Hero Stands&7 in &fAct I - Rites of Passage&7."
 			]
 			hide_until_deps_complete: true
 			id: "1A275F60D5BCEC45"
@@ -1089,10 +1091,7 @@
 		}
 		{
 			dependencies: ["1A275F60D5BCEC45"]
-			description: [
-				"&7Generates in: &fDark Forest, Taiga, Old Growth Spruce Taiga"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Many Ribs&7 (an ender pearl ringed by four dripstone blocks) leads you to the nearest one."]
 			id: "4B3DBF676CCBA825"
 			rewards: [
 				{
@@ -1116,7 +1115,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "locate the Ancient Stronghold"
+			subtitle: "Locate the Ancient Stronghold"
 			tasks: [
 				{
 					advancement: "legendary_monsters:locate_ancient_stronghold"
@@ -1133,6 +1132,7 @@
 		}
 		{
 			dependencies: ["4B3DBF676CCBA825"]
+			description: ["Lives in the Ancient Stronghold. Drops an &eAncient Spike&f, half of the Spiky Shield."]
 			id: "4C9387D29C53A849"
 			rewards: [
 				{
@@ -1179,6 +1179,7 @@
 		}
 		{
 			dependencies: ["4C9387D29C53A849"]
+			description: ["Hides in the Ancient Stronghold until you are close. Drops a &eChiseled Ancient Dripstone Shard&f, the other half of the Spiky Shield."]
 			id: "6876A76B9D1CCFB6"
 			rewards: [
 				{
@@ -1225,6 +1226,7 @@
 		}
 		{
 			dependencies: ["6876A76B9D1CCFB6"]
+			description: ["The keeper of the Ancient Stronghold. Drops the &eAnchor Handle&f: the Monstrous Anchor, and Molten Metal Ingots."]
 			id: "7B5FD33E6A282E90"
 			rewards: [
 				{
@@ -1273,10 +1275,7 @@
 		}
 		{
 			dependencies: ["1A275F60D5BCEC45"]
-			description: [
-				"&7Generates in: &fDesert"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Sandstorm&7 (an ender pearl ringed by four sandstone) leads you to the nearest one."]
 			id: "5889F254FA53D4A1"
 			rewards: [
 				{
@@ -1317,6 +1316,7 @@
 		}
 		{
 			dependencies: ["5889F254FA53D4A1"]
+			description: ["Roams deserts in small groups and throws explosives. Drops &eAncient Sandstone Shards&f."]
 			id: "793B01E20C7B6B57"
 			rewards: [
 				{
@@ -1363,6 +1363,7 @@
 		}
 		{
 			dependencies: ["793B01E20C7B6B57"]
+			description: ["Wakes inside the Ruined Pyramid. Drops the &eCrystal of Sandstorm&f: with the Bomber's shards, the Sand Cannon and the Blastproof Helmet."]
 			id: "4A83A5E02408B944"
 			rewards: [
 				{
@@ -1409,10 +1410,7 @@
 		}
 		{
 			dependencies: ["4A83A5E02408B944"]
-			description: [
-				"&7Generates in: &fSnowy Plains, Snowy Taiga, Ice Spikes"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Frost&7 (an ender pearl ringed by four snowballs) leads you to the nearest one."]
 			id: "1E5595B2A4CE7E77"
 			rewards: [
 				{
@@ -1453,6 +1451,7 @@
 		}
 		{
 			dependencies: ["1E5595B2A4CE7E77"]
+			description: ["Sleeps in the Frostbitten Temple. Drops a &eFrozen Rune&f: the Frostbitten Shield and The Great Frost."]
 			id: "201CAB4911812C1D"
 			rewards: [
 				{
@@ -1499,10 +1498,7 @@
 		}
 		{
 			dependencies: ["201CAB4911812C1D"]
-			description: [
-				"&7Generates in: &fSparse Jungle, Jungle"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Moss&7 (an ender pearl ringed by four moss blocks) leads you to the nearest one."]
 			id: "0363E44301A7A505"
 			rewards: [
 				{
@@ -1526,7 +1522,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "locate the Mossy Temple"
+			subtitle: "Locate the Mossy Temple"
 			tasks: [
 				{
 					advancement: "legendary_monsters:locate_mossy_temple"
@@ -1543,6 +1539,7 @@
 		}
 		{
 			dependencies: ["0363E44301A7A505"]
+			description: ["Guards the Mossy Temple. Drops a &eNature Crystal&f: the Mossy Hammer and Mossy Chestplate."]
 			id: "09A57E7F27C34920"
 			rewards: [
 				{
@@ -1989,10 +1986,8 @@
 				"1A275F60D5BCEC45"
 				"7EAF536D08FA272B"
 			]
-			description: [
-				"&7Generates in: &fSoul Sand Valley, Nether Wastes"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Soul&7 (an ender pearl ringed by four soul sand) leads you to the nearest one."]
+			hide_until_deps_visible: true
 			id: "7D63F89299208A4B"
 			rewards: [
 				{
@@ -2016,7 +2011,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "locate the soul fortress remains"
+			subtitle: "Locate the soul fortress remains"
 			tasks: [
 				{
 					advancement: "legendary_monsters:locate_soul_fortress_remains"
@@ -2033,6 +2028,7 @@
 		}
 		{
 			dependencies: ["7D63F89299208A4B"]
+			description: ["Waits in the Soul Fortress remains. Drops &eWithered Bones&f: the Withered Scythe and Withered Ribcage."]
 			id: "4FD75A2A9B207190"
 			rewards: [
 				{
@@ -2081,10 +2077,7 @@
 		}
 		{
 			dependencies: ["4FD75A2A9B207190"]
-			description: [
-				"&7Generates in: &fSoul Sand Valley"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Bones&7 (an ender pearl ringed by four bones) leads you to the nearest one."]
 			id: "362AA17757958C99"
 			rewards: [
 				{
@@ -2108,7 +2101,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "locate the skeletosaurus nest"
+			subtitle: "Locate the skeletosaurus nest"
 			tasks: [
 				{
 					advancement: "legendary_monsters:locate_skeletosaurus_nest"
@@ -2125,6 +2118,7 @@
 		}
 		{
 			dependencies: ["362AA17757958C99"]
+			description: ["Nests in Soul Sand Valleys, and now and then roams them. Drops &eDinosaur Bones&f: a bone club, a bone shield, and a Skeletosaurus egg of your own."]
 			id: "27D26761D48CCD71"
 			rewards: [
 				{
@@ -2171,10 +2165,7 @@
 		}
 		{
 			dependencies: ["27D26761D48CCD71"]
-			description: [
-				"&7Generates in: &fNether Wastes"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Magma&7 (an ender pearl ringed by four magma blocks) leads you to the nearest one."]
 			id: "5BA2DAF57D49BC6E"
 			rewards: [
 				{
@@ -2215,6 +2206,7 @@
 		}
 		{
 			dependencies: ["5BA2DAF57D49BC6E"]
+			description: ["Lives in its nest in the Nether Wastes. Drops its &eSkin&f: the Fiery Jaw and Fiery Boots."]
 			id: "4B0CE8BB05D3CEAF"
 			rewards: [
 				{
@@ -2261,6 +2253,7 @@
 		}
 		{
 			dependencies: ["4B0CE8BB05D3CEAF"]
+			description: ["Has its nest in a Warped Forest; it teleports as it fights. Drops &eWarped Mushroom Cap Parts&f: the Entity Warper."]
 			id: "1ED8789C551A4896"
 			rewards: [
 				{
@@ -2310,10 +2303,8 @@
 				"1A275F60D5BCEC45"
 				"70B999AC8A2D279B"
 			]
-			description: [
-				"&7Generates in: &fEnd Highlands, End Midlands"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Shulker&7 (an ender pearl ringed by four end stone) leads you to the nearest one."]
+			hide_until_deps_visible: true
 			id: "0D0E5C1D8C4920EB"
 			rewards: [
 				{
@@ -2354,6 +2345,7 @@
 		}
 		{
 			dependencies: ["0D0E5C1D8C4920EB"]
+			description: ["It is the treasure at the top of the Shulker Tower. Drops a &eLarge Shulker Shell&f: the Shulker Helmet and Shulker Shield."]
 			id: "522DEB456324A499"
 			rewards: [
 				{
@@ -2400,10 +2392,7 @@
 		}
 		{
 			dependencies: ["522DEB456324A499"]
-			description: [
-				"&7Generates in: &fEnd Highlands, End Midlands"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Chorus&7 (an ender pearl ringed by four chorus fruit) leads you to the nearest one."]
 			id: "3DB7FD4F6773A791"
 			rewards: [
 				{
@@ -2444,6 +2433,7 @@
 		}
 		{
 			dependencies: ["3DB7FD4F6773A791"]
+			description: ["Stands in the Ancient Tower remains in the outer End. Drops a &eChorus Crystal&f."]
 			id: "622126A12AB407F8"
 			rewards: [
 				{
@@ -2492,6 +2482,7 @@
 		}
 		{
 			dependencies: ["622126A12AB407F8"]
+			description: ["Roams the outer End islands. Drops &eInfected Chorus Fruit&f: with the Endersent's crystal, the Chorus Blade, Cannon and Mask."]
 			id: "066936A767D2FAC7"
 			rewards: [
 				{
@@ -2778,6 +2769,7 @@
 				"7EAF536D08FA272B"
 			]
 			description: ["An arena in the Nether, behind a locked door. Its guards carry the key."]
+			hide_until_deps_visible: true
 			id: "282B0819E4624B37"
 			rewards: [
 				{

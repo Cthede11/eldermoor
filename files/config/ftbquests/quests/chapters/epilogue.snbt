@@ -7,7 +7,14 @@
 	id: "26AD6FAAE3B72567"
 	images: [ ]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6950BB19D372AECC"
+			linked_quest: "189F03AC93B421FF"
+			x: 5.95d
+			y: -1.75d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["44D1B6D776155BA9"]
@@ -17,6 +24,8 @@
 				"The scroll in this reward summons the &5Dark Doppelganger&f: a copy of you that hits as hard as you do."
 				""
 				"Choose your ground. Bring friends."
+				""
+				"&7This chapter was opened by &fImmortal No Longer&7 in &fAct III - Trial of the Immortals&7."
 			]
 			hide_until_deps_complete: true
 			id: "737F84F1AF5C1376"
@@ -60,6 +69,8 @@
 				"Something past the mirror noticed. &5Act IV&f has been added to your book."
 				""
 				"&4Its death raises the world to Legend, the fourth and last stage."
+				""
+				"&7Also counts towards &fLegend&7 (A Harder World)."
 			]
 			id: "2CE1981212E382B1"
 			rewards: [

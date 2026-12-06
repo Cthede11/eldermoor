@@ -17,6 +17,8 @@
 				"It goes in three tiers: &bWyvern&f, &6Draconic&f (needs the Ender Dragon's heart) and &cChaotic&f (needs the Chaos Guardian, Act IV)."
 				""
 				"Its armour does not block damage the usual way: a shield of energy soaks it all up until the shield runs dry. Keep it charged."
+				""
+				"&7This chapter was opened by &fDraconium&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "1C1B485D735A4F2A"

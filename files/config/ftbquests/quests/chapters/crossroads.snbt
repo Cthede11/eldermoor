@@ -7,7 +7,68 @@
 	id: "26640B78CEE4D312"
 	images: [ ]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4D45E897826F046A"
+			linked_quest: "26766DCCDE3B2C7E"
+			x: 6.25d
+			y: 0.55d
+		}
+		{
+			id: "7B5341F8564B1EF4"
+			linked_quest: "4967742811F5EA0E"
+			x: 6.25d
+			y: 2.05d
+		}
+		{
+			id: "1205D867B74F3461"
+			linked_quest: "42BD2A5B78AEC5E2"
+			x: 6.25d
+			y: 5.75d
+		}
+		{
+			id: "1D4FD7B0979DA890"
+			linked_quest: "0D75A0087DFCFCA4"
+			x: 6.25d
+			y: -7.25d
+		}
+		{
+			id: "66ECF8B1E9D91905"
+			linked_quest: "722D20B372070E95"
+			x: 6.75d
+			y: -0.7d
+		}
+		{
+			id: "04E65104F1DD91E8"
+			linked_quest: "72107CE1C72F8BEE"
+			x: 6.75d
+			y: 3.3d
+		}
+		{
+			id: "2FAE79471F621FB0"
+			linked_quest: "375EFE9AE5CEDE1D"
+			x: 7.0d
+			y: 4.65d
+		}
+		{
+			id: "7F104845BBD05906"
+			linked_quest: "55068A22ABDD4995"
+			x: 6.25d
+			y: -2.05d
+		}
+		{
+			id: "5B498A87036356B1"
+			linked_quest: "6369B33338F3C4EC"
+			x: 6.25d
+			y: -4.65d
+		}
+		{
+			id: "63DCC2CFE8717ED1"
+			linked_quest: "5DFF365D656D9E79"
+			x: 6.25d
+			y: -9.1d
+		}
+	]
 	quests: [
 		{
 			description: [
@@ -111,8 +172,8 @@
 				}
 			]
 			title: "&aPath of the Colonist"
-			x: 3.0d
-			y: -5.0d
+			x: 4.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -158,8 +219,8 @@
 				}
 			]
 			title: "Village Elder"
-			x: 6.0d
-			y: -5.0d
+			x: 9.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -205,8 +266,8 @@
 				}
 			]
 			title: "Lord Mayor"
-			x: 9.0d
-			y: -5.0d
+			x: 13.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -260,8 +321,8 @@
 				}
 			]
 			title: "&6Sovereign"
-			x: 12.0d
-			y: -5.0d
+			x: 18.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -311,16 +372,23 @@
 				}
 			]
 			title: "&ePath of the Engineer"
-			x: 3.0d
-			y: -3.0d
+			x: 4.5d
+			y: -3.9d
 		}
 		{
 			dependencies: [
 				"4858C3A8E8B424FF"
 				"473E3C788E6EAAC2"
+				"584794403BA5BF6B"
+				"6C0C0F9380942EA7"
+				"698D4FA41B63405C"
+				"0BA934BADA9A0DE7"
+				"7A93565C7515EC59"
 			]
+			description: ["Complete &eSparks&f - or master any one of the big five: Immersive Engineering, Mekanism, Applied Energistics 2, PneumaticCraft or Powah."]
 			icon: "createaddition:alternator"
 			id: "402260EE43B71FEC"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "13D745853DD3590A"
@@ -348,7 +416,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Complete &eSparks&f."
 			tasks: [
 				{
 					id: "53849116296F9D5D"
@@ -357,21 +424,22 @@
 				}
 			]
 			title: "Apprentice Engineer"
-			x: 6.0d
-			y: -3.0d
+			x: 9.0d
+			y: -3.9d
 		}
 		{
 			dependencies: [
+				"402260EE43B71FEC"
 				"584794403BA5BF6B"
 				"6C0C0F9380942EA7"
 				"698D4FA41B63405C"
 				"0BA934BADA9A0DE7"
 				"7A93565C7515EC59"
 			]
-			dependency_requirement: "one_completed"
 			description: ["Master &aany one&f of Immersive Engineering, Mekanism, Applied Energistics 2, PneumaticCraft or Powah."]
 			icon: "immersiveengineering:hammer"
 			id: "2A4CA1AA6A9545FB"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "23267B7BD9228B74"
@@ -408,8 +476,8 @@
 				}
 			]
 			title: "Journeyman Engineer"
-			x: 9.0d
-			y: -3.0d
+			x: 13.5d
+			y: -3.9d
 		}
 		{
 			dependencies: [
@@ -465,8 +533,8 @@
 				}
 			]
 			title: "&6Master Engineer"
-			x: 12.0d
-			y: -3.0d
+			x: 18.0d
+			y: -3.9d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -512,20 +580,23 @@
 				}
 			]
 			title: "&dPath of the Mage"
-			x: 3.0d
-			y: -1.0d
+			x: 4.5d
+			y: -1.3d
 		}
 		{
 			dependencies: [
+				"3189889F0814B72A"
 				"16242048190E101C"
 				"38E0657E876BC94E"
 				"279696FA9CC14792"
 				"27A602FB1C84A57A"
+				"110333CF530DE9BA"
+				"0933FBF2BA37E792"
 			]
-			dependency_requirement: "one_completed"
-			description: ["Reach &aany one&f of: a Tier 2 Blood Altar, Tier II in Mana and Artifice, a level 30 Apotheosis enchant, or the end of Iron's Spells."]
+			description: ["Reach &aany one&f of: a Tier 2 Blood Altar, Tier II in Mana and Artifice, a level 30 Apotheosis enchant, or the end of Iron's Spells, Eidolon or Forbidden \\& Arcanus."]
 			icon: "minecraft:enchanted_book"
 			id: "7154341CFF18DA88"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "6C353D8D4C39BF60"
@@ -561,21 +632,22 @@
 				}
 			]
 			title: "Adept"
-			x: 6.0d
-			y: -1.0d
+			x: 9.0d
+			y: -1.3d
 		}
 		{
 			dependencies: [
+				"7154341CFF18DA88"
 				"783ED61705E95A76"
 				"0F0BB99B11E21523"
 				"46BB7EC961AD8955"
 				"110333CF530DE9BA"
 				"0933FBF2BA37E792"
 			]
-			dependency_requirement: "one_completed"
 			description: ["Reach &aany one&f of: a Tier 4 Blood Altar, a Mana and Artifice faction, a level 80 Apotheosis enchant, or the end of Eidolon or Forbidden \\& Arcanus."]
 			icon: "bloodmagic:masterbloodorb"
 			id: "3A9E3238A42C0A30"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "74123A5D11B71FEA"
@@ -612,11 +684,12 @@
 				}
 			]
 			title: "Magus"
-			x: 9.0d
-			y: -1.0d
+			x: 13.5d
+			y: -1.3d
 		}
 		{
 			dependencies: [
+				"3A9E3238A42C0A30"
 				"4E39D14798C34D5A"
 				"1880EF0C679B83D4"
 				"4308AFA920AE113E"
@@ -625,9 +698,10 @@
 				"0933FBF2BA37E792"
 				"70F29AA0BB3FD62D"
 			]
+			description: ["Complete &aany three&f of: Blood Magic, Mana and Artifice, Apotheosis, Iron's Spells, Eidolon, Forbidden \\& Arcanus and Enigmatic Legacy."]
 			icon: "mna:spell_book"
 			id: "03D5D4F4766D9F1C"
-			min_required_dependencies: 3
+			min_required_dependencies: 4
 			rewards: [
 				{
 					id: "7BC2BDB4E2B8ED61"
@@ -664,7 +738,6 @@
 			]
 			shape: "hexagon"
 			size: 1.25d
-			subtitle: "Complete &aany three&f chapters of The Magical."
 			tasks: [
 				{
 					id: "7E7169C28C4764D8"
@@ -673,8 +746,8 @@
 				}
 			]
 			title: "&6Archmage"
-			x: 12.0d
-			y: -1.0d
+			x: 18.0d
+			y: -1.3d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -728,8 +801,8 @@
 				}
 			]
 			title: "&cPath of the Warrior"
-			x: 3.0d
-			y: 1.0d
+			x: 4.5d
+			y: 1.3d
 		}
 		{
 			dependencies: [
@@ -774,8 +847,8 @@
 				}
 			]
 			title: "Man-at-Arms"
-			x: 6.0d
-			y: 1.0d
+			x: 9.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["30A15301A1D77987"]
@@ -821,8 +894,8 @@
 				}
 			]
 			title: "Dragonslayer"
-			x: 9.0d
-			y: 1.0d
+			x: 13.5d
+			y: 1.3d
 		}
 		{
 			dependencies: ["786C587D13FE4547"]
@@ -882,8 +955,8 @@
 				}
 			]
 			title: "&6Champion"
-			x: 12.0d
-			y: 1.0d
+			x: 18.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -938,8 +1011,8 @@
 				}
 			]
 			title: "&bPath of the Explorer"
-			x: 3.0d
-			y: 3.0d
+			x: 4.5d
+			y: 3.9d
 		}
 		{
 			dependencies: ["077D1686E85C6E51"]
@@ -985,8 +1058,8 @@
 				}
 			]
 			title: "Wayfarer"
-			x: 6.0d
-			y: 3.0d
+			x: 9.0d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -1038,8 +1111,8 @@
 				}
 			]
 			title: "Realmwalker"
-			x: 9.0d
-			y: 3.0d
+			x: 13.5d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -1093,8 +1166,8 @@
 				}
 			]
 			title: "&6Worldstrider"
-			x: 12.0d
-			y: 3.0d
+			x: 18.0d
+			y: 3.9d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -1144,17 +1217,18 @@
 				}
 			]
 			title: "&6Path of the Quartermaster"
-			x: 3.0d
-			y: 5.0d
+			x: 4.5d
+			y: 6.5d
 		}
 		{
 			dependencies: [
+				"1C63C68C2EB905D3"
 				"54A1B50BF448A601"
 				"2D87556CA5752DF8"
 			]
-			dependency_requirement: "one_completed"
 			icon: "storagedrawers:controller"
 			id: "5C26D7149A311F6D"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "7E69253529189E91"
@@ -1191,8 +1265,8 @@
 				}
 			]
 			title: "Packrat"
-			x: 6.0d
-			y: 5.0d
+			x: 9.0d
+			y: 6.5d
 		}
 		{
 			dependencies: [
@@ -1238,8 +1312,8 @@
 				}
 			]
 			title: "Steward"
-			x: 9.0d
-			y: 5.0d
+			x: 13.5d
+			y: 6.5d
 		}
 		{
 			dependencies: [
@@ -1287,8 +1361,8 @@
 				}
 			]
 			title: "&6Grand Quartermaster"
-			x: 12.0d
-			y: 5.0d
+			x: 18.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["518C67BB732FFB40"]
@@ -1330,8 +1404,8 @@
 				}
 			]
 			title: "&2The Merchant"
-			x: 3.0d
-			y: -7.0d
+			x: 4.5d
+			y: -9.1d
 		}
 		{
 			dependencies: [
@@ -1395,7 +1469,7 @@
 				}
 			]
 			title: "&6&lLegend of Eldermoor"
-			x: 15.0d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -1464,7 +1538,7 @@
 				}
 			]
 			title: "&d&lParagon"
-			x: 18.0d
+			x: 27.0d
 			y: 0.0d
 		}
 	]

@@ -19,6 +19,8 @@
 				"&cCannon fire breaks blocks.&f Agree with your friends where to test, and keep it away from the colony."
 				""
 				"Hold &eW&f over any part for Ponder."
+				""
+				"&7This chapter was opened by &fGunpowder&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "58310D14C3C076A7"
@@ -1050,7 +1052,6 @@
 				"5192F5D483D5F347"
 			]
 			description: ["Any two of: a cast iron cannon, a fed autocannon, a steel cannon."]
-			hide_dependency_lines: true
 			id: "25BA1FE5EDA74557"
 			min_required_dependencies: 2
 			rewards: [
@@ -1097,8 +1098,8 @@
 				}
 			]
 			title: "&c&lMaster Gunner"
-			x: 21.05d
-			y: 1.58d
+			x: 21.7d
+			y: -4.0d
 		}
 	]
 	subtitle: ["Cannons, shells and fuzes, built from Create parts"]

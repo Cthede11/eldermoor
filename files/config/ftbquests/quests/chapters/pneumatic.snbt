@@ -19,6 +19,8 @@
 				"The chapter follows the mod's own path: air, the Pressure Chamber, oil and plastic, circuit boards, then the clever things - an assembly line, powered armour and programmable drones."
 				""
 				"The &emanual&f (your reward) covers every block."
+				""
+				"&7This chapter was opened by &fThe First Explosion&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "7918464719147538"
@@ -1670,7 +1672,11 @@
 				"36DF9280A3BFA149"
 				"0356A34F764A30EE"
 			]
-			description: ["Any two of: an Aerial Interface, flight in Pneumatic armour, a Logistics Drone at work."]
+			description: [
+				"Any two of: an Aerial Interface, flight in Pneumatic armour, a Logistics Drone at work."
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads) and &fJourneyman Engineer&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "0BA934BADA9A0DE7"
 			min_required_dependencies: 2

@@ -1,0 +1,880 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deep_void"
+	group: "2082B1037B9195D1"
+	icon: "the_deep_void:crumbling_bedrock"
+	id: "55C93E58559CCED6"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1DABF6057EE52F33"]
+			description: [
+				"Fall past the bedrock and you wake in the Deep Void: a dark world of bone, flesh and things that watch."
+				""
+				"&7Light is precious here, and the Stalker hates it. Its bosses break armour. A Void Pendant brings you home."
+				""
+				"&cIts own wiki book arrives with you. Read it."
+				""
+				"&7This chapter was opened by &fThe Fire Under the Bedrock&7 in &fThe Atlas&7."
+			]
+			hide_until_deps_complete: true
+			id: "06BE1B2A94FD0D06"
+			rewards: [
+				{
+					id: "4FA0AB7F70FE463E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 3
+					id: "4D75F01A8A1C375D"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0E1EE71D2A45B57E"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 250"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "656D583F649BA514"
+					silent: true
+					title: "+250 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "the_deep_void:bone_bottom"
+					criterion: ""
+					icon: "minecraft:deepslate"
+					id: "661C8C6DA765EA6F"
+					title: "A Forsaken Place"
+					type: "advancement"
+				}
+			]
+			title: "&8&lBelow Everything"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06BE1B2A94FD0D06"]
+			description: [
+				"The &eVoid Pendant&f takes you back to the Overworld. Linked to a &eVoid Core&f, it takes you there instead."
+				""
+				"Go home once, just to know that you can."
+			]
+			id: "3038845E71005C77"
+			rewards: [
+				{
+					id: "29503923BD6C49A5"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "031D810BBAC11DE5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "501D94452E8EB491"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_deep_void:not_my_cup_of_tea"
+					criterion: ""
+					icon: "the_deep_void:void_pendant"
+					id: "160B683C895A2F00"
+					title: "Not My Cup Of Tea"
+					type: "advancement"
+				}
+			]
+			title: "Not My Cup Of Tea"
+			x: 2.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3038845E71005C77"]
+			description: ["A &eLurker Shrine&f sets your spawn point in the Void, so dying does not mean the long fall again."]
+			id: "4B56BC44C9532BC9"
+			rewards: [
+				{
+					id: "03122D68E083351C"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "6463EEA090164808"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "47520FA391C82E58"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_deep_void:safe_travels"
+					criterion: ""
+					icon: "the_deep_void:lurker_shrine"
+					id: "2BECDE705BB989BA"
+					title: "Praying For Safe Travels"
+					type: "advancement"
+				}
+			]
+			title: "Praying For Safe Travels"
+			x: 3.95d
+			y: -1.5d
+		}
+		{
+			dependencies: ["06BE1B2A94FD0D06"]
+			description: ["Onyx makes Onyx armour, and the &eOnyx upgrade&f for diamond gear and bone tools at a Smithing Table."]
+			id: "136BE1E6DA4754A1"
+			rewards: [
+				{
+					id: "5EB0B46C7A8D7BCF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "28132BF4F4ED0E60"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "11E64F31EC53081C"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			subtitle: "The first stone worth mining"
+			tasks: [
+				{
+					advancement: "the_deep_void:shining_darkness_in_deepest_parts"
+					criterion: ""
+					icon: "the_deep_void:onyx"
+					id: "57670C052C1D92C4"
+					title: "Darkness My Old Friend"
+					type: "advancement"
+				}
+			]
+			title: "Darkness My Old Friend"
+			x: 2.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"07490CBB5AB33D6B"
+				"136BE1E6DA4754A1"
+			]
+			description: [
+				"Voidrium sits at the end of a chain:"
+				"the Hive's Watcher's remains make an &eIchor Carver&f, which mines &eDark Steel&f;"
+				"Dark Steel makes the &eShatterbone Pickaxe&f, which cracks Bedrock and mines &eVoidrium Ore&f."
+			]
+			id: "6843E749ADD71F54"
+			rewards: [
+				{
+					id: "43C1DE9644431558"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "6DB9EF148B5672E5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "4B2ABB614BBBC682"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			subtitle: "A long way down to it"
+			tasks: [
+				{
+					advancement: "the_deep_void:pretty_gems"
+					criterion: ""
+					icon: "the_deep_void:voidrium_gem"
+					id: "1657028D022EC024"
+					title: "Pretty Gems"
+					type: "advancement"
+				}
+			]
+			title: "Pretty Gems"
+			x: 8.15d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6843E749ADD71F54"]
+			description: ["Voidrium armour is a smithing upgrade on Dark Steel-Onyx gear, using Voidrium Alloy."]
+			id: "0FFD9F4AB78D685C"
+			rewards: [
+				{
+					id: "49C5A61790162276"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 4
+					id: "03085E3C8BDF007A"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0965CF642E9F1D58"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "118BA4E654B20BFF"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:cover_me_with_voidrium"
+					criterion: ""
+					icon: "the_deep_void:voidrium_chestplate"
+					id: "1158292DA17F88C4"
+					title: "Cover Me With Voidrium"
+					type: "advancement"
+				}
+			]
+			title: "Cover Me With Voidrium"
+			x: 10.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["06BE1B2A94FD0D06"]
+			description: ["The Crawler Nest is a biome of its own. Bone Crawler eggs found here hatch with Hatching Enzyme, and a hatchling fed bones grows up on your side."]
+			id: "2E39ED783894FD12"
+			rewards: [
+				{
+					id: "11A6E67C3DFF337C"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "2BF4F980EFEBF8A7"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "32D89C68A6798A1F"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			subtitle: "Bone, burrows and something big"
+			tasks: [
+				{
+					advancement: "the_deep_void:creepy_crawlies"
+					criterion: ""
+					icon: "the_deep_void:covered_skull_pile"
+					id: "52AF3DB3AB5ADA79"
+					title: "Creepy-Crawlies"
+					type: "advancement"
+				}
+			]
+			title: "Creepy-Crawlies"
+			x: 2.1d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2E39ED783894FD12"]
+			id: "2905709C1AF02576"
+			rewards: [
+				{
+					id: "2D6162C7CA9E3058"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					count: 5
+					id: "6EAC2167E541538A"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5059E5F89B978C55"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "0FBFCDC2D7F12CDA"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The &ePrimordial Bone Crawler&f, mother of the nest."
+			tasks: [
+				{
+					advancement: "the_deep_void:not_the_crawlers"
+					criterion: ""
+					icon: "the_deep_void:primordial_crawler_treasure_bag"
+					id: "46A1FDD5A2452553"
+					title: "Not The Crawlers!"
+					type: "advancement"
+				}
+			]
+			title: "Not The Crawlers!"
+			x: 13.95d
+			y: -3.0d
+		}
+		{
+			dependencies: ["06BE1B2A94FD0D06"]
+			description: ["Flesh biomes: the ground is meat, and most of what walks on it is hungry. The Hivemind lives here."]
+			id: "7DF0628D21000263"
+			rewards: [
+				{
+					id: "0B39ADDCBC86C2FE"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "20EC03DB48F95DCA"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "1773ABCC0EEEDF3F"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			subtitle: "The ground is alive"
+			tasks: [
+				{
+					advancement: "the_deep_void:does_it_hate"
+					criterion: ""
+					icon: "the_deep_void:flesh_block"
+					id: "1A4BBE96C5C7BD61"
+					title: "Does It Hate?"
+					type: "advancement"
+				}
+			]
+			title: "Does It Hate?"
+			x: 2.1d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7DF0628D21000263"]
+			description: ["The &eMisanthropic Hivemind&f. Its fall opens the way to the Watcher and to the Void's oldest horrors."]
+			id: "3FEA0425AF3B849B"
+			rewards: [
+				{
+					id: "2064EA5CA8589533"
+					type: "xp"
+					xp: 3500
+				}
+				{
+					count: 5
+					id: "324ABC6BB540AFDB"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "328A9116EE93964B"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "2755275B139BC028"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:in_flesh_and_bones"
+					criterion: ""
+					icon: "the_deep_void:misanthropic_hivemind_treasure_bag"
+					id: "3465D88276D51A03"
+					title: "In Flesh And Bones"
+					type: "advancement"
+				}
+			]
+			title: "In Flesh And Bones"
+			x: 3.95d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3FEA0425AF3B849B"]
+			description: ["The &eHive's Watcher&f. What it leaves behind makes the Ichor Carver - the start of the road to Voidrium."]
+			id: "07490CBB5AB33D6B"
+			rewards: [
+				{
+					id: "2AEE1FF24D267F28"
+					type: "xp"
+					xp: 3500
+				}
+				{
+					count: 5
+					id: "5D1EAEF9F487F4C9"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "258062A673388A75"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "6A912DFE67F15E28"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:ommetaphobia"
+					criterion: ""
+					icon: "the_deep_void:hive_watcher_treasure_bag"
+					id: "14D549988B71B913"
+					title: "Ommetaphobia"
+					type: "advancement"
+				}
+			]
+			title: "Ommetaphobia"
+			x: 6.05d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3FEA0425AF3B849B"]
+			description: [
+				"The &eFalse Hydra&f haunts the Misted Remnants. Every hit makes it tougher, it heals five times what you heal, and it grows stronger whenever you raise a shield: hit hard, hit rarely, and do not lean on regeneration."
+				""
+				"A Memory Locket brings it back for another fight."
+			]
+			id: "179D7FF2275C2170"
+			rewards: [
+				{
+					id: "7F6F5C6E3E9D3D6D"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					id: "00143300F9E859EF"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15BE2AFF298B4504"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07B507666FF21DFF"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "529DF9F5384369F8"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:copycat"
+					criterion: ""
+					icon: "the_deep_void:misted_heart"
+					id: "6EB20C154263CE57"
+					title: "Haunting Chant"
+					type: "advancement"
+				}
+			]
+			title: "Haunting Chant"
+			x: 6.05d
+			y: 4.75d
+		}
+		{
+			dependencies: ["179D7FF2275C2170"]
+			description: ["A &eHexed Doll&f on a Soul Container calls the &eWeaver of Souls&f. While it lives you can neither break nor place blocks."]
+			id: "1BCD269DBB10D958"
+			rewards: [
+				{
+					id: "78708D23AFFF4D29"
+					type: "xp"
+					xp: 4500
+				}
+				{
+					id: "66E728EBDAB9EACC"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40AC6606C5ADE59F"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DF7AD7B31634BD1"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "26191CA2AA8A5BA7"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:weave_at_no_end"
+					criterion: ""
+					icon: "the_deep_void:weaver_of_souls_treasure_bag"
+					id: "018512BA8198731F"
+					title: "The Abomination Of A Forgotten Time"
+					type: "advancement"
+				}
+			]
+			title: "The Abomination Of A Forgotten Time"
+			x: 8.15d
+			y: 4.75d
+		}
+		{
+			dependencies: ["1BCD269DBB10D958"]
+			description: [
+				"The &eApostle of Catastrophe&f waits bound. Use &eChains of Binding&f on it to start the fight."
+				""
+				"Its death leaves a &eSoul Forge&f behind - it cannot be moved or mined, so it stays where you won."
+			]
+			id: "49B769568C6B71F2"
+			rewards: [
+				{
+					id: "700E20A93E193923"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					count: 2
+					id: "1D438885949730A5"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D6DC79724731719"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C4AED056B6EEECB"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "1B0D59433553E78C"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:unholy_psalmody"
+					criterion: ""
+					icon: "the_deep_void:apostle_of_catastrophe_treasure_bag"
+					id: "792D0F30318859A6"
+					title: "Unholy Psalmody"
+					type: "advancement"
+				}
+			]
+			title: "Unholy Psalmody"
+			x: 10.25d
+			y: 4.75d
+		}
+		{
+			dependencies: ["49B769568C6B71F2"]
+			description: ["The Soul Forge fuses a Soul Shard and a Netherite Ingot into a &eSoul-Fused Ingot&f."]
+			id: "2F19E2367920ABDF"
+			rewards: [
+				{
+					id: "0EBB45972E66EA31"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "546A60663804A2A5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "3C3660EEB00C26F4"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_deep_void:soul_fused_netherite"
+					criterion: ""
+					icon: "the_deep_void:soul_fused_ingot"
+					id: "7F0A3044732A64D9"
+					title: "Soul-Fused Netherite"
+					type: "advancement"
+				}
+			]
+			title: "Soul-Fused Netherite"
+			x: 12.1d
+			y: 4.75d
+		}
+		{
+			dependencies: [
+				"2F19E2367920ABDF"
+				"0FFD9F4AB78D685C"
+			]
+			description: ["The Soul upgrade, with Soul-Fused Ingots, on every piece of your Voidrium armour."]
+			id: "2C46510EFB430CDF"
+			rewards: [
+				{
+					id: "68EBDF148AE65868"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 4
+					id: "0E80782E238E51E5"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A6B5E7D2EA4CBA4"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 100"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "656D56811795ADF2"
+					silent: true
+					title: "+100 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_deep_void:i_am_become_death"
+					criterion: ""
+					icon: "the_deep_void:sacred_voidrium_chestplate"
+					id: "04E188F01F237A57"
+					title: "I Am Become Death"
+					type: "advancement"
+				}
+			]
+			title: "I Am Become Death"
+			x: 13.95d
+			y: 4.75d
+		}
+		{
+			dependencies: ["06BE1B2A94FD0D06"]
+			description: ["Every biome of the Void, the Ashen Crags and the Drifting Monoliths included."]
+			id: "55A82C821478066D"
+			optional: true
+			rewards: [
+				{
+					id: "056A2555C6E385FF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 15
+					id: "70BC911FFADAA31F"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s combat 35"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "7603AD2B8118843E"
+					silent: true
+					title: "+35 Combat experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_deep_void:i_call_this_place_home"
+					criterion: ""
+					icon: "the_deep_void:voidrium_boots"
+					id: "201EE1DCB6E03A83"
+					title: "I Call This Place Home"
+					type: "advancement"
+				}
+			]
+			title: "I Call This Place Home"
+			x: 2.1d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2905709C1AF02576"
+				"3FEA0425AF3B849B"
+				"07490CBB5AB33D6B"
+				"179D7FF2275C2170"
+				"1BCD269DBB10D958"
+				"49B769568C6B71F2"
+				"2C46510EFB430CDF"
+			]
+			description: ["Every horror under the bedrock put down, in Soul-Fused Voidrium."]
+			hide_dependency_lines: true
+			id: "5D6145F55518B1F8"
+			rewards: [
+				{
+					id: "75D2EC03C99763B2"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					count: 3
+					id: "61697D3E6B98CA3F"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C7ECBF85B169FBE"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "418B76AF60693113"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s combat 250"
+					elevate_perms: true
+					icon: "minecraft:iron_sword"
+					id: "33BD92210EA7412C"
+					silent: true
+					title: "+250 Combat experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "The Void looks away"
+			tasks: [
+				{
+					id: "3B1E2690F59D8E8E"
+					title: "Silence"
+					type: "checkmark"
+				}
+			]
+			title: "&8&lThe Void Looks Away"
+			x: 16.3d
+			y: -3.0d
+		}
+	]
+	subtitle: ["Below everything. It is watching."]
+	title: "&8The Deep Void"
+}

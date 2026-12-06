@@ -17,6 +17,8 @@
 				"Everything comes in seven tiers - Starter, Basic, Hardened, Blazing, Niotic, Spirited, Nitro - and the step from one tier to the next is the &eEnergizing Orb&f."
 				""
 				"The Powah book (your reward) explains each block."
+				""
+				"&7This chapter was opened by &fDielectric Paste&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "0BB10B3BC59ADC94"
@@ -774,6 +776,10 @@
 				"120C8AAD93F3E232"
 				"6E8E90ABDC63D523"
 				"78DD9204ED9327B6"
+			]
+			description: [
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads) and &fJourneyman Engineer&7 (The Crossroads)."
 			]
 			hide_dependency_lines: true
 			id: "7A93565C7515EC59"

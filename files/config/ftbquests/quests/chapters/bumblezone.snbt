@@ -1,0 +1,875 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bumblezone"
+	group: "2082B1037B9195D1"
+	icon: "minecraft:bee_nest"
+	id: "0F9CC216604CB4E8"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2BEF76CF205453E5"]
+			description: [
+				"Bees here are calm until you take their honey. Feed one, or a Honeycomb Brood Block, to earn &eProtection of the Hive&f first, or the whole swarm turns on you."
+				""
+				"Leave by flying past the top or falling past the bottom."
+				""
+				"&7This chapter was opened by &fA Humming Hive&7 in &fThe Atlas&7."
+			]
+			hide_until_deps_complete: true
+			id: "208DC626231953FF"
+			rewards: [
+				{
+					id: "06503F31BDB9862E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "279BD7BFE95104B4"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 250"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "6F95237EEF2E7025"
+					silent: true
+					title: "+250 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "Throw an ender pearl at a bee nest or beehive."
+			tasks: [
+				{
+					advancement: "the_bumblezone:teleportation/teleport_to_bumblezone_pearl"
+					criterion: ""
+					icon: "minecraft:ender_pearl"
+					id: "4AD0B1638982566E"
+					title: "Beenderman Intrusion!"
+					type: "advancement"
+				}
+			]
+			title: "&e&lInside the Hive"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["208DC626231953FF"]
+			description: ["Feed a Honeycomb Brood Block or a Bee until you get Protection of the Hive effect!"]
+			id: "0AB9A5D325717066"
+			rewards: [
+				{
+					id: "1B317BEBE2E21537"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "6ED291EB12E5EDF1"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "3FE67C4BB1BA74CD"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:effects/getting_protection"
+					criterion: ""
+					icon: "the_bumblezone:honeycomb_brood_block"
+					id: "18EB57264959C2BE"
+					title: "Winning Favors"
+					type: "advancement"
+				}
+			]
+			title: "Winning Favors"
+			x: 2.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0AB9A5D325717066"]
+			description: ["While Protection of the Hive effect is on, collect honey from Filled Porous Honeycomb Block or mine a Honey Block."]
+			id: "191A7635428F470A"
+			rewards: [
+				{
+					id: "083C002DF413FE79"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "6966C885227386CE"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "377DACBAA5900EAF"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:effects/honey_permission"
+					criterion: ""
+					icon: "minecraft:honey_bottle"
+					id: "0A8442FAB9AA8EB4"
+					title: "No more Wrath! Only friendship!"
+					type: "advancement"
+				}
+			]
+			title: "No more Wrath! Only friendship!"
+			x: 3.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["191A7635428F470A"]
+			id: "64C771F31006645A"
+			rewards: [
+				{
+					id: "24B0D20D976D5309"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "2A6222AE9B418BC5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "2BCFCA6B9DE91FA5"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Find and get a spear with a bee stinger on the end of it"
+			tasks: [
+				{
+					advancement: "the_bumblezone:stinger_spear/obtain_stinger_spear"
+					criterion: ""
+					icon: "the_bumblezone:stinger_spear"
+					id: "3227B9DE5BBB0EBE"
+					title: "A weapon to surpass..."
+					type: "advancement"
+				}
+			]
+			title: "A weapon to surpass..."
+			x: 5.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64C771F31006645A"]
+			id: "58A134A8FD2CD8B3"
+			rewards: [
+				{
+					id: "018F0400965B5DA0"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "74758B7F52520A87"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "63DBFFE9D0D0D791"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Craft or find a shield made of honey crystals"
+			tasks: [
+				{
+					advancement: "the_bumblezone:honey_crystal_shield/obtain_honey_crystal_shield"
+					criterion: ""
+					icon: "the_bumblezone:honey_crystal_shield"
+					id: "054DB66DDB0311BB"
+					title: "An Unbeeatable Defense!"
+					type: "advancement"
+				}
+			]
+			title: "An Unbeeatable Defense!"
+			x: 7.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["58A134A8FD2CD8B3"]
+			description: ["Equip yourself with the greatest weapon and armor that the bees have to offer!"]
+			id: "29DCFBE716D27F3E"
+			rewards: [
+				{
+					id: "6365ADFB8C1AFA51"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "322553C36D278C39"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B49D03DB6FDB6DC"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "22E3898A9943C292"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_bumblezone:armor/warrior_bee"
+					criterion: ""
+					icon: "the_bumblezone:stingless_bee_helmet_1"
+					id: "643C70862399ABA6"
+					title: "The Bee Warrior Rises!"
+					type: "advancement"
+				}
+			]
+			title: "The Bee Warrior Rises!"
+			x: 18.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["208DC626231953FF"]
+			description: ["Obtain a rare Honey Compass from a structure's Honey Cocoon that points to a Throne Pillar structure!"]
+			id: "46A375D4C57FDE94"
+			rewards: [
+				{
+					id: "2971A844DD30ED6D"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "700571C9D21C9EF0"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "3E5E1C7B2029C474"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:tools/obtain_throne_honey_compass"
+					criterion: ""
+					icon: "the_bumblezone:honey_compass"
+					id: "373919DC0E6306B6"
+					title: "Off to see the Queen!"
+					type: "advancement"
+				}
+			]
+			title: "Off to see the Queen!"
+			x: 2.1d
+			y: 1.5d
+		}
+		{
+			dependencies: ["46A375D4C57FDE94"]
+			description: ["Find and enter a Throne Pillar structure! (Use throne-locating compasses from other structures)"]
+			id: "015D7B2A5C17D600"
+			rewards: [
+				{
+					id: "63A4777FEFF7D723"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "4921A6EA1C5BA6D3"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "6DB37D8E79D49AC7"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:structures/enter_throne_pillar"
+					criterion: ""
+					icon: "the_bumblezone:bee_queen_spawn_egg"
+					id: "7BCE7A80D57EB282"
+					title: "Royal Presence"
+					type: "advancement"
+				}
+			]
+			title: "Royal Presence"
+			x: 3.85d
+			y: 1.5d
+		}
+		{
+			dependencies: ["015D7B2A5C17D600"]
+			description: [
+				"A quest-line bestowed upon you from meeting the Bee Queen. Complete the advancements for Royal Jelly Bottle rewards!"
+				""
+				"The Bee Queen trades, and sets you a list of deeds: her Desire."
+			]
+			id: "4E18422DCF17DD4F"
+			rewards: [
+				{
+					id: "5303B62A53CF4392"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "58321F324AEB0C4B"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "7EDA563343D29F47"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:the_queens_desire/the_beginning"
+					criterion: ""
+					icon: "the_bumblezone:bee_queen_spawn_egg"
+					id: "12D476ED422ADF6C"
+					title: "The Queen's Desire"
+					type: "advancement"
+				}
+			]
+			title: "The Queen's Desire"
+			x: 5.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E18422DCF17DD4F"]
+			description: ["Complete all Queen's Desire advancements! Right click the Bee Queen for a grand final reward!"]
+			id: "721EEAACF4FBAF89"
+			rewards: [
+				{
+					id: "7AEA2C40E6D0E355"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "11B302FC9DAF31E7"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B30DC46F6B0CF4F"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "4084D11491FF918A"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_bumblezone:the_queens_desire/journeys_end"
+					criterion: ""
+					icon: "the_bumblezone:essence_of_the_bees"
+					id: "2B9D04D9E2CEC446"
+					title: "Journey's End"
+					type: "advancement"
+				}
+			]
+			title: "Journey's End"
+			x: 7.45d
+			y: 1.5d
+		}
+		{
+			dependencies: ["721EEAACF4FBAF89"]
+			description: ["Consume an Essence of the Bees! Congratulations on beating Queen's Desire quest!"]
+			id: "7C4113F1A51FE532"
+			rewards: [
+				{
+					id: "07A534E269BE9F50"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "622583C642B7F3A2"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56162983E268B55E"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1107E43128AC838E"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/bee_essence_infusion"
+					criterion: ""
+					icon: "the_bumblezone:essence_of_the_bees"
+					id: "1ED1012C5F23AB0A"
+					title: "Hope, Love, Dreams, and BEES!!!"
+					type: "advancement"
+				}
+			]
+			title: "Hope, Love, Dreams, and BEES!!!"
+			x: 9.55d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7C4113F1A51FE532"]
+			description: [
+				"Discover and enter any Sempiternal Sanctum after consuming Essence of the Bees"
+				""
+				"After the Essence of the Bees, the Sempiternal Sanctums open: six trials, one essence each."
+			]
+			id: "3EA591E645BE41AC"
+			rewards: [
+				{
+					id: "3B8D06DA3FFABC0C"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "3A9A74ABF723CD24"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "704F6E442022AE36"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:structures/enter_sempiternal_sanctum"
+					criterion: ""
+					icon: "the_bumblezone:luminescent_wax_corner_white"
+					id: "7F199EF4F2218A3D"
+					title: "Ancient Origins"
+					type: "advancement"
+				}
+			]
+			title: "Ancient Origins"
+			x: 11.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3EA591E645BE41AC"]
+			id: "4CF425C07EC1E9C5"
+			rewards: [
+				{
+					id: "35FBBBEF8EEA5270"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "197FD39CD6ADEAFC"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1189390A81D87717"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Defeat the Red Sempiternal Sanctum special event!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/essence_raging"
+					criterion: ""
+					icon: "the_bumblezone:essence_raging"
+					id: "0D1EE25C89B82DD9"
+					title: "Unstoppable Anger"
+					type: "advancement"
+				}
+			]
+			title: "Unstoppable Anger"
+			x: 13.15d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4CF425C07EC1E9C5"]
+			id: "78733C0B65C62A79"
+			rewards: [
+				{
+					id: "1BAB4A9F2BDF1FA2"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "4D382B0A41068F04"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "52079738CD4A53B4"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Defeat the Purple Sempiternal Sanctum special event!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/essence_knowing"
+					criterion: ""
+					icon: "the_bumblezone:essence_knowing"
+					id: "6BE47C760EF8B8AA"
+					title: "The All-Seeing"
+					type: "advancement"
+				}
+			]
+			title: "The All-Seeing"
+			x: 14.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["78733C0B65C62A79"]
+			id: "4C0FDB580CD585F4"
+			rewards: [
+				{
+					id: "239D3F0EFA19673D"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "1B9570699DEB3184"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "07C7C3F7B4C22D33"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Defeat the Yellow Sempiternal Sanctum special event!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/essence_radiance"
+					criterion: ""
+					icon: "the_bumblezone:essence_radiance"
+					id: "00FFF7A49DCC8BE2"
+					title: "Solar Powered"
+					type: "advancement"
+				}
+			]
+			title: "Solar Powered"
+			x: 16.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4C0FDB580CD585F4"]
+			description: ["The White Sanctum: the Cosmic Crystal."]
+			id: "08671A77F98D2672"
+			rewards: [
+				{
+					id: "7323BE8704F6F4AD"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "6EE2EC2ECE15A782"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F493AE6321B9C16"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "2988CDF23A83F90A"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Defeat the White Sempiternal Sanctum special event!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/essence_continuity"
+					criterion: ""
+					icon: "the_bumblezone:essence_continuity"
+					id: "762CEC159CBC9B21"
+					title: "Reality Glitch"
+					type: "advancement"
+				}
+			]
+			title: "Reality Glitch"
+			x: 18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["208DC626231953FF"]
+			description: ["Tame a Beehemoth with buckets of honey! Saddle it afterwards to have a flying mount!"]
+			id: "047FDA3C0843ADAB"
+			rewards: [
+				{
+					id: "687BA7D3F9BB9C24"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "11AB82D2CFE24519"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "12EA3D9AED5D2465"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:beehemoth/tamed_beehemoth"
+					criterion: ""
+					icon: "the_bumblezone:beehemoth_spawn_egg"
+					id: "48984AA9C3299100"
+					title: "Bee Movie But It's 300% Larger"
+					type: "advancement"
+				}
+			]
+			title: "Bee Movie But It's 300% Larger"
+			x: 2.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["047FDA3C0843ADAB"]
+			id: "1F3A9ABE8A944177"
+			rewards: [
+				{
+					id: "2C8094EF49DDE9E8"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "2C03D4248A7C2C9A"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "13A705643B768D56"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Load and fire a full cannon of bees!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:tools/bee_cannon_full"
+					criterion: ""
+					icon: "the_bumblezone:bee_cannon"
+					id: "642880CDEE0217E8"
+					title: "You better beehave now!"
+					type: "advancement"
+				}
+			]
+			title: "You better beehave now!"
+			x: 3.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F3A9ABE8A944177"]
+			id: "177504D0D81A10B3"
+			optional: true
+			rewards: [
+				{
+					id: "755F246EFE22D9C0"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "2FF07786104C57BC"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "07405995F0B63D89"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Wow! You found all biomes that Bumblezone has!"
+			tasks: [
+				{
+					advancement: "the_bumblezone:biomes/discover_all_biomes"
+					criterion: ""
+					icon: "minecraft:spyglass"
+					id: "2EBC9B4ADAF7284E"
+					title: "Beeography"
+					type: "advancement"
+				}
+			]
+			title: "Beeography"
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29DCFBE716D27F3E"
+				"721EEAACF4FBAF89"
+				"08671A77F98D2672"
+			]
+			description: ["Bee armour, the Queen's every desire, and the White Sanctum's crystal broken."]
+			id: "05118F0DB81A0F17"
+			rewards: [
+				{
+					id: "3898C09DF823A84D"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					id: "4CB8CEFB782B866F"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4029F75CD7C716E6"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 250"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "42C715399F06A46C"
+					silent: true
+					title: "+250 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3FF04FD06F360FA9"
+					title: "Buzz"
+					type: "checkmark"
+				}
+			]
+			title: "&e&lBeloved of the Hive"
+			x: 21.0d
+			y: 7.25d
+		}
+	]
+	subtitle: ["A dimension of comb, honey and very protective bees"]
+	title: "&eThe Bumblezone"
+}

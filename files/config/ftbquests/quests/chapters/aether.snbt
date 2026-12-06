@@ -17,6 +17,8 @@
 				"Your tools work badly here. Make new ones from what the Aether gives you."
 				""
 				"&4Entering the Aether raises the world to Expert if nothing else has."
+				""
+				"&7This chapter was opened by &fThe Night Lich's Key&7 in &fThe Atlas&7."
 			]
 			hide_until_deps_complete: true
 			id: "1216F4E37AE32586"
@@ -102,7 +104,7 @@
 			]
 			title: "Exotic Hardware"
 			x: 6.3d
-			y: -3.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["73FBE0ED8BDC8F32"]
@@ -142,8 +144,8 @@
 				}
 			]
 			title: "Do You Believe in Magic?"
-			x: 10.0d
-			y: -3.25d
+			x: 10.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["738167097A24A670"]
@@ -188,8 +190,8 @@
 				}
 			]
 			title: "Cold Storage"
-			x: 11.75d
-			y: -3.25d
+			x: 12.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["27B74409F8205656"]
@@ -237,8 +239,8 @@
 				}
 			]
 			title: "Defying Gravity"
-			x: 15.35d
-			y: -3.25d
+			x: 15.7d
+			y: 3.5d
 		}
 		{
 			dependencies: ["04257A9263F8242A"]
@@ -274,8 +276,8 @@
 				}
 			]
 			title: "Blacker than Night"
-			x: 17.45d
-			y: -3.25d
+			x: 17.8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["1216F4E37AE32586"]
@@ -324,7 +326,7 @@
 			]
 			title: "The Slider"
 			x: 2.35d
-			y: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["68A5731C68648244"]
@@ -373,7 +375,7 @@
 			]
 			title: "The Valkyrie Queen"
 			x: 4.45d
-			y: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["2999FC130301BF28"]
@@ -414,7 +416,7 @@
 			]
 			title: "Earning your Wings"
 			x: 6.3d
-			y: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["3B3C300773548ED2"]
@@ -463,7 +465,7 @@
 			]
 			title: "The Sun Spirit"
 			x: 8.15d
-			y: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["46D195231B06404D"]
@@ -503,8 +505,8 @@
 				}
 			]
 			title: "Fireproof"
-			x: 10.0d
-			y: 0.0d
+			x: 10.25d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1216F4E37AE32586"]
@@ -544,7 +546,7 @@
 			]
 			title: "The More You Know!"
 			x: 2.35d
-			y: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30B268E688630F11"]
@@ -584,7 +586,7 @@
 			]
 			title: "To Infinity and Beyond!"
 			x: 4.45d
-			y: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["420623A623558EE9"]
@@ -624,7 +626,7 @@
 			]
 			title: "When Phygs Fly"
 			x: 6.3d
-			y: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["511A22FD40E8E162"]
@@ -664,7 +666,7 @@
 			]
 			title: "Don't Count Your Moas..."
 			x: 8.15d
-			y: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3210FA57626739B3"]
@@ -703,8 +705,8 @@
 				}
 			]
 			title: "... Until They hatch!"
-			x: 10.0d
-			y: 3.0d
+			x: 10.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F5468C77B3B1E4F"]
@@ -751,8 +753,8 @@
 				}
 			]
 			title: "Let's Fly!"
-			x: 17.45d
-			y: 3.0d
+			x: 17.8d
+			y: 0.0d
 		}
 		{
 			dependencies: ["46D195231B06404D"]
@@ -792,8 +794,8 @@
 				}
 			]
 			title: "A Well Earned Rest"
-			x: 10.0d
-			y: 1.5d
+			x: 10.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["68A5731C68648244"]
@@ -833,7 +835,7 @@
 			]
 			title: "Sweet Revenge"
 			x: 4.45d
-			y: -1.75d
+			y: -2.25d
 		}
 		{
 			dependencies: [
@@ -842,7 +844,6 @@
 				"0FC4125B42F4671D"
 			]
 			description: ["All three dungeons cleared, a suit that defies gravity and a bird to ride."]
-			hide_dependency_lines: true
 			id: "3314C28D4644FDD9"
 			rewards: [
 				{
@@ -887,8 +888,409 @@
 				}
 			]
 			title: "&b&lLord of the Sky"
-			x: 19.8d
-			y: 3.0d
+			x: 20.15d
+			y: -0.08d
+		}
+		{
+			dependencies: ["1216F4E37AE32586"]
+			description: [
+				"- Deep Aether -"
+				""
+				"&dDeep Aether&f adds new biomes: Yagroot swamps, Aerlavender fields, Aerglow forests, Mystic groves."
+			]
+			id: "7888E14CDE1A54E2"
+			rewards: [
+				{
+					id: "3F29527933C280AF"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "08E3AB09EE6A7279"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1854892FF605DFA2"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Explore all Aether biomes"
+			tasks: [
+				{
+					advancement: "deep_aether:explore_aether"
+					criterion: ""
+					icon: "deep_aether:roseroot_sapling"
+					id: "5447C186E3DE9010"
+					title: "Aether Explorer"
+					type: "advancement"
+				}
+			]
+			title: "Aether Explorer"
+			x: 2.35d
+			y: 1.75d
+		}
+		{
+			dependencies: ["7888E14CDE1A54E2"]
+			id: "768BBC9DD0911A62"
+			rewards: [
+				{
+					id: "08EC90D785333D54"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "1394BC31AC9C96A9"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "4FF481186CB94316"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Skyjade sits between zanite and gravitite."
+			tasks: [
+				{
+					count: 8L
+					id: "205437DBE8A1E0DB"
+					item: "deep_aether:skyjade"
+					type: "item"
+				}
+				{
+					id: "79EB839EFEAAD5E2"
+					item: "deep_aether:skyjade_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Skyjade"
+			x: 4.45d
+			y: 1.75d
+		}
+		{
+			dependencies: ["768BBC9DD0911A62"]
+			description: ["Stratus ingots, made from gravitite and Aerglow Blossoms. A Stratus set has its own advancement."]
+			id: "6C824694D6C1D1DC"
+			rewards: [
+				{
+					id: "45D382BF616AD51B"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "26C7911FD23584F5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "765B534D08B369E6"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "37227CF6B4A1DC3B"
+					item: "deep_aether:stratus_ingot"
+					type: "item"
+				}
+			]
+			title: "Stratus"
+			x: 6.3d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6C824694D6C1D1DC"]
+			description: [
+				"- Deep Aether -"
+				""
+				"The Brass Dungeon floats in the clouds. Its guardian is the &eEye of the Storm&f."
+			]
+			id: "258E9069465935D5"
+			rewards: [
+				{
+					id: "6B0987E423AD4936"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "2FF2B933BC881C94"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DCCBC1198305CAF"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "4146F7CBF9E666BC"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Defeat the brass boss"
+			tasks: [
+				{
+					advancement: "deep_aether:brass_dungeon"
+					criterion: ""
+					icon: "deep_aether:brass_dungeon_key"
+					id: "05C4FF0C37B1270A"
+					title: "Storm Ruler"
+					type: "advancement"
+				}
+			]
+			title: "Storm Ruler"
+			x: 8.15d
+			y: 1.75d
+		}
+		{
+			dependencies: ["258E9069465935D5"]
+			id: "1F320A2EB54C9EB1"
+			rewards: [
+				{
+					id: "791A3176CAF70BF8"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "1A00DC4939B56F84"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B7787F43E00E795"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1EC0B374992CC83A"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Eye of the Storm drops the template for Stormforged armour."
+			tasks: [
+				{
+					id: "51529D43EB6B89FD"
+					item: "deep_aether:stormforged_chestplate"
+					type: "item"
+				}
+			]
+			title: "Stormforged"
+			x: 10.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["1216F4E37AE32586"]
+			description: ["&dAether Redux&f: Veridium tools, infused with Ambrosium for a burst of speed."]
+			id: "13819CC5D6EE5BD5"
+			rewards: [
+				{
+					id: "31BDB1ED0DB9ECA3"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "08B3C829E232EB85"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "778B79966C908051"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0E45B17E455C1386"
+					item: "aether_redux:veridium_ingot"
+					type: "item"
+				}
+			]
+			title: "Veridium"
+			x: 2.35d
+			y: 5.25d
+		}
+		{
+			dependencies: ["13819CC5D6EE5BD5"]
+			description: [
+				"Infuse a Veridium weapon or tool by right-clicking it with an Ambrosium Shard"
+				"- The Aether: Redux -"
+			]
+			id: "185C6C42262C6A29"
+			rewards: [
+				{
+					id: "5D275B82D5639D14"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "417867F4AC7513BA"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "6A904374E8EDA931"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether_redux:infuse_veridium"
+					criterion: ""
+					icon: "aether_redux:infused_veridium_pickaxe"
+					id: "7DE60CCB34B51141"
+					title: "Next Level"
+					type: "advancement"
+				}
+			]
+			title: "Next Level"
+			x: 4.45d
+			y: 5.25d
+		}
+		{
+			dependencies: ["185C6C42262C6A29"]
+			description: [
+				"Obtain the Feather of Warding, a useful accessory that gives the wearer protection from many Blight-related dangers"
+				"- The Aether: Redux -"
+			]
+			id: "66603ED31CABE283"
+			rewards: [
+				{
+					id: "4482F61E0A4313EE"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "1DC03BD0B0156AE0"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1D3646C0EC91DF7C"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether_redux:obtain_feather_of_warding"
+					criterion: ""
+					icon: "aether_redux:feather_of_warding"
+					id: "51CBF543083A67C7"
+					title: "Blight's Bane"
+					type: "advancement"
+				}
+			]
+			title: "Blight's Bane"
+			x: 6.3d
+			y: 5.25d
+		}
+		{
+			dependencies: ["66603ED31CABE283"]
+			description: [
+				"Obtain the Grand Victory Medal, a symbol of great honor in Valkyrie culture, which will give you health regen, scaling up as you lose health!"
+				"- The Aether: Redux -"
+				""
+				"Redux reworks the Valkyries' victory medals: ten earn the Grand Victory Medal."
+			]
+			id: "5232A60EE4675FC4"
+			rewards: [
+				{
+					id: "199459902A401AD5"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "10E2D35951DD2FF4"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "734FA55AEF35997C"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "2349B693C035EC69"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aether_redux:obtain_grand_medal"
+					criterion: ""
+					icon: "aether_redux:grand_victory_medal"
+					id: "505BC8B18C027505"
+					title: "Valkyrie Champion"
+					type: "advancement"
+				}
+			]
+			title: "Valkyrie Champion"
+			x: 8.15d
+			y: 5.25d
 		}
 		{
 			dependencies: ["1216F4E37AE32586"]
@@ -925,7 +1327,7 @@
 			]
 			title: "Skyroot"
 			x: 2.35d
-			y: -3.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["3425BD5FD7CF5564"]
@@ -962,7 +1364,7 @@
 			]
 			title: "Holystone"
 			x: 4.45d
-			y: -3.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6F753B8D4FE81BAD"]
@@ -1000,7 +1402,7 @@
 			]
 			title: "Ambrosium"
 			x: 8.15d
-			y: -3.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["0B67A702231FE52F"]
@@ -1040,8 +1442,8 @@
 				}
 			]
 			title: "Pink is the New Blue"
-			x: 13.5d
-			y: -3.25d
+			x: 13.85d
+			y: 3.5d
 		}
 	]
 	subtitle: ["A hostile paradise above the clouds"]

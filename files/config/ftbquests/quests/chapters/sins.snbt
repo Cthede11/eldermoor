@@ -14,7 +14,11 @@
 			description: [
 				"The Sons of Sins are flesh-things that hunt in the dark. They are stronger than they look and they drop materials found nowhere else."
 				""
+				"They are rare, and only come out where it is dark. They can also be called: let a villager (or yourself) die standing in &cBlood&f, then feed the &eEther Ghost&f that rises flesh until it takes a body. It eats a great deal: well over a hundred blocks of flesh."
+				""
 				"Bones become &eosseous&f tools, flesh becomes &esinful&f ones, and the ashes of the worst of them become &esoul steel&f."
+				""
+				"&7This chapter was opened by &fA Bloody Bone&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "16F14EB23C4151FB"
@@ -215,6 +219,7 @@
 		}
 		{
 			dependencies: ["093CB1ED0A5B10ED"]
+			description: ["The last sin. It never walks on its own: gather seven villagers in a pool of &cBlood&f and kill one. The pool takes them all."]
 			id: "1D832AE99AD3C526"
 			rewards: [
 				{
@@ -246,7 +251,6 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "The last sin."
 			tasks: [
 				{
 					entity: "sons_of_sins:blud"

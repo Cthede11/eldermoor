@@ -24,6 +24,8 @@
 				"&7- a Chaos Shard from the Chaos Guardian's island"
 				""
 				"Start the collectors now. The Catalyst waits for World Eater."
+				""
+				"&7This chapter was opened by &fBeyond the Mirror&7 in &fAct IV - Beyond the Mirror&7."
 			]
 			hide_until_deps_complete: true
 			id: "25974CF1A699CE26"
@@ -279,6 +281,7 @@
 		}
 		{
 			dependencies: ["124957DB7A512B07"]
+			description: ["Neutron Collectors make Piles of Neutrons, very slowly. Nine piles make a Neutronium Nugget; nine nuggets an ingot."]
 			id: "028A088B71D77F2B"
 			rewards: [
 				{
@@ -432,7 +435,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "get a singularity"
+			subtitle: "Get a singularity"
 			tasks: [
 				{
 					advancement: "avaritia:main/singularity"
@@ -449,6 +452,7 @@
 		}
 		{
 			dependencies: ["6FE88B5C57B2A0DA"]
+			description: ["Every kind of singularity, together, makes the Eternal Singularity."]
 			id: "6760CDA4EE1D3BF3"
 			rewards: [
 				{
@@ -597,6 +601,7 @@
 				"The quest only looks; it keeps nothing."
 				"&7&fBroken Halo&7 - Made at: &fDark Altar ritual &7from &fHalo of Ascension, Philosopher's Mace"
 			]
+			hide_until_deps_visible: true
 			id: "2A3EA7900D651954"
 			rewards: [
 				{

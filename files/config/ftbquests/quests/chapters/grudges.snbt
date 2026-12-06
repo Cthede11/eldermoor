@@ -15,6 +15,8 @@
 				"Eight strange bosses hide in ordinary places: a zombie that drank the wrong potion, a pig that is not a pig, a phantom that is never alone."
 				""
 				"None of them is part of the main story. Each line on this page is one grudge, start to finish. The quest names and hints are the bosses' own."
+				""
+				"&7This chapter was opened by &fPath of the Warrior&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "722D20B372070E95"
@@ -1257,7 +1259,6 @@
 				"1268A17E56E498EF"
 				"732FE15F2CB3CBF0"
 			]
-			hide_dependency_lines: true
 			id: "35170F7132A056E5"
 			rewards: [
 				{
@@ -1307,8 +1308,8 @@
 				}
 			]
 			title: "&5&lUltris Conqueror"
-			x: 13.4d
-			y: -5.88d
+			x: 14.05d
+			y: -1.75d
 		}
 	]
 	subtitle: ["Eight bosses that are nobody's business but yours"]

@@ -17,6 +17,8 @@
 				"&aBackpacks&f -> &eTiered chests \\& barrels&f -> &6Drawers&f for bulk -> a &bterminal&f that searches all of it -> and finally &dApplied Energistics&f in the Mechanical chapters."
 				""
 				"Tip: middle-click sorts any inventory."
+				""
+				"&7This chapter was opened by &fPath of the Quartermaster&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "42BD2A5B78AEC5E2"
@@ -656,6 +658,8 @@
 				"Touching (or linked) Sophisticated containers become one big inventory. Shift-right-click the controller with a stack to deposit it into whichever chest already holds that item."
 				""
 				"Point a hopper, pipe, Create funnel or AE2 Storage Bus at the controller to reach everything."
+				""
+				"&7Also counts towards &fPackrat&7 (The Crossroads)."
 			]
 			id: "54A1B50BF448A601"
 			rewards: [
@@ -877,7 +881,11 @@
 		}
 		{
 			dependencies: ["52757F4B84E675DA"]
-			description: ["Connects every drawer within 50 blocks. Double-right-click the controller to sort your inventory into the wall. Pipe into it to automate."]
+			description: [
+				"Connects every drawer within 50 blocks. Double-right-click the controller to sort your inventory into the wall. Pipe into it to automate."
+				""
+				"&7Also counts towards &fPackrat&7 (The Crossroads)."
+			]
 			id: "2D87556CA5752DF8"
 			rewards: [
 				{
@@ -1131,6 +1139,8 @@
 				"Everything has a place and you can find it in seconds."
 				""
 				"Outgrown it? &dApplied Energistics 2&f (The Mechanical) adds auto-crafting, and a MineColonies &aWarehouse&f keeps a whole town supplied."
+				""
+				"&7Also counts towards &fSteward&7 (The Crossroads)."
 			]
 			id: "71B07B9C54F18302"
 			rewards: [

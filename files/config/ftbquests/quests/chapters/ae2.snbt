@@ -18,6 +18,8 @@
 				""
 				"The in-game &6Guide&f (your reward) is excellent."
 				"&7Made from: &fany water, Charged Certus Quartz Crystal, Certus Quartz Dust &7(dropped in water together)"
+				""
+				"&7This chapter was opened by &fCertus Quartz&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "576A2747C532F837"
@@ -101,7 +103,7 @@
 			]
 			title: "Meteorite Compass"
 			x: 1.85d
-			y: -0.03d
+			y: -0.22d
 		}
 		{
 			dependencies: ["6BA3D31D8CAF8C35"]
@@ -158,7 +160,7 @@
 			]
 			title: "The Four Presses"
 			x: 3.6d
-			y: -0.03d
+			y: -0.22d
 		}
 		{
 			dependencies: ["576A2747C532F837"]
@@ -198,7 +200,7 @@
 			]
 			title: "Charger"
 			x: 1.85d
-			y: 21.0d
+			y: 25.0d
 		}
 		{
 			dependencies: ["01F26EEBD4A45B35"]
@@ -239,7 +241,7 @@
 			]
 			title: "Fluix Crystals"
 			x: 3.6d
-			y: 21.0d
+			y: 25.0d
 		}
 		{
 			dependencies: ["24D400CDDAC3954D"]
@@ -280,7 +282,7 @@
 			]
 			title: "Growing Quartz"
 			x: 5.35d
-			y: 22.5d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -347,7 +349,7 @@
 			]
 			title: "The Inscriber"
 			x: 7.1d
-			y: -0.03d
+			y: -0.22d
 		}
 		{
 			dependencies: ["24D400CDDAC3954D"]
@@ -396,7 +398,7 @@
 			]
 			title: "Cables \\& Power"
 			x: 5.35d
-			y: 21.0d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -461,8 +463,8 @@
 				}
 			]
 			title: "&6Your First Network"
-			x: 14.35d
-			y: 17.89d
+			x: 15.35d
+			y: 21.62d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -501,8 +503,8 @@
 				}
 			]
 			title: "Crafting Terminal"
-			x: 16.35d
-			y: 21.25d
+			x: 17.6d
+			y: 26.25d
 		}
 		{
 			dependencies: ["77FC19776F4DBEF5"]
@@ -547,8 +549,8 @@
 				}
 			]
 			title: "The Controller"
-			x: 18.1d
-			y: 11.5d
+			x: 19.35d
+			y: 11.75d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -584,8 +586,8 @@
 				}
 			]
 			title: "Bigger Cells"
-			x: 16.35d
-			y: 24.53d
+			x: 17.6d
+			y: 34.75d
 		}
 		{
 			dependencies: ["09D1D3C976A1323C"]
@@ -639,8 +641,8 @@
 				}
 			]
 			title: "Import, Export, Storage"
-			x: 19.95d
-			y: 11.5d
+			x: 21.45d
+			y: 11.75d
 		}
 		{
 			dependencies: ["09D1D3C976A1323C"]
@@ -677,8 +679,8 @@
 				}
 			]
 			title: "ME Interface"
-			x: 19.95d
-			y: 10.0d
+			x: 21.45d
+			y: 8.75d
 		}
 		{
 			dependencies: ["09D1D3C976A1323C"]
@@ -723,8 +725,8 @@
 				}
 			]
 			title: "Patterns"
-			x: 19.95d
-			y: 15.0d
+			x: 21.45d
+			y: 16.75d
 		}
 		{
 			dependencies: ["5796525B7C39C66E"]
@@ -732,6 +734,8 @@
 				"&eCrafting CPU&f (crafting storage + optional co-processors) plans the job. &ePattern Providers&f hold patterns and push ingredients into a &eMolecular Assembler&f - or any machine for processing recipes."
 				""
 				"Middle-click an item in the terminal to request it."
+				""
+				"&7Also counts towards &fGrand Quartermaster&7 (The Crossroads)."
 			]
 			id: "3F34C23ED65393F6"
 			rewards: [
@@ -786,8 +790,8 @@
 				}
 			]
 			title: "&6Autocrafting"
-			x: 21.93d
-			y: 15.0d
+			x: 23.43d
+			y: 16.75d
 		}
 		{
 			dependencies: ["0F718350477F2425"]
@@ -828,8 +832,8 @@
 				}
 			]
 			title: "Wireless Terminal"
-			x: 18.1d
-			y: 19.75d
+			x: 19.35d
+			y: 27.75d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -869,8 +873,8 @@
 				}
 			]
 			title: "Network Tool"
-			x: 16.35d
-			y: 16.25d
+			x: 17.6d
+			y: 20.75d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -910,8 +914,8 @@
 				}
 			]
 			title: "Portable Cell"
-			x: 16.35d
-			y: 14.75d
+			x: 17.6d
+			y: 19.25d
 		}
 		{
 			dependencies: ["0B155EEBB2A55185"]
@@ -950,8 +954,8 @@
 				}
 			]
 			title: "P2P Tunnels"
-			x: 21.93d
-			y: 11.5d
+			x: 23.43d
+			y: 11.75d
 		}
 		{
 			dependencies: ["4B4A43907FE64AA6"]
@@ -996,8 +1000,8 @@
 				}
 			]
 			title: "Quantum Network Bridge"
-			x: 24.03d
-			y: 11.5d
+			x: 25.53d
+			y: 11.75d
 		}
 		{
 			dependencies: ["3F34C23ED65393F6"]
@@ -1037,8 +1041,8 @@
 				}
 			]
 			title: "Spatial Storage"
-			x: 24.03d
-			y: 16.5d
+			x: 25.53d
+			y: 16.75d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -1080,8 +1084,8 @@
 				}
 			]
 			title: "Chemical Cells"
-			x: 17.95d
-			y: 16.25d
+			x: 19.2d
+			y: 21.5d
 		}
 		{
 			dependencies: ["3771580523FFEAF6"]
@@ -1122,8 +1126,8 @@
 				}
 			]
 			title: "The Universal Terminal"
-			x: 19.95d
-			y: 19.75d
+			x: 21.45d
+			y: 27.75d
 		}
 		{
 			dependencies: ["09640640DE136357"]
@@ -1160,15 +1164,19 @@
 				}
 			]
 			title: "Magnet Card"
-			x: 21.93d
-			y: 19.75d
+			x: 23.43d
+			y: 27.75d
 		}
 		{
 			dependencies: [
 				"3F34C23ED65393F6"
 				"0B155EEBB2A55185"
 			]
-			description: ["Everything you own, one search away - and anything you don't, one click away. Applied Energistics: mastered."]
+			description: [
+				"Everything you own, one search away - and anything you don't, one click away. Applied Energistics: mastered."
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads), &fJourneyman Engineer&7 (The Crossroads) and &fMaster Engineer&7 (The Crossroads)."
+			]
 			id: "698D4FA41B63405C"
 			rewards: [
 				{
@@ -1209,8 +1217,8 @@
 				}
 			]
 			title: "&6&lDigital Age"
-			x: 24.03d
-			y: 13.25d
+			x: 25.53d
+			y: 13.5d
 		}
 		{
 			dependencies: ["5796525B7C39C66E"]
@@ -1246,8 +1254,8 @@
 				}
 			]
 			title: "Extended Pattern Provider"
-			x: 21.93d
-			y: 18.25d
+			x: 23.43d
+			y: 23.25d
 		}
 		{
 			dependencies: ["39164956B5E0A9EC"]
@@ -1291,8 +1299,8 @@
 				}
 			]
 			title: "The Assembler Matrix"
-			x: 24.03d
-			y: 18.25d
+			x: 25.53d
+			y: 23.25d
 		}
 		{
 			dependencies: ["265DFEF040AB6F08"]
@@ -1329,8 +1337,8 @@
 				}
 			]
 			title: "Wireless Connector"
-			x: 26.0d
-			y: 18.25d
+			x: 27.5d
+			y: 23.25d
 		}
 		{
 			dependencies: ["002A154D7C941405"]
@@ -1366,8 +1374,8 @@
 				}
 			]
 			title: "ME Requester"
-			x: 27.75d
-			y: 18.25d
+			x: 29.35d
+			y: 23.25d
 		}
 		{
 			dependencies: ["2F4DE31E91AD5365"]
@@ -1408,8 +1416,8 @@
 				}
 			]
 			title: "1M Storage"
-			x: 18.1d
-			y: 24.53d
+			x: 19.35d
+			y: 34.75d
 		}
 		{
 			dependencies: ["0865173F40C57D94"]
@@ -1445,8 +1453,8 @@
 				}
 			]
 			title: "The Bulk Cell"
-			x: 19.95d
-			y: 22.75d
+			x: 21.45d
+			y: 30.75d
 		}
 		{
 			dependencies: ["51B0DD0734424ED6"]
@@ -1487,8 +1495,8 @@
 				}
 			]
 			title: "MEGA Crafting"
-			x: 21.93d
-			y: 22.75d
+			x: 23.43d
+			y: 30.75d
 		}
 		{
 			dependencies: ["3D6E9BD69D0D7274"]
@@ -1528,8 +1536,466 @@
 				}
 			]
 			title: "256M"
-			x: 24.03d
-			y: 22.75d
+			x: 25.53d
+			y: 30.75d
+		}
+		{
+			dependencies: ["3F34C23ED65393F6"]
+			description: ["&dAdvanced AE&f: a machine that mixes items, fluid and a lot of power. It makes processors in bulk, and the &eQuantum Alloy&f everything quantum is made of (AE2 singularities, copper and quantum infusion)."]
+			id: "167631C2BBE4885E"
+			rewards: [
+				{
+					id: "65B4C728744A9C9F"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "6BF4CA282FD50CDF"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "76A73E5A60866674"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0F52D1C2C6FC963A"
+					item: "advanced_ae:reaction_chamber"
+					type: "item"
+				}
+			]
+			title: "The Reaction Chamber"
+			x: 25.53d
+			y: 19.75d
+		}
+		{
+			dependencies: ["167631C2BBE4885E"]
+			description: ["Quantum Alloy and Quantum Processors: the parts of the armour and of the Quantum Computer."]
+			id: "5428C80802E61261"
+			rewards: [
+				{
+					id: "5C8813226E82DF7B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "14DDDED1CC9BDCDF"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "1D81F511B8B9EAB4"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "74E6944DF9BC458E"
+					item: "advanced_ae:quantum_alloy"
+					type: "item"
+				}
+				{
+					id: "7E43ACD1061B9D29"
+					item: "advanced_ae:quantum_processor"
+					type: "item"
+				}
+			]
+			title: "Quantum Alloy"
+			x: 27.5d
+			y: 19.75d
+		}
+		{
+			dependencies: ["5428C80802E61261"]
+			description: ["A crafting CPU multiblock with no size limit: a core, crafting units, accelerators and multi-threaders inside a shell of structural glass. One computer runs many jobs at once."]
+			id: "0155189071ABFC73"
+			optional: true
+			rewards: [
+				{
+					id: "1031D08832BA711B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "79B1212F7423A499"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 100"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "7EFB7EAC9ED08088"
+					silent: true
+					title: "+100 Engineering experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1E0983896FF6446D"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					id: "38F5969B1F30BFE1"
+					item: "advanced_ae:quantum_unit"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7AE616E2259336E1"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+			]
+			title: "The Quantum Computer"
+			x: 29.35d
+			y: 19.75d
+		}
+		{
+			dependencies: ["5428C80802E61261"]
+			description: [
+				"An armour set that draws power from your ME network and takes upgrade cards: flight, strength, attack speed, an HP buffer, regeneration, a magnet, step assist and more. Shift-right-click it to fit cards."
+				""
+				"Each piece is built on the matching piece of &cIgnitium&f armour, so the suit waits for &cIgnis&f, like the MekaSuit."
+			]
+			id: "1DE7472BB74BBC97"
+			rewards: [
+				{
+					id: "43F7898351783F95"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					count: 3
+					id: "3F4DD57A72691DB9"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 100"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "4E3E2E949C27BF60"
+					silent: true
+					title: "+100 Engineering experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "372774D81746BB15"
+					item: "advanced_ae:quantum_helmet"
+					type: "item"
+				}
+				{
+					id: "05B919104D646FE3"
+					item: "advanced_ae:quantum_chestplate"
+					type: "item"
+				}
+				{
+					id: "00FC5615F2EF3880"
+					item: "advanced_ae:quantum_leggings"
+					type: "item"
+				}
+				{
+					id: "390F1AC47888189B"
+					item: "advanced_ae:quantum_boots"
+					type: "item"
+				}
+			]
+			title: "&6Quantum Armor"
+			x: 29.35d
+			y: 21.5d
+		}
+		{
+			dependencies: ["1DE7472BB74BBC97"]
+			description: ["The Flight Card lets the armour fly on network power. Cards stack up to their own limits; the Quantum Armor's screen shows each card's level."]
+			id: "2592C8BA3455CD93"
+			optional: true
+			rewards: [
+				{
+					id: "03AA4FD04A8DF63D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "414E706AC8AA27E5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "15C89A59B5796E8A"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "4AD9136391E6216C"
+					item: "advanced_ae:flight_card"
+					type: "item"
+				}
+			]
+			title: "Quantum Cards"
+			x: 31.2d
+			y: 21.5d
+		}
+		{
+			dependencies: ["2F4DE31E91AD5365"]
+			description: ["&dApplied Flux&f: FE storage cells. A drive full of them is a battery the whole network shares, and a &eFlux Accessor&f pushes that power into machines next to it."]
+			id: "1BC8303D46FEED8E"
+			rewards: [
+				{
+					id: "1E5FCAA3DC9B5208"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "4786065646324046"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "77F0263102BD765B"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "234A0375D4217FE9"
+					item: "appflux:fe_1k_cell"
+					type: "item"
+				}
+			]
+			title: "Energy in the Network"
+			x: 19.35d
+			y: 38.25d
+		}
+		{
+			dependencies: ["1BC8303D46FEED8E"]
+			description: ["&dApplied Create&f: pattern providers for Create's machines, stress storage cells that bank rotation, and a Stress P2P tunnel that sends it down a cable."]
+			id: "22917761D057A11C"
+			rewards: [
+				{
+					id: "149A99D9A1BD219A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "05B65E782815A402"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "04DB99698A90588D"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "38CFEEF036FC7E95"
+					item: "appliedcreate:andesite_pattern_provider"
+					type: "item"
+				}
+			]
+			title: "Andesite Pattern Provider"
+			x: 21.45d
+			y: 38.25d
+		}
+		{
+			dependencies: ["22917761D057A11C"]
+			description: ["&dApplied Pneumatics&f: compressed air in ME cells, and an ME Pressure Interface that feeds PneumaticCraft machines from them."]
+			id: "057EF8812A4EEF21"
+			optional: true
+			rewards: [
+				{
+					id: "6A46FCCD341033F3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "20EF3D91FC374DCF"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "25DADF2FC1A9C5F4"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "4721C186737410B1"
+					item: "appliedpneumatics:air_cell_1k"
+					type: "item"
+				}
+				{
+					id: "5A70BD304D33784B"
+					item: "appliedpneumatics:me_pressure_interface_block"
+					type: "item"
+				}
+			]
+			title: "Air Cells"
+			x: 23.43d
+			y: 38.25d
+		}
+		{
+			dependencies: ["3F34C23ED65393F6"]
+			description: ["&dSchematic Energistics&f: put it next to Create's Schematicannon and the cannon takes its blocks from the ME network. Missing blocks can be crafted on the way."]
+			id: "1A28EA77EBEDAA47"
+			optional: true
+			rewards: [
+				{
+					id: "560066A010BADEAA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "6A1807DB7C320AF5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "68ACFB060982EB12"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "055C6DDD40F465C8"
+					item: "schematicenergistics:cannon_interface"
+					type: "item"
+				}
+			]
+			title: "The Cannon Interface"
+			x: 25.53d
+			y: 18.25d
+		}
+		{
+			dependencies: ["3771580523FFEAF6"]
+			description: ["An Infinity Range Booster in a wireless access point reaches anywhere in the same dimension; a Dimension Card reaches every dimension. Both cost nether stars."]
+			id: "3FF4775EAE83AB5F"
+			optional: true
+			rewards: [
+				{
+					id: "33F3AE9A6DEE3257"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "7438ED52F4B39BAD"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "4368A394280235FE"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "44D7B8B13D9CA80D"
+					item: "aeinfinitybooster:infinity_card"
+					type: "item"
+				}
+			]
+			title: "Infinite Range"
+			x: 21.45d
+			y: 29.25d
+		}
+		{
+			dependencies: ["09D1D3C976A1323C"]
+			description: ["&dBetter P2P&f: the Advanced Memory Card lists every P2P tunnel in the network, and links and renames them from one screen."]
+			id: "387AEFB2B75D36E3"
+			optional: true
+			rewards: [
+				{
+					id: "0450509F33539990"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "6B6B6FB7A48D5EA8"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s tech 35"
+					elevate_perms: true
+					icon: "minecraft:redstone"
+					id: "039943D222C8DFDC"
+					silent: true
+					title: "+35 Engineering experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "32A0834A548AF5A3"
+					item: "betterp2p:advanced_memory_card"
+					type: "item"
+				}
+			]
+			title: "Managing Tunnels"
+			x: 21.45d
+			y: 10.25d
 		}
 		{
 			dependencies: ["765EB5A5128C319E"]
@@ -1567,7 +2033,7 @@
 			]
 			title: "Silicon"
 			x: 5.35d
-			y: -0.03d
+			y: -0.22d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -1608,8 +2074,8 @@
 				}
 			]
 			title: "A Cell's Parts"
-			x: 12.35d
-			y: 5.2d
+			x: 12.85d
+			y: 5.56d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -1645,8 +2111,8 @@
 				}
 			]
 			title: "An Energy Cell"
-			x: 16.35d
-			y: 11.5d
+			x: 17.6d
+			y: 11.75d
 		}
 		{
 			dependencies: ["2478DF10156542CE"]
@@ -1688,7 +2154,7 @@
 			]
 			title: "Quartz Glass"
 			x: 7.1d
-			y: 22.5d
+			y: 26.5d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -1725,8 +2191,8 @@
 				}
 			]
 			title: "A Level Emitter"
-			x: 17.95d
-			y: 17.75d
+			x: 17.6d
+			y: 22.25d
 		}
 		{
 			dependencies: ["09D1D3C976A1323C"]
@@ -1776,8 +2242,8 @@
 				}
 			]
 			title: "A Quantum Bridge"
-			x: 19.95d
-			y: 8.25d
+			x: 21.45d
+			y: 7.0d
 		}
 		{
 			dependencies: ["0F718350477F2425"]
@@ -1814,8 +2280,8 @@
 				}
 			]
 			title: "View Cells"
-			x: 18.1d
-			y: 21.25d
+			x: 19.35d
+			y: 24.75d
 		}
 		{
 			dependencies: ["5A0E612D152BB08D"]
@@ -1853,8 +2319,8 @@
 				}
 			]
 			title: "The Matter Condenser"
-			x: 19.95d
-			y: 21.25d
+			x: 21.45d
+			y: 24.75d
 		}
 		{
 			dependencies: ["532B03367074855B"]
@@ -1892,8 +2358,8 @@
 				}
 			]
 			title: "A Singularity"
-			x: 21.93d
-			y: 21.25d
+			x: 23.43d
+			y: 24.75d
 		}
 		{
 			dependencies: ["6BA3D31D8CAF8C35"]
@@ -1932,7 +2398,7 @@
 			]
 			title: "Sky Stone"
 			x: 3.6d
-			y: -1.5d
+			y: -1.75d
 		}
 		{
 			dependencies: ["37075AEF205FCBD1"]
@@ -1974,7 +2440,7 @@
 			]
 			title: "Sky Stone Dust"
 			x: 5.35d
-			y: -1.5d
+			y: -1.75d
 		}
 		{
 			dependencies: ["576A2747C532F837"]
@@ -2016,7 +2482,7 @@
 			]
 			title: "Charged Quartz"
 			x: 1.85d
-			y: -1.5d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2054,8 +2520,8 @@
 				}
 			]
 			title: "Certus Dust"
-			x: 12.35d
-			y: -16.75d
+			x: 12.85d
+			y: -16.5d
 		}
 		{
 			dependencies: ["1BDFD49D59239C8B"]
@@ -2093,8 +2559,8 @@
 				}
 			]
 			title: "Fluid Housing"
-			x: 12.35d
-			y: 22.5d
+			x: 12.85d
+			y: 26.5d
 		}
 		{
 			dependencies: ["424D9F2F8E5D351F"]
@@ -2137,8 +2603,8 @@
 				}
 			]
 			title: "Fibre and Glass Cable"
-			x: 14.35d
-			y: -16.75d
+			x: 15.35d
+			y: -16.5d
 		}
 		{
 			dependencies: ["1BDFD49D59239C8B"]
@@ -2181,8 +2647,8 @@
 				}
 			]
 			title: "MEGA Housings"
-			x: 12.35d
-			y: 24.0d
+			x: 12.85d
+			y: 28.0d
 		}
 		{
 			dependencies: ["3A39DD0B2A3FF25E"]
@@ -2220,8 +2686,8 @@
 				}
 			]
 			title: "Spatial Pylons"
-			x: 16.35d
-			y: -18.25d
+			x: 17.6d
+			y: -18.0d
 		}
 		{
 			dependencies: ["5E8A993B4B640D30"]
@@ -2260,7 +2726,7 @@
 			]
 			title: "Vibration Chamber"
 			x: 7.1d
-			y: 21.0d
+			y: 25.0d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2303,8 +2769,8 @@
 				}
 			]
 			title: "Cores"
-			x: 12.35d
-			y: -13.25d
+			x: 12.85d
+			y: -18.5d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2342,8 +2808,8 @@
 				}
 			]
 			title: "Dense Energy Cell"
-			x: 12.35d
-			y: -10.0d
+			x: 12.85d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3A39DD0B2A3FF25E"]
@@ -2381,8 +2847,8 @@
 				}
 			]
 			title: "Smart Cable"
-			x: 16.35d
-			y: -16.75d
+			x: 17.6d
+			y: -16.5d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2420,8 +2886,8 @@
 				}
 			]
 			title: "P2P Tunnels: ME P2P Tunnel"
-			x: 13.95d
-			y: -1.25d
+			x: 14.45d
+			y: -10.25d
 		}
 		{
 			dependencies: ["3F34C23ED65393F6"]
@@ -2464,8 +2930,8 @@
 				}
 			]
 			title: "Crafting CPU Parts"
-			x: 24.03d
-			y: 15.0d
+			x: 25.53d
+			y: 15.25d
 		}
 		{
 			dependencies: ["7487181A1689FD1B"]
@@ -2508,8 +2974,8 @@
 				}
 			]
 			title: "Planes"
-			x: 14.35d
-			y: -13.25d
+			x: 15.35d
+			y: -18.5d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2547,8 +3013,8 @@
 				}
 			]
 			title: "Capacity Card"
-			x: 15.55d
-			y: -14.0d
+			x: 16.05d
+			y: -15.25d
 		}
 		{
 			dependencies: ["2556A877B95C7FA1"]
@@ -2586,8 +3052,8 @@
 				}
 			]
 			title: "4k Component"
-			x: 14.35d
-			y: 1.12d
+			x: 15.35d
+			y: 0.13d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2625,8 +3091,8 @@
 				}
 			]
 			title: "Crafting Card"
-			x: 15.55d
-			y: -12.75d
+			x: 16.05d
+			y: -13.75d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2664,8 +3130,8 @@
 				}
 			]
 			title: "Equal Distribution"
-			x: 12.35d
-			y: -0.25d
+			x: 14.45d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2556A877B95C7FA1"]
@@ -2703,8 +3169,8 @@
 				}
 			]
 			title: "A Fluid Cell"
-			x: 14.35d
-			y: 5.0d
+			x: 15.35d
+			y: 5.5d
 		}
 		{
 			dependencies: ["3A39DD0B2A3FF25E"]
@@ -2742,8 +3208,8 @@
 				}
 			]
 			title: "Dense Smart Cable"
-			x: 16.35d
-			y: -15.25d
+			x: 17.6d
+			y: -15.0d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2781,8 +3247,8 @@
 				}
 			]
 			title: "Fuzzy Card"
-			x: 15.55d
-			y: -11.25d
+			x: 12.85d
+			y: -0.25d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2820,8 +3286,8 @@
 				}
 			]
 			title: "Inverter Card"
-			x: 15.55d
-			y: -9.75d
+			x: 16.05d
+			y: -11.25d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -2859,8 +3325,8 @@
 				}
 			]
 			title: "ME IO Port"
-			x: 16.35d
-			y: 18.5d
+			x: 17.6d
+			y: 23.5d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2898,8 +3364,8 @@
 				}
 			]
 			title: "Redstone Card"
-			x: 15.55d
-			y: -8.25d
+			x: 16.05d
+			y: -9.75d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2937,8 +3403,8 @@
 				}
 			]
 			title: "A Small Spatial Cell"
-			x: 15.55d
-			y: -6.75d
+			x: 16.05d
+			y: -8.25d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -2976,8 +3442,8 @@
 				}
 			]
 			title: "Acceleration Card"
-			x: 15.55d
-			y: -5.25d
+			x: 16.05d
+			y: -6.75d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -3015,8 +3481,8 @@
 				}
 			]
 			title: "Overflow Destruction"
-			x: 15.55d
-			y: -3.75d
+			x: 16.05d
+			y: -5.25d
 		}
 		{
 			dependencies: ["1B011D831E17FB1D"]
@@ -3054,8 +3520,8 @@
 				}
 			]
 			title: "16k Component"
-			x: 16.35d
-			y: 3.5d
+			x: 17.6d
+			y: 2.25d
 		}
 		{
 			dependencies: ["320273E98A7867A9"]
@@ -3093,8 +3559,8 @@
 				}
 			]
 			title: "The ME Chest"
-			x: 16.35d
-			y: 19.75d
+			x: 17.6d
+			y: 24.75d
 		}
 		{
 			dependencies: ["1B011D831E17FB1D"]
@@ -3132,8 +3598,8 @@
 				}
 			]
 			title: "Colour Applicator"
-			x: 16.35d
-			y: -1.0d
+			x: 17.6d
+			y: -2.25d
 		}
 		{
 			dependencies: ["1B011D831E17FB1D"]
@@ -3171,8 +3637,8 @@
 				}
 			]
 			title: "4k Fluid Cell"
-			x: 16.35d
-			y: 0.5d
+			x: 17.6d
+			y: -0.75d
 		}
 		{
 			dependencies: ["1B011D831E17FB1D"]
@@ -3210,8 +3676,8 @@
 				}
 			]
 			title: "Matter Cannon"
-			x: 16.35d
-			y: 2.0d
+			x: 17.6d
+			y: 0.75d
 		}
 		{
 			dependencies: ["3AAB08583FB4BF55"]
@@ -3249,8 +3715,8 @@
 				}
 			]
 			title: "The Big Spatial Cell"
-			x: 15.55d
-			y: -2.25d
+			x: 16.05d
+			y: -3.75d
 		}
 		{
 			dependencies: ["0D102BD435B7AC9C"]
@@ -3288,8 +3754,8 @@
 				}
 			]
 			title: "64k Component"
-			x: 18.1d
-			y: 5.0d
+			x: 19.35d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0D102BD435B7AC9C"]
@@ -3327,8 +3793,8 @@
 				}
 			]
 			title: "16k Fluid Cell"
-			x: 18.1d
-			y: 3.5d
+			x: 19.35d
+			y: 2.25d
 		}
 		{
 			dependencies: ["0F718350477F2425"]
@@ -3366,8 +3832,8 @@
 				}
 			]
 			title: "Wireless Crafting"
-			x: 18.1d
-			y: 22.75d
+			x: 19.35d
+			y: 26.25d
 		}
 		{
 			dependencies: ["065782F4863314FD"]
@@ -3405,8 +3871,8 @@
 				}
 			]
 			title: "256k Component"
-			x: 19.95d
-			y: 5.0d
+			x: 21.45d
+			y: 3.75d
 		}
 		{
 			dependencies: ["065782F4863314FD"]
@@ -3444,8 +3910,8 @@
 				}
 			]
 			title: "64k Fluid Cell"
-			x: 19.95d
-			y: 6.5d
+			x: 21.45d
+			y: 5.25d
 		}
 		{
 			dependencies: ["327CCAB5966E1105"]
@@ -3483,8 +3949,8 @@
 				}
 			]
 			title: "256k Fluid Cell"
-			x: 21.93d
-			y: 5.0d
+			x: 23.43d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0865173F40C57D94"]
@@ -3522,8 +3988,8 @@
 				}
 			]
 			title: "4M Component"
-			x: 19.95d
-			y: 25.81d
+			x: 21.45d
+			y: 35.19d
 		}
 		{
 			dependencies: ["0865173F40C57D94"]
@@ -3561,8 +4027,8 @@
 				}
 			]
 			title: "1M Fluid Cell"
-			x: 19.95d
-			y: 24.5d
+			x: 21.45d
+			y: 36.5d
 		}
 		{
 			dependencies: ["0678DDC2728C6021"]
@@ -3600,8 +4066,8 @@
 				}
 			]
 			title: "16M Component"
-			x: 21.93d
-			y: 27.12d
+			x: 23.43d
+			y: 33.87d
 		}
 		{
 			dependencies: ["0678DDC2728C6021"]
@@ -3639,8 +4105,8 @@
 				}
 			]
 			title: "4M Fluid Cell"
-			x: 21.93d
-			y: 24.25d
+			x: 23.43d
+			y: 35.25d
 		}
 		{
 			dependencies: ["0678DDC2728C6021"]
@@ -3678,8 +4144,8 @@
 				}
 			]
 			title: "4M Item Cell"
-			x: 21.93d
-			y: 25.75d
+			x: 23.43d
+			y: 36.75d
 		}
 		{
 			dependencies: ["3E2DF4DF8C51FD6B"]
@@ -3717,8 +4183,8 @@
 				}
 			]
 			title: "64M Component"
-			x: 24.03d
-			y: 28.5d
+			x: 25.53d
+			y: 32.5d
 		}
 		{
 			dependencies: ["3E2DF4DF8C51FD6B"]
@@ -3756,8 +4222,8 @@
 				}
 			]
 			title: "16M Fluid Cell"
-			x: 24.03d
-			y: 25.5d
+			x: 25.53d
+			y: 34.0d
 		}
 		{
 			dependencies: ["3E2DF4DF8C51FD6B"]
@@ -3795,8 +4261,8 @@
 				}
 			]
 			title: "16M Item Cell"
-			x: 24.03d
-			y: 27.0d
+			x: 25.53d
+			y: 35.5d
 		}
 		{
 			dependencies: ["368DA1D6B2E238EE"]
@@ -3834,8 +4300,8 @@
 				}
 			]
 			title: "256M Component"
-			x: 26.0d
-			y: 27.0d
+			x: 27.5d
+			y: 31.0d
 		}
 		{
 			dependencies: ["368DA1D6B2E238EE"]
@@ -3873,8 +4339,8 @@
 				}
 			]
 			title: "64M Fluid Cell"
-			x: 26.0d
-			y: 28.5d
+			x: 27.5d
+			y: 32.5d
 		}
 		{
 			dependencies: ["368DA1D6B2E238EE"]
@@ -3912,8 +4378,8 @@
 				}
 			]
 			title: "64M Item Cell"
-			x: 26.0d
-			y: 30.0d
+			x: 27.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["4AD46250011CCAEE"]
@@ -3951,8 +4417,8 @@
 				}
 			]
 			title: "256M Fluid Cell"
-			x: 27.75d
-			y: 27.0d
+			x: 29.35d
+			y: 31.0d
 		}
 	]
 	subtitle: ["Store everything as energy. Craft anything on demand."]

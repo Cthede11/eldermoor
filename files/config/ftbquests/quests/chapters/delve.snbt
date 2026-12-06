@@ -17,6 +17,8 @@
 				"Iron, copper and coal are high. Gold, redstone and lapis are lower. Diamonds, and most of the new metals, sit in the deepslate near the bottom."
 				""
 				"&7Hover an ore and press U to see every use for it."
+				""
+				"&7This chapter was opened by &fSettled In&7 in &fFirst Days&7."
 			]
 			hide_until_deps_complete: true
 			id: "4C3D2328CB128969"

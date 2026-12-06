@@ -7,7 +7,20 @@
 	id: "47DBECC4D899C692"
 	images: [ ]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "7044229A7C5C967F"
+			linked_quest: "243BFEECB44BBAA2"
+			x: 13.5d
+			y: 1.25d
+		}
+		{
+			id: "20F2BA2F4BFD8123"
+			linked_quest: "0A3F4F1DAA13904B"
+			x: 17.75d
+			y: -0.75d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["568A179A4BEAAA6B"]
@@ -19,6 +32,8 @@
 				"Your reward here is a &6Supply Camp&f and a &6Build Tool&f. Prefer the coast? Craft a &6Supply Ship&f instead - it needs open water."
 				""
 				"&cPick your spot carefully!&f Flat land, away from other colonies and from big dungeons, with trees and stone nearby."
+				""
+				"&7This chapter was opened by &fPath of the Colonist&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "0D75A0087DFCFCA4"
@@ -386,6 +401,8 @@
 				"Have your builder construct the Town Hall itself. The Town Hall's level caps the colony's size and lets you manage citizens, permissions, work orders and happiness."
 				""
 				"Building levels matter: most huts can not exceed the level of the Builder's Hut that builds them, and the Builder's Hut can not exceed the Town Hall."
+				""
+				"&7Completing this opens &eA Working Town&7 in your quest book."
 			]
 			id: "0DAD8B729E18A40B"
 			rewards: [
@@ -1214,6 +1231,8 @@
 				"Wood, stone, food, storage, guards and ten souls who call this place home. You have a village."
 				""
 				"Next: put everyone to work in &aA Working Town&f, and prepare your defences in &cWalls \\& Wardens&f."
+				""
+				"&7Also counts towards &fVillage Elder&7 (The Crossroads)."
 			]
 			id: "1957B990BC313A5F"
 			rewards: [

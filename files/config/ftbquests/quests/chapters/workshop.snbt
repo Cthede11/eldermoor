@@ -7,7 +7,105 @@
 	id: "51956680326C6F18"
 	images: [ ]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "2559B7E137A2CB82"
+			linked_quest: "5BAE3649E3F55F78"
+			x: 6.5d
+			y: -3.75d
+		}
+		{
+			id: "1CF067A839720EAF"
+			linked_quest: "36CDCFE3AA7F3387"
+			x: 10.8d
+			y: 2.75d
+		}
+		{
+			id: "0902C8D3EF67E11E"
+			linked_quest: "713BD78E09C09942"
+			x: 11.55d
+			y: -1.0d
+		}
+		{
+			id: "234C57D0439F0A2F"
+			linked_quest: "01F6DE8D0D0469E0"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "34B862A09D3A36AF"
+			linked_quest: "3D78587EDFAB71CC"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "6EEA588AC1AD880D"
+			linked_quest: "4C67A64907836382"
+			size: 0.75d
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "1B7AC2773001E5C4"
+			linked_quest: "1F9023F13D94A5A8"
+			x: 10.8d
+			y: -3.0d
+		}
+		{
+			id: "5CDC000686C224B1"
+			linked_quest: "075ABA84641DA882"
+			x: 10.8d
+			y: 1.0d
+		}
+		{
+			id: "1E02224885E9D5B0"
+			linked_quest: "58310D14C3C076A7"
+			x: 15.6d
+			y: 4.0d
+		}
+		{
+			id: "458013591634D4F0"
+			linked_quest: "7918464719147538"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "783CF1AF2C6E1D34"
+			linked_quest: "071A664F3F7D778E"
+			x: 15.6d
+			y: -2.25d
+		}
+		{
+			id: "51504FDC2726014A"
+			linked_quest: "01F3C034504B67E3"
+			x: 15.6d
+			y: 0.25d
+		}
+		{
+			id: "3ACB268A6C82E9C5"
+			linked_quest: "0BB10B3BC59ADC94"
+			x: 16.1d
+			y: 2.75d
+		}
+		{
+			id: "310377F589B6E10F"
+			linked_quest: "576A2747C532F837"
+			x: 20.4d
+			y: -1.0d
+		}
+		{
+			id: "77B769D75314CC5B"
+			linked_quest: "51A7D3CCE1E90C6C"
+			x: 3.6d
+			y: 7.0d
+		}
+		{
+			id: "2E0038A5DAE8866F"
+			linked_quest: "1C1B485D735A4F2A"
+			x: 20.4d
+			y: 2.0d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["4858C3A8E8B424FF"]
@@ -19,6 +117,8 @@
 				"The doors go from left to right: hand tools and waterwheels first, electricity next, and the machines that eat a mountain last."
 				""
 				"&7One metal, one item: whichever mod's machine makes steel, it is the same steel."
+				""
+				"&7This chapter was opened by &fPath of the Engineer&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "6369B33338F3C4EC"
@@ -106,7 +206,7 @@
 				}
 			]
 			title: "&aRotation"
-			x: 2.5d
+			x: 4.0d
 			y: -3.0d
 		}
 		{
@@ -152,7 +252,7 @@
 				}
 			]
 			title: "&eMolten Metal"
-			x: 2.5d
+			x: 4.0d
 			y: -1.0d
 		}
 		{
@@ -200,7 +300,7 @@
 				}
 			]
 			title: "&fThe Mallet"
-			x: 2.5d
+			x: 4.0d
 			y: 1.0d
 		}
 		{
@@ -245,7 +345,7 @@
 				}
 			]
 			title: "&6A Second Chance"
-			x: 2.5d
+			x: 4.0d
 			y: 3.0d
 		}
 		{
@@ -290,7 +390,7 @@
 				}
 			]
 			title: "&6Dwarven Fire"
-			x: 5.5d
+			x: 8.8d
 			y: -3.0d
 		}
 		{
@@ -337,7 +437,7 @@
 				}
 			]
 			title: "&eBrass"
-			x: 5.5d
+			x: 8.8d
 			y: -1.0d
 		}
 		{
@@ -389,7 +489,7 @@
 				}
 			]
 			title: "&3Deep Water"
-			x: 5.5d
+			x: 8.8d
 			y: 1.0d
 		}
 		{
@@ -434,7 +534,7 @@
 				}
 			]
 			title: "&6The Engineer's Hammer"
-			x: 8.5d
+			x: 13.6d
 			y: -2.0d
 		}
 		{
@@ -481,7 +581,7 @@
 				}
 			]
 			title: "&bOsmium"
-			x: 8.5d
+			x: 13.6d
 			y: 0.0d
 		}
 		{
@@ -532,7 +632,7 @@
 				}
 			]
 			title: "&dCertus Quartz"
-			x: 11.5d
+			x: 18.4d
 			y: -1.0d
 		}
 		{
@@ -581,7 +681,7 @@
 				}
 			]
 			title: "&7The First Explosion"
-			x: 2.5d
+			x: 4.0d
 			y: 5.0d
 		}
 		{
@@ -626,7 +726,7 @@
 				}
 			]
 			title: "&bA Computer"
-			x: 1.0d
+			x: 1.6d
 			y: 7.0d
 		}
 		{
@@ -673,7 +773,7 @@
 				}
 			]
 			title: "&aBrass Casing"
-			x: 5.5d
+			x: 8.8d
 			y: 3.0d
 		}
 		{
@@ -719,7 +819,7 @@
 				}
 			]
 			title: "&dDielectric Paste"
-			x: 8.5d
+			x: 13.6d
 			y: 2.0d
 		}
 		{
@@ -771,7 +871,7 @@
 				}
 			]
 			title: "&cGunpowder"
-			x: 8.5d
+			x: 13.6d
 			y: 4.0d
 		}
 		{
@@ -817,7 +917,7 @@
 				}
 			]
 			title: "&5Draconium"
-			x: 11.5d
+			x: 18.4d
 			y: 2.0d
 		}
 		{
@@ -869,7 +969,7 @@
 				}
 			]
 			title: "&6&lOne Workshop"
-			x: 2.5d
+			x: 4.0d
 			y: -5.5d
 		}
 		{
@@ -925,7 +1025,7 @@
 				}
 			]
 			title: "A Pipe That Fits Everything"
-			x: 5.0d
+			x: 8.0d
 			y: -5.5d
 		}
 		{
@@ -974,7 +1074,7 @@
 				}
 			]
 			title: "Anything That Flows"
-			x: 7.25d
+			x: 11.6d
 			y: -5.5d
 		}
 		{
@@ -1025,7 +1125,7 @@
 				}
 			]
 			title: "One Kind of Electricity"
-			x: 9.5d
+			x: 15.2d
 			y: -5.5d
 		}
 		{
@@ -1073,7 +1173,7 @@
 				}
 			]
 			title: "The Universal Pipe"
-			x: 11.75d
+			x: 18.8d
 			y: -5.5d
 		}
 		{
@@ -1083,7 +1183,6 @@
 				""
 				"To &ostore&f them with everything else, Applied Mekanistics puts them in the ME network: see &dApplied Energistics 2&f."
 			]
-			hide_dependency_lines: true
 			id: "024AEBC2A0706D3A"
 			optional: true
 			rewards: [
@@ -1118,8 +1217,8 @@
 				}
 			]
 			title: "Gases"
-			x: 14.0d
-			y: -5.5d
+			x: 9.5d
+			y: -4.75d
 		}
 		{
 			dependencies: ["2CE822F0862AB78C"]
@@ -1166,7 +1265,7 @@
 				}
 			]
 			title: "Any Ore, Any Machine"
-			x: 5.0d
+			x: 8.0d
 			y: -7.25d
 		}
 		{
@@ -1210,7 +1309,7 @@
 				}
 			]
 			title: "One Oil"
-			x: 7.25d
+			x: 11.6d
 			y: -7.25d
 		}
 		{
@@ -1222,7 +1321,6 @@
 				"&7&fAlternator&7 - Made at: &fMechanical Crafters &7from &fCapacitor, Iron Plate x6, Iron Rod, Copper Spool x3, Andesite Alloy"
 				"&7&fElectric Motor&7 - Made at: &fMechanical Crafters &7from &fAndesite Alloy, Capacitor, Brass Plate x6, Iron Rod, Copper Spool x3"
 			]
-			hide_dependency_lines: true
 			id: "00C9F5A24A3CF1A1"
 			rewards: [
 				{
@@ -1266,7 +1364,7 @@
 				}
 			]
 			title: "Rotation to Electricity"
-			x: 9.5d
+			x: 15.2d
 			y: -7.25d
 		}
 		{
@@ -1276,7 +1374,6 @@
 				""
 				"With these, a PneumaticCraft workshop needs no coal at all once another mod makes your power."
 			]
-			hide_dependency_lines: true
 			id: "58CA512F8825E853"
 			optional: true
 			rewards: [
@@ -1315,8 +1412,8 @@
 				}
 			]
 			title: "Pressure to Electricity"
-			x: 11.75d
-			y: -7.25d
+			x: 5.5d
+			y: -4.75d
 		}
 		{
 			dependencies: ["2CE822F0862AB78C"]
@@ -1327,7 +1424,6 @@
 				""
 				"A Pattern Provider against a machine turns it into a step of an automatic recipe, whichever mod the machine is from."
 			]
-			hide_dependency_lines: true
 			id: "5A662603F87AED28"
 			rewards: [
 				{
@@ -1375,8 +1471,8 @@
 				}
 			]
 			title: "One Place for Everything"
-			x: 14.0d
-			y: -7.25d
+			x: 5.5d
+			y: -7.0d
 		}
 	]
 	subtitle: ["Sixteen kinds of machinery, each behind its own door"]

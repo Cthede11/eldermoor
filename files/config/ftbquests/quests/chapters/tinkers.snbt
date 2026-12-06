@@ -17,6 +17,8 @@
 				"You were handed &6Materials and You&f when you arrived. It, and the books that follow, are the real manual."
 				""
 				"&7Tetra reshapes a tool piece by piece; Tinkers builds one from a recipe of parts and then stacks modifiers on it. Use either. Use both."
+				""
+				"&7This chapter was opened by &fMolten Metal&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "4C67A64907836382"
@@ -409,7 +411,7 @@
 			]
 			title: "Casts"
 			x: 8.85d
-			y: -2.94d
+			y: -4.69d
 		}
 		{
 			dependencies: ["4A08800A7F734E63"]
@@ -630,7 +632,7 @@
 				}
 			]
 			title: "Broad Tools"
-			x: 14.1d
+			x: 14.2d
 			y: -2.94d
 		}
 		{
@@ -671,7 +673,7 @@
 				}
 			]
 			title: "Abilities"
-			x: 14.1d
+			x: 14.2d
 			y: -1.44d
 		}
 		{
@@ -872,7 +874,7 @@
 				}
 			]
 			title: "Armour That Takes Modifiers"
-			x: 14.1d
+			x: 14.2d
 			y: 0.06d
 		}
 		{
@@ -925,7 +927,7 @@
 				}
 			]
 			title: "&6The Foundry"
-			x: 17.6d
+			x: 17.8d
 			y: -2.94d
 		}
 		{
@@ -969,7 +971,7 @@
 				}
 			]
 			title: "The Alloyer"
-			x: 19.35d
+			x: 19.55d
 			y: -4.44d
 		}
 		{
@@ -1010,7 +1012,7 @@
 				}
 			]
 			title: "Blazing Blood"
-			x: 19.35d
+			x: 19.55d
 			y: -1.44d
 		}
 		{
@@ -1059,7 +1061,7 @@
 				}
 			]
 			title: "Cobalt"
-			x: 19.35d
+			x: 19.55d
 			y: -2.94d
 		}
 		{
@@ -1120,7 +1122,7 @@
 				}
 			]
 			title: "Manyullyn, Hepatizon, Queen's Slime"
-			x: 21.1d
+			x: 21.3d
 			y: -2.94d
 		}
 		{
@@ -1170,7 +1172,7 @@
 				}
 			]
 			title: "Netherite Tier"
-			x: 22.85d
+			x: 23.05d
 			y: -2.94d
 		}
 		{
@@ -1269,8 +1271,121 @@
 				}
 			]
 			title: "&e&lMaster Tinker"
-			x: 24.83d
+			x: 25.03d
 			y: -2.94d
+		}
+		{
+			dependencies: ["3EF2D076115041C0"]
+			description: ["&dConstruct's Casting&f: Tinkers tools for Iron's Spells. A wand, a battlestaff and two spellbooks, built from parts like any other tool, with materials that add spell power and cooldown reduction."]
+			id: "31B404E4461813AF"
+			rewards: [
+				{
+					id: "1A8E470D9475DAB5"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "4D11C0E234D6D301"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s forging 35"
+					elevate_perms: true
+					icon: "minecraft:anvil"
+					id: "2B102A820F203E32"
+					silent: true
+					title: "+35 Forging experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2280772E189D7E44"
+					item: "constructs_casting:wand"
+					type: "item"
+				}
+			]
+			title: "Construct's Casting"
+			x: 10.6d
+			y: -4.69d
+		}
+		{
+			dependencies: ["31B404E4461813AF"]
+			description: ["Spell slots come from the book's plating; spell power from its cover."]
+			id: "3BBCFC3755C2BD71"
+			rewards: [
+				{
+					id: "2E7CBE9E6FF3C42F"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "5D2DE27FE5AEB320"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s forging 35"
+					elevate_perms: true
+					icon: "minecraft:anvil"
+					id: "090CB1DE33AA92B9"
+					silent: true
+					title: "+35 Forging experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1FF7DA9C51F9773C"
+					item: "constructs_casting:travellers_spellbook"
+					type: "item"
+				}
+			]
+			title: "A Tinkered Spellbook"
+			x: 12.35d
+			y: -4.69d
+		}
+		{
+			dependencies: ["3BBCFC3755C2BD71"]
+			id: "326EB9D852F605ED"
+			rewards: [
+				{
+					id: "302DC9A88FD88335"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "1A75144C614A79D1"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s forging 100"
+					elevate_perms: true
+					icon: "minecraft:anvil"
+					id: "5B3B7F2C380FA96A"
+					silent: true
+					title: "+100 Forging experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "A melee staff that casts."
+			tasks: [
+				{
+					id: "48DCF82BF2416D9B"
+					item: "constructs_casting:battlestaff"
+					type: "item"
+				}
+			]
+			title: "The Battlestaff"
+			x: 14.2d
+			y: -4.69d
 		}
 		{
 			dependencies: ["7852EAB0D34E5EFF"]
@@ -1401,7 +1516,7 @@
 				}
 			]
 			title: "Scorched Bricks"
-			x: 15.85d
+			x: 16.05d
 			y: -2.94d
 		}
 		{

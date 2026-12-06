@@ -18,6 +18,8 @@
 				""
 				"Getting there takes darkstone, a strange dust and a smithing table you will not get back."
 				"&7Made at: &fClibano &7from &fany arcane crystal ores"
+				""
+				"&7This chapter was opened by &fArcane Crystals&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "41C69551E233AA7F"
@@ -967,7 +969,11 @@
 				"0C44DED2BCE5D03C"
 				"381F13FD44D9EA12"
 			]
-			description: ["The forge built, an Eternal Stella made, and Draco Arcanus on your back."]
+			description: [
+				"The forge built, an Eternal Stella made, and Draco Arcanus on your back."
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads), &fMagus&7 (The Crossroads) and &fArchmage&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "0933FBF2BA37E792"
 			rewards: [

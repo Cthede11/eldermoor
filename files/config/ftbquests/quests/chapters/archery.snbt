@@ -15,6 +15,8 @@
 				"Drawing a bow costs stamina, and a &equiver&f keeps arrows out of your inventory. Beyond that, Eldermoor has a wall of special bows: each has its own trick, most are crafted from boss drops and rare finds."
 				""
 				"This page is a collection. Take them in any order."
+				""
+				"&7This chapter was opened by &fPath of the Warrior&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "4967742811F5EA0E"
@@ -298,6 +300,11 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: [
+				"Deals extra damage to passive animals - cows, pigs, sheep, chickens and rabbits. A hunter's tool, not a soldier's."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "760D910F11D14732"
 			rewards: [
 				{
@@ -321,7 +328,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "671AF44FD4B008A5"
@@ -335,6 +341,11 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: [
+				"&eMagnetic Pulse&f: its arrows pull enemies towards the point of impact."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "3F1103F88CF2E4B2"
 			rewards: [
 				{
@@ -358,7 +369,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "6C33F23A5BC526BB"
@@ -372,6 +382,7 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "4258E8F9EF9994FE"
 			rewards: [
 				{
@@ -395,7 +406,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Releases a burst of arrows in every direction at once."
 			tasks: [
 				{
 					id: "589A1A7C661037BD"
@@ -409,6 +420,7 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "293539DF55E11056"
 			rewards: [
 				{
@@ -432,7 +444,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Light the way: a bow for caves and long nights."
 			tasks: [
 				{
 					id: "5644043EA59C3A5B"
@@ -446,6 +458,7 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "1EF979D7BA5AA148"
 			rewards: [
 				{
@@ -469,7 +482,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "&eGale Burst&f: hitting an enemy or a surface grants you a tailwind."
 			tasks: [
 				{
 					id: "755940133042B9AE"
@@ -483,6 +496,7 @@
 		}
 		{
 			dependencies: ["0BE59ED1A676E9CE"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "587D631760D26D21"
 			rewards: [
 				{
@@ -512,7 +526,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "An ancient relic of the gods: infinite arrows and more damage."
 			tasks: [
 				{
 					id: "00527AF733E5CABB"
@@ -560,6 +574,7 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "150BCB8EBA013D82"
 			rewards: [
 				{
@@ -583,7 +598,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Flaming arrows that end in fiery explosions."
 			tasks: [
 				{
 					id: "7B9332F8FC0F9988"
@@ -597,6 +612,11 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: [
+				"Frost arrows slow enemies, and freeze them on a full charge. Drawing it gives you Frost Walker."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "458B4CA9A663D3AA"
 			rewards: [
 				{
@@ -620,7 +640,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "53A238855576BA4C"
@@ -634,6 +653,7 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "2598399674082896"
 			rewards: [
 				{
@@ -657,7 +677,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Shoots underwater as well as a normal bow does in air."
 			tasks: [
 				{
 					id: "10E3CDB32A576CA9"
@@ -671,6 +691,11 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: [
+				"Aim at the ground near an enemy: the arrow raises a fire tornado."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "74C001118832BD11"
 			rewards: [
 				{
@@ -694,7 +719,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "17524ACB80583826"
@@ -708,6 +732,7 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "55C0A4E332551E78"
 			rewards: [
 				{
@@ -731,7 +756,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Its arrows leave a poisonous cloud behind."
 			tasks: [
 				{
 					id: "305ED6CD0581771D"
@@ -745,6 +770,7 @@
 		}
 		{
 			dependencies: ["50DF2C304FA7E5B6"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "5D5ADCC79ADF1AC0"
 			rewards: [
 				{
@@ -774,7 +800,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "A bow of the Elements row. Its tooltip lists its power."
 			tasks: [
 				{
 					id: "6DA962C31C235D15"
@@ -822,6 +848,7 @@
 		}
 		{
 			dependencies: ["4FB8316FF6E9C4D5"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "5F3F5AEDB1C4869F"
 			rewards: [
 				{
@@ -845,7 +872,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "A bow of the Shadow row. Its tooltip lists its power."
 			tasks: [
 				{
 					id: "6ABC9021560039D2"
@@ -859,6 +886,7 @@
 		}
 		{
 			dependencies: ["775C9504B43955B2"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "4BEFF80D7450DAAB"
 			rewards: [
 				{
@@ -882,7 +910,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Crafted around the &eCursed Stone&f, a legendary find."
 			tasks: [
 				{
 					id: "652CF19183E82F8B"
@@ -896,6 +924,7 @@
 		}
 		{
 			dependencies: ["4FB8316FF6E9C4D5"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "79725DEB6C624D6B"
 			rewards: [
 				{
@@ -919,7 +948,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "No real power is left in it... yet. Its tooltip says more."
 			tasks: [
 				{
 					id: "1E70F21D5BB868D4"
@@ -933,6 +962,11 @@
 		}
 		{
 			dependencies: ["4FB8316FF6E9C4D5"]
+			description: [
+				"Fires on &eSoul Fragments&f. Marks enemies: marked foes take more damage, show through walls and explode when they die. Full-charge shots leave a spectral zone that slows."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "55D132F66A5427F0"
 			rewards: [
 				{
@@ -956,7 +990,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "2CB4338C954BD570"
@@ -970,6 +1003,7 @@
 		}
 		{
 			dependencies: ["4FB8316FF6E9C4D5"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "1364D6601C5183E4"
 			rewards: [
 				{
@@ -993,7 +1027,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Fires two arrows at once: one of light, one of darkness."
 			tasks: [
 				{
 					id: "59D5BD2F8E67D422"
@@ -1007,6 +1041,11 @@
 		}
 		{
 			dependencies: ["4FB8316FF6E9C4D5"]
+			description: [
+				"Costs health to fire. Its energy arrows drain life from everything near the target."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "6D719BD0C1905F77"
 			rewards: [
 				{
@@ -1036,7 +1075,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "36848FFEF6883679"
@@ -1084,6 +1122,7 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "1A2F462918CEBC19"
 			rewards: [
 				{
@@ -1107,7 +1146,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Fires three arrows in a spread, with extra arcane damage."
 			tasks: [
 				{
 					id: "02D755D19B448464"
@@ -1121,6 +1160,7 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "1571A3D49B2399CC"
 			rewards: [
 				{
@@ -1144,7 +1184,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Its arrows ignore a third of the target's armour."
 			tasks: [
 				{
 					id: "21A6229D0E2FECDB"
@@ -1158,6 +1198,7 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "41011006C61718C8"
 			rewards: [
 				{
@@ -1181,7 +1222,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Grants bonus experience whenever it hits."
 			tasks: [
 				{
 					id: "751E743CC2EEF73B"
@@ -1195,6 +1236,11 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: [
+				"Spectral arrows pass through the first block in their way and still hit what is behind it."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "309ACA13ED740709"
 			rewards: [
 				{
@@ -1218,7 +1264,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "5A952BFCDBFBD125"
@@ -1232,6 +1277,11 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: [
+				"Strong arrows that ricochet; the Ricochet enchantment (this bow only) makes them bounce further."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "35BB788F9F59C4EF"
 			rewards: [
 				{
@@ -1255,7 +1305,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "52D30FA3E7B3493C"
@@ -1269,6 +1318,11 @@
 		}
 		{
 			dependencies: ["2DC1A19B908CB186"]
+			description: [
+				"Needs &eRift Shards&f as well as arrows: right-click a shard to charge the bow."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "1EBAD0A72F9B8A2A"
 			rewards: [
 				{
@@ -1298,7 +1352,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "0ECC62783C00CAAC"
@@ -1346,6 +1399,11 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: [
+				"A charged arrow that leaves a cloud of dragon's breath where it lands."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "52C18AA0D705828E"
 			rewards: [
 				{
@@ -1369,7 +1427,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "5689FC359943B82B"
@@ -1383,6 +1440,7 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "2547A294F354B4FE"
 			rewards: [
 				{
@@ -1406,7 +1464,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "Fires homing shulker blasts."
 			tasks: [
 				{
 					id: "28399DA2FF116C14"
@@ -1420,6 +1478,7 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "7F054BF2D14C9338"
 			rewards: [
 				{
@@ -1443,7 +1502,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "A direct hit calls lightning down on the target."
 			tasks: [
 				{
 					id: "6A21210088A4CA25"
@@ -1457,6 +1516,7 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: ["&7Press &fR&7 on it for the recipe."]
 			id: "2F9F670E431C8AF9"
 			rewards: [
 				{
@@ -1480,7 +1540,7 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
+			subtitle: "A full charge ends in an &eAether Burst&f where the arrow lands."
 			tasks: [
 				{
 					id: "78529B1ED3D7725C"
@@ -1494,6 +1554,11 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: [
+				"Deals extra damage to raiders: pillagers, vindicators, evokers, ravagers, illusioners and witches."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "74E7C5D97E8F2701"
 			rewards: [
 				{
@@ -1517,7 +1582,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "262FFFC6530C1B47"
@@ -1531,6 +1595,11 @@
 		}
 		{
 			dependencies: ["31589607D39ED541"]
+			description: [
+				"Costs experience to fire. Radiant arrows burn the undead, heal allies and blind enemies."
+				""
+				"&7Press &fR&7 on it for the recipe."
+			]
 			id: "43027423FBAB1503"
 			rewards: [
 				{
@@ -1560,7 +1629,6 @@
 					type: "command"
 				}
 			]
-			subtitle: "Check its recipe with &eR&f - and its tooltip for what it does."
 			tasks: [
 				{
 					id: "7FC71DA9DA581D0C"

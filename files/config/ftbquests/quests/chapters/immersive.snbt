@@ -15,6 +15,8 @@
 				"Immersive Engineering is tech you can see: multiblocks you build block by block and then &ehit with the hammer&f to form."
 				""
 				"The &6Engineer's Manual&f (your reward) shows every multiblock layer by layer. Keep it handy."
+				""
+				"&7This chapter was opened by &fThe Engineer's Hammer&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "071A664F3F7D778E"
@@ -1415,7 +1417,11 @@
 				"4B3A9401FDFBA779"
 				"7C622E287E08C386"
 			]
-			description: ["Steel flows, the excavator turns and the diesel generators roar. Immersive Engineering: mastered."]
+			description: [
+				"Steel flows, the excavator turns and the diesel generators roar. Immersive Engineering: mastered."
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads), &fJourneyman Engineer&7 (The Crossroads) and &fMaster Engineer&7 (The Crossroads)."
+			]
 			id: "584794403BA5BF6B"
 			rewards: [
 				{

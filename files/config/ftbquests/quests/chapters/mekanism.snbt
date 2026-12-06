@@ -16,6 +16,8 @@
 				""
 				"Also keep an eye out for &eTin&f, &eLead&f, &eUranium&f and &eFluorite&f."
 				"&7Made at: &fArc Furnace &7from &fRaw Osmium Block"
+				""
+				"&7This chapter was opened by &fOsmium&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "01F3C034504B67E3"
@@ -1627,7 +1629,6 @@
 				""
 				"&cEldermoor recipe:&f each piece is built around the matching piece of &6Ignitium&f armour, forged from what &cIgnis&f drops in Act III. The best armour in the pack waits behind one of its hardest fights."
 			]
-			hide_dependency_lines: true
 			id: "16ACEBD6F134350B"
 			rewards: [
 				{
@@ -1692,8 +1693,8 @@
 				}
 			]
 			title: "&6The MekaSuit"
-			x: 37.53d
-			y: 3.63d
+			x: 43.55d
+			y: -3.75d
 		}
 		{
 			dependencies: [
@@ -1701,7 +1702,11 @@
 				"27A92138C98758D5"
 				"567F2BA6577ED181"
 			]
-			description: ["Five ingots per ore, a miner that needs no shafts and clean power. Mekanism: mastered."]
+			description: [
+				"Five ingots per ore, a miner that needs no shafts and clean power. Mekanism: mastered."
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads), &fJourneyman Engineer&7 (The Crossroads) and &fMaster Engineer&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "6C0C0F9380942EA7"
 			rewards: [

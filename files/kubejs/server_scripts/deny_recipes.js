@@ -16,6 +16,9 @@ ServerEvents.recipes(event => {
     event.remove({ id: "runes:empty_pill" })
     event.remove({ id: "bosses_of_mass_destruction:brimstone_nectar" })
     event.remove({ id: "irons_spellbooks:eldritch_manuscript" });
+    // Tinkers' Levelling: every tool has "improvable" as a trait (Eldermoor Tweaks 1.0.9), so the Nether Star upgrade
+    // would only use up an ability slot. Its salvage recipe stays for tools that already have it.
+    event.remove({ id: "tinkerslevellingaddon:tools/modifiers/ability/improvable" });
 });
 ServerEvents.genericLootTables(event => {
     // Add coinsje items to simple dungeon loot table

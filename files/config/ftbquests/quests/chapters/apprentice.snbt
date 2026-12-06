@@ -17,6 +17,8 @@
 				"&eApprentice's Codex&f puts spells into tools: scrolls loaded into spellguns, staves that cast as they swing, shields that answer a block with a spell, robes for every school and the workbenches that make them."
 				""
 				"&6Create: Wizardry&f does it with machinery: lightning and mana as fluids, pumped and bottled. &7Needs Create."
+				""
+				"&7This chapter was opened by &fA Spellbook in Hand&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "1CA140D4D8DE97A4"

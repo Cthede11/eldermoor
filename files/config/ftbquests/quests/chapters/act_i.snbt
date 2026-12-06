@@ -7,7 +7,20 @@
 	id: "312B14F19642F7D4"
 	images: [ ]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "19973AAA6F70174A"
+			linked_quest: "3E24EEE56814B690"
+			x: 30.7d
+			y: -0.19d
+		}
+		{
+			id: "6CCC6D81E9356949"
+			linked_quest: "1A275F60D5BCEC45"
+			x: 30.7d
+			y: -1.69d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["63D583F00BADD799"]
@@ -20,6 +33,8 @@
 				"&5The End&f - defeat the Nether Gauntlet."
 				""
 				"This Act walks that road. Finish it and Act II appears."
+				""
+				"&7This chapter was opened by &fSettled In&7 in &fFirst Days&7."
 			]
 			hide_until_deps_complete: true
 			id: "79A042FB70FB1B89"
@@ -364,6 +379,8 @@
 				"With the Naga dead and a diamond mined, an obsidian portal will finally light."
 				""
 				"&4The first step into the Nether raises the world to Expert. For everyone. Permanently."
+				""
+				"&7Also counts towards &fThe Soul Fortress&7 (Wild Legends) and &fBack Into Hell!&7 (Wild Legends)."
 			]
 			icon: "minecraft:netherrack"
 			id: "7EAF536D08FA272B"
@@ -823,10 +840,7 @@
 		}
 		{
 			dependencies: ["150EDDB4F270797B"]
-			description: [
-				"&7Generates in: &fMeadow, Wooded Badlands, Cherry Grove, Stony Peaks, Snowy Slopes, Grove, Jagged Peaks, Frozen Peaks"
-				"&7An &fExplorer's Compass&7 (sold by The Merchant) points to the nearest one."
-			]
+			description: ["&7An &fEye of Ghost&7 (an ender pearl ringed by four soul torches) leads you to the nearest one."]
 			id: "78A7B46A14AB3DE1"
 			rewards: [
 				{
@@ -867,6 +881,7 @@
 		}
 		{
 			dependencies: ["78A7B46A14AB3DE1"]
+			description: ["Waits in the lower crypt with its Haunted Knights and Guards. Drops a &eCorrupted Soul&f: the Soul Great Sword, or a summoner that calls a knight or guard to fight for you. The Knights drop halves of the Knight's Sword."]
 			id: "07221732D0293817"
 			rewards: [
 				{
@@ -912,7 +927,10 @@
 		}
 		{
 			dependencies: ["150EDDB4F270797B"]
-			description: ["High in the mountains."]
+			description: [
+				"High in the mountains."
+				"&7An &fEye of Air&7 (an ender pearl ringed by four feathers) leads you to the nearest one."
+			]
 			id: "1720090C9BAA7C03"
 			rewards: [
 				{
@@ -953,6 +971,7 @@
 		}
 		{
 			dependencies: ["1720090C9BAA7C03"]
+			description: ["Waits in the temple's arena; Hovering Hurricanes guard the way. Drops an &eAir Rune&f: the Wand of Clouds, the Axe of Lightning and Atmospheric Boots (with a Hurricane's Cloud Rod)."]
 			id: "29A0526CAF159F0F"
 			rewards: [
 				{
@@ -1096,6 +1115,8 @@
 				"The Twilight Lich, the Gauntlet, the Night Lich and the Wither are down, and three new worlds stand open."
 				""
 				"&cAct II&f has been added to your book."
+				""
+				"&7Completing this opens &eWild Legends&7 in your quest book."
 			]
 			hide_dependency_lines: true
 			id: "59C113D9964EF785"

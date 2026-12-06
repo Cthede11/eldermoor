@@ -15,6 +15,8 @@
 				"You will spend more time at home than anywhere else. It may as well work properly and look good doing it."
 				""
 				"Four rows: staying safe, the workshop corner, furniture, and the finishing touches."
+				""
+				"&7This chapter was opened by &fSettled In&7 in &fFirst Days&7."
 			]
 			hide_until_deps_complete: true
 			id: "2803A5163716A6D6"

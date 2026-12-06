@@ -18,6 +18,8 @@
 				""
 				"Hold your spellbook and press &eR&f to choose a spell, right-click to cast. Scrolls turn up in chests all over the world, and each school has a master who sells them."
 				"&7Made at: &fCreate sequenced assembly &7from &fTuff x4"
+				""
+				"&7This chapter was opened by &fArcane Essence&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "6FCD43C29A71A6D8"
@@ -1226,7 +1228,11 @@
 				"23446C81F419FAC7"
 				"48E5526C14BE8B87"
 			]
-			description: ["Any three of: a netherite spellbook, legendary ink, netherite battlemage armour, the Necronomicon."]
+			description: [
+				"Any three of: a netherite spellbook, legendary ink, netherite battlemage armour, the Necronomicon."
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads) and &fArchmage&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "27A602FB1C84A57A"
 			min_required_dependencies: 3

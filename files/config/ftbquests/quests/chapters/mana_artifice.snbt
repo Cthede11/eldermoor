@@ -17,6 +17,8 @@
 				"It starts underground with blue-purple &bVinteum Ore&f."
 				""
 				"&7Not to be confused with Iron's Spells - both work side by side, and both use your Curios slots."
+				""
+				"&7This chapter was opened by &fVinteum&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "22E915027B067A51"
@@ -536,7 +538,11 @@
 		}
 		{
 			dependencies: ["7FEE3E278F9564EE"]
-			description: ["Complete enough Tier I tasks in the Codex, then perform the advancement ritual it describes."]
+			description: [
+				"Complete enough Tier I tasks in the Codex, then perform the advancement ritual it describes."
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads)."
+			]
 			id: "38E0657E876BC94E"
 			rewards: [
 				{
@@ -1034,6 +1040,8 @@
 				"Join &aany one&f faction. Each has its own spells, gear, allies - and enemies. The other factions will send raids after you."
 				""
 				"Playing with friends? Different factions make for a more interesting server."
+				""
+				"&7Also counts towards &fMagus&7 (The Crossroads)."
 			]
 			id: "0F0BB99B11E21523"
 			rewards: [
@@ -1217,7 +1225,11 @@
 		}
 		{
 			dependencies: ["3402B286F01B3567"]
-			description: ["Mana and Artifice: mastered."]
+			description: [
+				"Mana and Artifice: mastered."
+				""
+				"&7Also counts towards &fArchmage&7 (The Crossroads)."
+			]
 			id: "1880EF0C679B83D4"
 			rewards: [
 				{
@@ -1275,6 +1287,82 @@
 			title: "&9&lGrand Artificer"
 			x: 24.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["517250D9ABF0CB3A"]
+			description: ["&dCreate: Magics&f: a Create motor that runs on mana sent to it with the Mana Route spell."]
+			id: "7122EEA195B4A310"
+			optional: true
+			rewards: [
+				{
+					id: "4C402AD7D4392167"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "350406EC9BC7CBFC"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "39648F326DF01371"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "446921C8968A75F7"
+					item: "create_magics:mana_powered_motor"
+					type: "item"
+				}
+			]
+			title: "The Mana Motor"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7122EEA195B4A310"]
+			id: "15511E4648DBDE6A"
+			optional: true
+			rewards: [
+				{
+					id: "536EB78B7517F261"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 3
+					id: "70C19A9E26DD5F5F"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "0F58A7FB4E17A9E9"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			subtitle: "Banks mana so the motor keeps turning while you're away."
+			tasks: [
+				{
+					id: "3F7462D3C944A0C4"
+					item: "create_magics:mana_storage"
+					type: "item"
+				}
+			]
+			title: "Mana Storage"
+			x: 11.75d
+			y: 3.0d
 		}
 	]
 	subtitle: ["Weave mana, build spells from parts, pick a faction"]

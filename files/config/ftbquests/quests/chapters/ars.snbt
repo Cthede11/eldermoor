@@ -19,6 +19,8 @@
 				"Ars 'n Spells joins the two systems: the Spell Transcription and Spellbook Binding tablets (at the Enchanting Apparatus) write Ars spells into Iron's spellbooks, and the Mana Infusion and Mana Well rituals refill the shared bar."
 				""
 				"The Worn Notebook is the whole manual. Its spell book is the only one you need to start."
+				""
+				"&7This chapter was opened by &fA Worn Notebook&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "1DEB8DE1652F0E11"
@@ -338,7 +340,7 @@
 			]
 			title: "Not a Fluid!"
 			x: 7.6d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["24EC6E4D592FD916"]
@@ -375,7 +377,7 @@
 			]
 			title: "A Sourcelink"
 			x: 15.35d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["23A40D8FD07F4FD5"]
@@ -424,7 +426,7 @@
 			]
 			title: "Magic Mod Mechanic"
 			x: 20.95d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -473,7 +475,7 @@
 			]
 			title: "Mage's Spell Book"
 			x: 29.05d
-			y: 1.75d
+			y: 3.25d
 		}
 		{
 			dependencies: ["6CB04DCD1CE0FD2F"]
@@ -522,7 +524,7 @@
 			]
 			title: "Archmage Spell Book"
 			x: 40.45d
-			y: 1.75d
+			y: 3.25d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -560,7 +562,7 @@
 			]
 			title: "Magebloom"
 			x: 29.05d
-			y: 19.25d
+			y: 20.75d
 		}
 		{
 			dependencies: ["473C81D28F53A1F2"]
@@ -605,7 +607,7 @@
 			]
 			title: "Mage's Robes"
 			x: 31.15d
-			y: 19.25d
+			y: 20.75d
 		}
 		{
 			dependencies: ["5097F8C92E3F48BE"]
@@ -646,7 +648,7 @@
 			]
 			title: "Armor Alteration"
 			x: 33.0d
-			y: 19.25d
+			y: 20.75d
 		}
 		{
 			dependencies: ["51E0EF5199EAFC2A"]
@@ -684,7 +686,7 @@
 			]
 			title: "The Enchanter's Sword"
 			x: 34.75d
-			y: 19.25d
+			y: 20.75d
 		}
 		{
 			dependencies: ["24EC6E4D592FD916"]
@@ -728,7 +730,7 @@
 			]
 			title: "The Cutest Hopper"
 			x: 15.35d
-			y: 24.75d
+			y: 26.25d
 		}
 		{
 			dependencies: ["3CE48AD4E8A13550"]
@@ -772,7 +774,7 @@
 			]
 			title: "Whirli"
 			x: 19.1d
-			y: 24.75d
+			y: 26.25d
 		}
 		{
 			dependencies: ["51E1EF81A1407B36"]
@@ -816,7 +818,7 @@
 			]
 			title: "Moose Dance"
 			x: 20.95d
-			y: 24.75d
+			y: 26.25d
 		}
 		{
 			dependencies: ["319F484D92DF4532"]
@@ -860,7 +862,7 @@
 			]
 			title: "Free the Inner Child"
 			x: 29.05d
-			y: 24.75d
+			y: 26.25d
 		}
 		{
 			dependencies: ["1E337828E58AA737"]
@@ -909,7 +911,7 @@
 			]
 			title: "This Seems Familiar..."
 			x: 40.45d
-			y: 24.75d
+			y: 26.25d
 		}
 		{
 			dependencies: ["7F14E757CE03EEDD"]
@@ -950,7 +952,7 @@
 			]
 			title: "Brazen"
 			x: 31.15d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["2524CCA01E4F1B89"]
@@ -987,7 +989,7 @@
 			]
 			title: "The Ritual of Flight"
 			x: 34.75d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["7194C67FA126ADA7"]
@@ -1024,7 +1026,7 @@
 			]
 			title: "Calling the Wild"
 			x: 36.5d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["09FF1798FBFF4ECB"]
@@ -1070,7 +1072,7 @@
 			]
 			title: "The Wilden Chimera"
 			x: 38.35d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["15D895CC37A2BD44"]
@@ -1110,7 +1112,7 @@
 			]
 			title: "Wilden Tribute"
 			x: 40.45d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["7EDF3EB5F5B13260"]
@@ -1310,7 +1312,7 @@
 			]
 			title: "Starbuncle on a Wheel"
 			x: 15.35d
-			y: 13.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2E4E04E3DEBA4DB6"]
@@ -1348,7 +1350,7 @@
 			]
 			title: "Source in the Network"
 			x: 19.1d
-			y: 13.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["46102383A50F122A"]
@@ -1386,7 +1388,7 @@
 			]
 			title: "Spell Tunnels"
 			x: 20.95d
-			y: 13.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1435,7 +1437,45 @@
 			]
 			title: "&b&lArchmage of the Glyphs"
 			x: 42.8d
-			y: 15.62d
+			y: 17.12d
+		}
+		{
+			dependencies: ["07324B718930EF7C"]
+			description: ["&dArs Mekanica&f: turns Source into Forge Energy for any machine. Mekanism's Precision Sawmill also cuts archwood now."]
+			id: "350FFB39C5C7C49C"
+			optional: true
+			rewards: [
+				{
+					id: "67F3499546AD7C31"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 9
+					id: "171037E163B52DEC"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s magic 35"
+					elevate_perms: true
+					icon: "minecraft:enchanted_book"
+					id: "23FE03D7CADE9654"
+					silent: true
+					title: "+35 Magic experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7A39C87ACD263A0A"
+					item: "ars_mekanica:source_dynamo"
+					type: "item"
+				}
+			]
+			title: "The Source Dynamo"
+			x: 29.05d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06C235D04758A8ED"]
@@ -1473,7 +1513,7 @@
 			]
 			title: "Sourcestone"
 			x: 19.1d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["24EC6E4D592FD916"]
@@ -1548,7 +1588,7 @@
 			]
 			title: "A Wilden Wing"
 			x: 33.0d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -1586,7 +1626,7 @@
 			]
 			title: "Arcane Pedestals"
 			x: 29.05d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["23A40D8FD07F4FD5"]
@@ -1625,7 +1665,7 @@
 			]
 			title: "Core and Apparatus"
 			x: 20.95d
-			y: 17.25d
+			y: 18.75d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -1667,7 +1707,7 @@
 			]
 			title: "The Dominion Wand"
 			x: 29.05d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5521627A08BE0723"]
@@ -1706,7 +1746,7 @@
 			]
 			title: "A Bookwyrm"
 			x: 31.15d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["473C81D28F53A1F2"]
@@ -1745,7 +1785,7 @@
 			]
 			title: "Blank Thread"
 			x: 31.15d
-			y: 21.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["65113935D32DEB65"]
@@ -2109,7 +2149,7 @@
 			]
 			title: "Spell Turrets"
 			x: 29.05d
-			y: 3.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2148,7 +2188,7 @@
 			]
 			title: "Magebloom: Magebloom Crop"
 			x: 29.05d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2187,7 +2227,7 @@
 			]
 			title: "Potions on Tap"
 			x: 30.65d
-			y: 4.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2229,7 +2269,7 @@
 			]
 			title: "Relay Collector"
 			x: 32.25d
-			y: 3.25d
+			y: 4.75d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2271,7 +2311,7 @@
 			]
 			title: "Relay Deposit"
 			x: 32.25d
-			y: 4.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2313,7 +2353,7 @@
 			]
 			title: "Relay Splitter"
 			x: 32.25d
-			y: 5.75d
+			y: 7.25d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2355,7 +2395,7 @@
 			]
 			title: "Relay Warp"
 			x: 32.25d
-			y: 7.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["4BCDF12E8415A3D2"]
@@ -2394,7 +2434,7 @@
 			]
 			title: "Ritual of Scrying"
 			x: 5.6d
-			y: 4.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2436,7 +2476,7 @@
 			]
 			title: "The Storage Lectern"
 			x: 32.25d
-			y: 8.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2478,7 +2518,7 @@
 			]
 			title: "Warp Scrolls"
 			x: 32.25d
-			y: 10.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -2520,7 +2560,7 @@
 			]
 			title: "Ring of Greater Discount"
 			x: 32.25d
-			y: 11.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["65113935D32DEB65"]
@@ -2601,7 +2641,7 @@
 			]
 			title: "Belt of Levitation"
 			x: 32.25d
-			y: 13.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["5ED550D6529D05BE"]
@@ -2994,7 +3034,7 @@
 			]
 			title: "Thread of Gliding"
 			x: 30.65d
-			y: 14.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -3036,7 +3076,7 @@
 			]
 			title: "Thread of Heights"
 			x: 32.25d
-			y: 14.75d
+			y: 16.25d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -3078,7 +3118,7 @@
 			]
 			title: "Thread of High Step"
 			x: 30.65d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["1C9B2926B3642DA6"]
@@ -3120,7 +3160,7 @@
 			]
 			title: "Thread of Spellpower"
 			x: 29.05d
-			y: 16.25d
+			y: 17.75d
 		}
 		{
 			dependencies: ["5ED550D6529D05BE"]
@@ -3240,7 +3280,7 @@
 			]
 			title: "Thread of Chilling"
 			x: 29.05d
-			y: 17.75d
+			y: 19.25d
 		}
 	]
 	subtitle: ["Spells built from glyphs, and the source that feeds them"]

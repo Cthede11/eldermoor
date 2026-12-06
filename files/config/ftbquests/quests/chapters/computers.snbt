@@ -17,6 +17,8 @@
 				"&eAdvanced Peripherals&f wires them into the rest of Eldermoor: your AE2 network, your colony, the weather, the ores under your feet."
 				""
 				"No programming? The built-in programs (&eexcavate&f, &etunnel&f, &emonitor&f) are a good start."
+				""
+				"&7This chapter was opened by &fA Computer&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "51A7D3CCE1E90C6C"

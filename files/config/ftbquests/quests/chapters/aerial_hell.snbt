@@ -1,0 +1,797 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aerial_hell"
+	group: "2082B1037B9195D1"
+	icon: "aerialhell:stellar_portal_frame_block"
+	id: "5C05623FC9D57CB3"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7AC561D728D373FE"]
+			description: [
+				"&eStellar Debris&f hides deep in the Overworld. Smelt it into Stellar Portal Bricks; four bricks make one &eStellar Portal Frame&f. Build the frame like a Nether portal."
+				""
+				"A &eStellar Lighter&f lights it from the inside bottom. Your first one is lying in an &eabandoned Stellar portal&f: they stand ruined in forests, mountains, jungles, badlands, beaches, by rivers and in the Nether. Once you are through, Fluorite and Ruby craft more."
+				""
+				"Aerial Hell is a sky of hostile islands with four prisons in it, each holding a boss. They are taken in order."
+				""
+				"&7This chapter was opened by &fThe Dragon's Sky&7 in &fThe Atlas&7."
+			]
+			hide_until_deps_complete: true
+			id: "5E4E8B37666D6656"
+			rewards: [
+				{
+					id: "3976317CFFD39223"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "0746371ABA54ACCA"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 250"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "3D25C3241ED1EB7D"
+					silent: true
+					title: "+250 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 10L
+					id: "1E5F38A83B715F38"
+					item: "aerialhell:stellar_portal_frame_block"
+					type: "item"
+				}
+				{
+					id: "778D1F0333D8EB9B"
+					item: "aerialhell:stellar_lighter"
+					type: "item"
+				}
+			]
+			title: "&d&lAbove the Dragon's Sky"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E4E8B37666D6656"]
+			description: ["Stellar Stone is harder than anything at home. Mine &eFluorite&f for light (it smelts, or oscillates, from its ore) and look for Ruby: everything else up here wants Ruby tools."]
+			id: "565B108839EF32D2"
+			rewards: [
+				{
+					id: "4833B602A3E1D4AB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "35EA4BF7BC0D1E0F"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "774C82BBFAAD9C48"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Through the Stellar Portal"
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_aerial_hell"
+					criterion: ""
+					icon: "aerialhell:chiseled_stellar_grass_block"
+					id: "4E63E8DFD0DC2C10"
+					title: "Aerial Hell"
+					type: "advancement"
+				}
+			]
+			title: "Aerial Hell"
+			x: 2.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20C5CE3C0561A558"]
+			description: [
+				"Volucite Ore smelts into &eOverheated Volucite&f. The Oscillator (slowly) or the Freezer turns it &eVibrant&f."
+				""
+				"Carrying one Vibrant Volucite gives you Slow Falling - welcome, between islands."
+			]
+			id: "1460BDAFE3695184"
+			rewards: [
+				{
+					id: "3F0C6C80DBD66E68"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "42915ED7D32E77F5"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "3D70D417F83FA64F"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Overheated, then vibrant"
+			tasks: [
+				{
+					advancement: "aerialhell:story/vibrate_volucite"
+					criterion: ""
+					icon: "aerialhell:volucite_vibrant"
+					id: "5D4C4431671215A8"
+					title: "A Magic stone"
+					type: "advancement"
+				}
+			]
+			title: "A Magic stone"
+			x: 13.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["565B108839EF32D2"]
+			description: [
+				"Ruby Ore smelts into &eOverheated Ruby&f, which is useless as it is. An &eOscillator&f - eight Stellar Stone around a Fluorite - makes it vibrate into Ruby. A Freezer does the same."
+				""
+				"Ruby tools mine Aerial Hell properly; Ruby armour is the first that holds up here."
+			]
+			id: "3639C6BE750225C3"
+			rewards: [
+				{
+					id: "50F95AA44B7A0EEF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "779FCAAF2BE9709C"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "09D7EEC5C9528690"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "Calm the stone, then wear it"
+			tasks: [
+				{
+					advancement: "aerialhell:classic/obtain_ruby_armor"
+					criterion: ""
+					icon: "aerialhell:ruby_chestplate"
+					id: "501D0B3311BEC4D4"
+					title: "Rubified like never before"
+					type: "advancement"
+				}
+			]
+			title: "Rubified like never before"
+			x: 3.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1460BDAFE3695184"]
+			description: ["A full suit of Volucite lets you fly. The gaps between islands stop mattering."]
+			id: "1E3A82C48378AED6"
+			rewards: [
+				{
+					id: "662E76A66EA63C5C"
+					type: "xp"
+					xp: 240
+				}
+				{
+					count: 3
+					id: "3D19448B97CA230A"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A52B5DAA92D73FF"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "5E2C4AC5C3A1A297"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aerialhell:classic/obtain_volucite_armor"
+					criterion: ""
+					icon: "aerialhell:volucite_chestplate"
+					id: "4BCD7AF3BEE49D7A"
+					title: "Cover Me With Vibrant Volucite"
+					type: "advancement"
+				}
+			]
+			title: "Cover Me With Vibrant Volucite"
+			x: 14.85d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3639C6BE750225C3"]
+			description: ["Mud Dungeons sit on islands all over Aerial Hell. Their chests hold Ruby and Fluorite, and the &eMud Cycle Mage&f waits at the heart of one."]
+			id: "454D1D8C3094FD3C"
+			rewards: [
+				{
+					id: "339C1F84002AC1FC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "76D690022E07221E"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "74DB7BCB248BD328"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "The first prison"
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_mud_dungeon"
+					criterion: ""
+					icon: "aerialhell:light_mud_bricks"
+					id: "448A244DFB7B1C46"
+					title: "An infested Dungeon"
+					type: "advancement"
+				}
+			]
+			title: "An infested Dungeon"
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["454D1D8C3094FD3C"]
+			description: [
+				"The Mud Cycle Mage drops Mud Bones and Obsidian Shards (Obsidian gear)."
+				""
+				"With it gone, two prisons are next: the &eLunar Temple&f and the &eShadow Catacombs&f."
+			]
+			id: "6F0652BE78B3D70F"
+			rewards: [
+				{
+					id: "7344802E0BFA1C00"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					count: 4
+					id: "289AE54E49796487"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18A6002D4975A8A6"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "6C395057ADF52D46"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_mud_boss"
+					criterion: ""
+					icon: "aerialhell:mud_dungeon_core"
+					id: "477B20E4A3DE3A6C"
+					title: "The End of the Muddy Mage"
+					type: "advancement"
+				}
+			]
+			title: "The End of the Muddy Mage"
+			x: 7.45d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F0652BE78B3D70F"]
+			description: ["Lunar Temples stand on the bright islands, never in the shadow lands. The &eLunar Priest&f keeps the top."]
+			id: "2D084BB6FF7DAFB2"
+			rewards: [
+				{
+					id: "3B231CF18FE5761E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "64C35FA70D3B7C01"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "14A61A5C5FF98C91"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "The second prison"
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_lunatic_dungeon"
+					criterion: ""
+					icon: "aerialhell:light_lunatic_stone"
+					id: "44BBAB2431534CF6"
+					title: "A Giant Temple"
+					type: "advancement"
+				}
+			]
+			title: "A Giant Temple"
+			x: 9.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D084BB6FF7DAFB2"]
+			description: ["After it: &eVolucite&f, and the last prison - the &eGolden Nether Prison&f."]
+			id: "20C5CE3C0561A558"
+			rewards: [
+				{
+					id: "49DF8796CA7879D9"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					count: 4
+					id: "0579E5E5BD34FE10"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A46195A7DBDAE6D"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "13E5E6B60AAC17A5"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Lunar Priest drops Lunar Crystals."
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_lunatic_boss"
+					criterion: ""
+					icon: "aerialhell:lunatic_dungeon_core"
+					id: "37D37ADB1606901C"
+					title: "Anti-Lunar Crusade"
+					type: "advancement"
+				}
+			]
+			title: "Anti-Lunar Crusade"
+			x: 11.15d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F0652BE78B3D70F"]
+			description: [
+				"The Shadow Catacombs lie under the purple pines of the shadow biomes. &eLilith&f rules them."
+				""
+				"Light Reactors push the shadows back; Shadow Reactors spread them."
+			]
+			id: "3963BF27F8773A48"
+			rewards: [
+				{
+					id: "7BD83DE885D2B226"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "317AD9FC46D66E7F"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "1CD3C12BE542DD22"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "The third prison"
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_shadow_catacombs_dungeon"
+					criterion: ""
+					icon: "aerialhell:light_shadow_catacombs_bricks"
+					id: "14C1EBEE0AC07777"
+					title: "At the heart of Shadow"
+					type: "advancement"
+				}
+			]
+			title: "At the heart of Shadow"
+			x: 9.3d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3963BF27F8773A48"]
+			description: ["Lilith drops Shadow Shards and a Cursed Crystal: shadow armour and the cursed weapons."]
+			id: "19F8C6F4F3FDF00D"
+			rewards: [
+				{
+					id: "13D32533D03E1CA7"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					count: 5
+					id: "47AA392FA57A30CE"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7369C321BA1EE7A3"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "4F8B5538AA22D434"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_lilith_boss"
+					criterion: ""
+					icon: "aerialhell:shadow_catacombs_dungeon_core"
+					id: "7CB03588445AD399"
+					title: "Light in Shadow"
+					type: "advancement"
+				}
+			]
+			title: "Light in Shadow"
+			x: 11.15d
+			y: 3.5d
+		}
+		{
+			dependencies: ["20C5CE3C0561A558"]
+			description: ["The Golden Nether Prison holds the &eChained God&f. It is the hardest of the four: come in the best you have."]
+			id: "428908E194612724"
+			rewards: [
+				{
+					id: "3AAF26A19901955C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "15E2F4D4779F6248"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "5E3761DD52762F07"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			subtitle: "The last prison"
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_golden_nether_dungeon"
+					criterion: ""
+					icon: "aerialhell:light_golden_nether_bricks"
+					id: "55B393B30A4C7DDD"
+					title: "Should I Leave ?"
+					type: "advancement"
+				}
+			]
+			title: "Should I Leave ?"
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["428908E194612724"]
+			description: ["The Chained God drops &eArsonist Ingots&f - with the Arsonist smithing template they upgrade netherite gear - and Golden Nether Steak."]
+			id: "7DE97EE7E9CF1823"
+			rewards: [
+				{
+					id: "648A15056F3F3156"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					id: "2A9BAFA2AFAFFD23"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7939898DFAFEE172"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "012DE704213A6E5B"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 100"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "2359590EB12732A9"
+					silent: true
+					title: "+100 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_golden_nether_boss"
+					criterion: ""
+					icon: "aerialhell:golden_nether_dungeon_core"
+					id: "3D2FCF4564E585F6"
+					title: "Freed and Buried"
+					type: "advancement"
+				}
+			]
+			title: "Freed and Buried"
+			x: 14.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3963BF27F8773A48"]
+			description: ["Shadow armour, from the catacombs. Wearing it changes how you see the shadows."]
+			id: "40FFBF9631658D18"
+			rewards: [
+				{
+					id: "5F3BB55D845D93A3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "34A5B54CA9F9E8FA"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "390BFB77D1594C76"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:classic/obtain_shadow_stuff"
+					criterion: ""
+					icon: "aerialhell:shadow_chestplate"
+					id: "6E773F5DD9A90496"
+					title: "I am Shadow"
+					type: "advancement"
+				}
+			]
+			title: "I am Shadow"
+			x: 11.15d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2D084BB6FF7DAFB2"]
+			description: ["Lunar Crystal tools and armour, from what the Lunar Temple gives up."]
+			id: "4E251FC087117CE0"
+			rewards: [
+				{
+					id: "6DB3930FD8AADF2E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "04BACF9102135814"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "16C38711F1AF547D"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:classic/obtain_lunatic_stuff"
+					criterion: ""
+					icon: "aerialhell:lunatic_chestplate"
+					id: "5E4783448CBD644E"
+					title: "Crystalized material !"
+					type: "advancement"
+				}
+			]
+			title: "Crystalized material !"
+			x: 11.15d
+			y: 1.75d
+		}
+		{
+			dependencies: ["20C5CE3C0561A558"]
+			description: ["The &eSword of Light&f: a secret of the Lunar Temple's side of the sky."]
+			id: "2CE4942A0EBCD19E"
+			optional: true
+			rewards: [
+				{
+					id: "51C21347126B49A2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 12
+					id: "3280121C52803D21"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "0C8E591B0A08DE73"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:secret/light_tools"
+					criterion: ""
+					icon: "aerialhell:axe_of_light"
+					id: "30ABA9399AE4F2F4"
+					title: "Weapon of Light"
+					type: "advancement"
+				}
+			]
+			title: "Weapon of Light"
+			x: 13.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6F0652BE78B3D70F"
+				"20C5CE3C0561A558"
+				"19F8C6F4F3FDF00D"
+				"7DE97EE7E9CF1823"
+			]
+			description: ["The Mud Cycle Mage, the Lunar Priest, Lilith and the Chained God: all four prisons emptied."]
+			hide_dependency_lines: true
+			id: "51143D6639F30419"
+			rewards: [
+				{
+					id: "493A70425C579386"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					count: 2
+					id: "79063A44FB9FFFE0"
+					item: "coinsje:diamond_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14056EC20A93145C"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EAC766F969313A6"
+					table_id: 6836421709223983787L
+					type: "loot"
+				}
+				{
+					command: "/mastery xp @s exploration 250"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "640CA03DC0151079"
+					silent: true
+					title: "+250 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "All four prisons emptied"
+			tasks: [
+				{
+					id: "65CF75D0B5F1E1F0"
+					title: "Freed"
+					type: "checkmark"
+				}
+			]
+			title: "&d&lGodslayer"
+			x: 17.2d
+			y: 0.06d
+		}
+	]
+	subtitle: ["Floating islands that hate you, and four prisons for gods"]
+	title: "&dAerial Hell"
+}

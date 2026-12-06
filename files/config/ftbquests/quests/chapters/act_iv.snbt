@@ -7,7 +7,14 @@
 	id: "03D2C22B070B1606"
 	images: [ ]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "5301199C05620745"
+			linked_quest: "25974CF1A699CE26"
+			x: 0.5d
+			y: -2.5d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["2CE1981212E382B1"]
@@ -21,6 +28,10 @@
 				"&dChaos&f - a dragon that was never killed, far out in the End."
 				""
 				"Every line can be taken in any order. Bring friends: none of this was made to be fought alone."
+				""
+				"&7Completing this opens &eInfinity&7 in your quest book."
+				""
+				"&7This chapter was opened by &fThe Mirror Cracks&7 in &fEpilogue - But It's You?&7."
 			]
 			hide_until_deps_complete: true
 			id: "189F03AC93B421FF"
@@ -1010,7 +1021,11 @@
 		}
 		{
 			dependencies: ["6A77F05B3DDFA6EB"]
-			description: ["The Apostle heals, teleports, raises the dead and changes form when hurt. It is the strongest thing Goety has."]
+			description: [
+				"The Apostle heals, teleports, raises the dead and changes form when hurt. It is the strongest thing Goety has."
+				""
+				"&7Also counts towards &fIngots of Divinity Forging.&7 (Goety)."
+			]
 			id: "024622C38193317F"
 			rewards: [
 				{
@@ -1504,7 +1519,11 @@
 				"38F520A9B0382576"
 				"4E795F8653555F51"
 			]
-			description: ["All of them."]
+			description: [
+				"All of them."
+				""
+				"&7Also counts towards &fTrophies of World Eater&7 (Infinity)."
+			]
 			hide_dependency_lines: true
 			id: "39297A54C0E47563"
 			optional: true

@@ -17,6 +17,8 @@
 				"Rows run from copper at the top to netherite at the bottom."
 				""
 				"&7Nine coins of one kind craft into a pile, and a pile crafts back into nine."
+				""
+				"&7This chapter was opened by &fThe Merchant&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "5DFF365D656D9E79"

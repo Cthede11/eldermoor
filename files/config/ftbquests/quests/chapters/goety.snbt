@@ -17,6 +17,8 @@
 				"A wand casts whatever &eFocus&f is in it. Foci are crafted, and the stronger ones are made in a ritual at the Dark Altar."
 				""
 				"Its books (crafted, and found in its structures) explain each ritual."
+				""
+				"&7This chapter was opened by &fThe Totem of Roots&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "5D24D999FA88CF7F"
@@ -1569,7 +1571,6 @@
 				""
 				"The Apostle is waiting in Act IV."
 			]
-			hide_dependency_lines: true
 			id: "635C948C6CD52768"
 			rewards: [
 				{
@@ -1608,8 +1609,8 @@
 				}
 			]
 			title: "&4&lLord of the Dead"
-			x: 35.1d
-			y: 4.75d
+			x: 23.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0E45BE0AF3F023B3"]
@@ -1742,6 +1743,7 @@
 				"Obtain the Apocalyptium Ingot,the ultimate upgraded version of the dark metal ingot."
 				"&7Made at: &fDark Altar ritual &7from &fHalo of Ascension, Dark Alloy Ingot x8"
 			]
+			hide_until_deps_visible: true
 			id: "47C55CC8FC73A679"
 			rewards: [
 				{

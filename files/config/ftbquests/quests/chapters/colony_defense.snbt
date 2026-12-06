@@ -15,6 +15,8 @@
 				"Once a colony has enough citizens, &craiders&f target it. Which raiders you get depends on where you settled: Barbarians inland, Pirates by the sea, Egyptians in deserts, Amazons in jungles, Norsemen in the cold."
 				""
 				"The Town Hall warns you the evening before. Raids scale with colony size - so should your guard."
+				""
+				"&7This chapter was opened by &fThe Night Watch&7 in &fFounding a Colony&7."
 			]
 			hide_until_deps_complete: true
 			id: "0A3F4F1DAA13904B"
@@ -1326,6 +1328,8 @@
 				"A level 5 Town Hall, thirty guards and &aone raid broken&f - whichever raiders your land sends."
 				""
 				"A capital city, a standing army and raiders who have learned to fear your walls. The Colony path is complete - though a city is never truly finished."
+				""
+				"&7Also counts towards &fSovereign&7 (The Crossroads)."
 			]
 			id: "3E1EE099022774A2"
 			rewards: [

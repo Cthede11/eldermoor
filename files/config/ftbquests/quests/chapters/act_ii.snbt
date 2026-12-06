@@ -7,7 +7,20 @@
 	id: "757F69AECFB71AA7"
 	images: [ ]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6F8CDF509E15B8B7"
+			linked_quest: "00719670D2A5F3A1"
+			x: 27.1d
+			y: -9.0d
+		}
+		{
+			id: "0FFA20BC2E7BD488"
+			linked_quest: "28E8CB15B320082F"
+			x: 27.1d
+			y: -10.5d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["59C113D9964EF785"]
@@ -20,6 +33,8 @@
 				"&4The Immortals&f - an altar that should not be visited."
 				""
 				"Take them in any order."
+				""
+				"&7This chapter was opened by &fA Hero Stands&7 in &fAct I - Rites of Passage&7."
 			]
 			hide_until_deps_complete: true
 			id: "3E24EEE56814B690"
@@ -359,6 +374,8 @@
 				"Break the crystals first."
 				""
 				"&4Her death raises the world to Master."
+				""
+				"&7Also counts towards &fThere Is No Gravity Here!&7 (Wild Legends)."
 			]
 			id: "70B999AC8A2D279B"
 			rewards: [
@@ -1074,8 +1091,9 @@
 				"The Dragon and the Snow Queen are dead, and two more besides."
 				""
 				"Something older has noticed. &4Act III&f has been added to your book."
+				""
+				"&7Completing this opens &eLegendary Arms&7 in your quest book."
 			]
-			hide_dependency_lines: true
 			id: "35FE140DAE03BB36"
 			rewards: [
 				{
@@ -1127,8 +1145,8 @@
 				}
 			]
 			title: "&c&lThe Hero Evolved"
-			x: 18.95d
-			y: 0.79d
+			x: 24.85d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3E24EEE56814B690"]

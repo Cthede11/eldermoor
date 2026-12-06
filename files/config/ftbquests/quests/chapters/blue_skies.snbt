@@ -21,6 +21,8 @@
 				"&6Everdawn&f opens once you have &esummoned the Wither&f."
 				""
 				"Your vanilla and modded gear is heavily weakened there - you are meant to gear up from the dimension itself."
+				""
+				"&7This chapter was opened by &fThe Debris Key&7 in &fThe Atlas&7."
 			]
 			hide_until_deps_complete: true
 			id: "5E49212A2D433A91"
@@ -62,7 +64,11 @@
 		}
 		{
 			dependencies: ["5E49212A2D433A91"]
-			description: ["Eternal day over snowfields and glowing forests."]
+			description: [
+				"Eternal day over snowfields and glowing forests."
+				""
+				"&7Also counts towards &fRealmwalker&7 (The Crossroads)."
+			]
 			id: "138EEF6832AAE528"
 			rewards: [
 				{
@@ -759,7 +765,11 @@
 				"218FCCA8409070DE"
 				"14AFE2705F45477A"
 			]
-			description: ["Four dungeon lords down across two worlds. Blue Skies: conquered."]
+			description: [
+				"Four dungeon lords down across two worlds. Blue Skies: conquered."
+				""
+				"&7Also counts towards &fWorldstrider&7 (The Crossroads)."
+			]
 			id: "63660F7E08FD80D0"
 			rewards: [
 				{

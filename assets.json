@@ -414,6 +414,11 @@
   "name": "common-networking-forge-1.0.6-1.20.1.jar",
   "uploaded": true
  },
+ "2993e9d02fa496a8575228979538b4910fcbda49": {
+  "asset": "v1.8.0/2993e9d02fa496a8575228979538b4910fcbda49.jar",
+  "name": "ars-mekanica-forge-1.20.1-1.3.0.jar",
+  "uploaded": true
+ },
  "29c8ffed1e5638aaffd1c8841bea1c71ecd98c1d": {
   "asset": "v1.7.1/29c8ffed1e5638aaffd1c8841bea1c71ecd98c1d.jar",
   "name": "MineColonies_Tweaks-1.20.1-2.107-all.jar",
@@ -442,6 +447,11 @@
  "2ad4ffa0fb087e4467c6f7496d456fc1ac949ebf": {
   "asset": "v1.7.1/2ad4ffa0fb087e4467c6f7496d456fc1ac949ebf.jar",
   "name": "Necronomicon-Forge-1.6.0+1.20.1.jar",
+  "uploaded": true
+ },
+ "2b5380bcfebcd475c3389c73cc45e0000692a76a": {
+  "asset": "v1.8.0/2b5380bcfebcd475c3389c73cc45e0000692a76a.jar",
+  "name": "BloodMagic-1.18-1.20.1-3.3.8-50.jar",
   "uploaded": true
  },
  "2bb5f2705be1c2ab0f3e745a54f9131413a243ea": {
@@ -599,6 +609,11 @@
   "name": "raccompat-1.20.1-0.1.3.jar",
   "uploaded": true
  },
+ "3f0240c6ae68eb55a16173d22c06689e78442f06": {
+  "asset": "v1.8.0/3f0240c6ae68eb55a16173d22c06689e78442f06.jar",
+  "name": "deep_aether-1.20.1-1.1.7.jar",
+  "uploaded": true
+ },
  "3f2663b57220c174e3818eb08be90131950820c7": {
   "asset": "v1.7.1/3f2663b57220c174e3818eb08be90131950820c7.jar",
   "name": "elenaidodge2-1.1.jar",
@@ -632,6 +647,11 @@
  "417fb6ce8f52abf40bd9d0390371790f9576f8ba": {
   "asset": "v1.7.1/417fb6ce8f52abf40bd9d0390371790f9576f8ba.jar",
   "name": "ferritecore-6.0.1-forge.jar",
+  "uploaded": true
+ },
+ "450f27d4892f9e0b82df135be728acfa437812ba": {
+  "asset": "v1.8.0/450f27d4892f9e0b82df135be728acfa437812ba.jar",
+  "name": "aeinfinitybooster-forge-2.1.2+mc1.20.1.jar",
   "uploaded": true
  },
  "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480": {
@@ -1089,6 +1109,11 @@
   "name": "cc-tweaked-1.20.1-forge-1.121.0.jar",
   "uploaded": true
  },
+ "745a082ea5320937b418ed7d263ab5b33fbfb1ce": {
+  "asset": "v1.8.0/745a082ea5320937b418ed7d263ab5b33fbfb1ce.jar",
+  "name": "Blood-Smeltery-1.20.1-1.2.1b.jar",
+  "uploaded": true
+ },
  "74eec3644288d57ad1c64fff2551ca82d0b959c0": {
   "asset": "v1.7.1/74eec3644288d57ad1c64fff2551ca82d0b959c0.jar",
   "name": "BetterModsButton-v8.0.2-1.20.1-Forge.jar",
@@ -1177,6 +1202,11 @@
  "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0": {
   "asset": "v1.7.1/7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0.jar",
   "name": "coroutil-forge-1.20.1-1.3.7.jar",
+  "uploaded": true
+ },
+ "806d240997d5bb90099e2b501d1b2d41d0963abf": {
+  "asset": "v1.8.0/806d240997d5bb90099e2b501d1b2d41d0963abf.jar",
+  "name": "AppliedFlux-1.20-1.3.7-forge.jar",
   "uploaded": true
  },
  "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e": {
@@ -1292,6 +1322,11 @@
  "8b95cb8082fd401999a0331419b4ec1c8bbf94a7": {
   "asset": "v1.7.1/8b95cb8082fd401999a0331419b4ec1c8bbf94a7.jar",
   "name": "yetanotherhome-1.0.0.jar",
+  "uploaded": true
+ },
+ "8bfa950de906ed31403fc50b84bd7d7a9a1f58c5": {
+  "asset": "v1.8.0/8bfa950de906ed31403fc50b84bd7d7a9a1f58c5.jar",
+  "name": "create_magics-2.0.0-1.20.1.jar",
   "uploaded": true
  },
  "8c4a8ef0444b53ff408d5b89126285031081d92f": {
@@ -1412,6 +1447,11 @@
  "98e0047b4a992edcf5c32472ecf270d32b1bcf9a": {
   "asset": "v1.7.1/98e0047b4a992edcf5c32472ecf270d32b1bcf9a.jar",
   "name": "epicpaladins-1.0.2-1.20.1-forge.jar",
+  "uploaded": true
+ },
+ "98e6a2a4c312f2aae0eb674ea5a923037378c7da": {
+  "asset": "v1.8.0/98e6a2a4c312f2aae0eb674ea5a923037378c7da.jar",
+  "name": "aeroblender-1.20.1-1.0.1-neoforge.jar",
   "uploaded": true
  },
  "9998ddc8a278e0b87ab642d289ae2a1e3dbebef6": {
@@ -1694,6 +1734,11 @@
   "name": "staaaaaaaaaaaack-forge-1.20.1-1.5-71.jar",
   "uploaded": true
  },
+ "ba1ef07b79920e9f2c7e0cce049e4d3a8fc02c4a": {
+  "asset": "v1.8.0/ba1ef07b79920e9f2c7e0cce049e4d3a8fc02c4a.jar",
+  "name": "appliedcreate-1.20.1-1.1.6.jar",
+  "uploaded": true
+ },
  "ba2b2ff6eb4dccd456979e57d80e76fc482c8cc9": {
   "asset": "v1.7.1/ba2b2ff6eb4dccd456979e57d80e76fc482c8cc9.jar",
   "name": "too_many_bows-forge-4.2.3.jar",
@@ -1737,6 +1782,11 @@
  "be0e1b5808206abcc2ff6a369ce0c2ba53968c55": {
   "asset": "v1.7.1/be0e1b5808206abcc2ff6a369ce0c2ba53968c55.jar",
   "name": "majrusz-library-forge-1.20.1-7.0.8.jar",
+  "uploaded": true
+ },
+ "becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5": {
+  "asset": "v1.8.0/becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5.jar",
+  "name": "eldermoor_tweaks-1.0.11.jar",
   "uploaded": true
  },
  "bfb78c76007052db9b717741b37d92480581d5b5": {
@@ -1849,6 +1899,11 @@
   "name": "AdvancedPeripherals-1.20.1-0.7.48r.jar",
   "uploaded": true
  },
+ "c9b8a93cf57ed76f3f725345027cc1665bf9afc7": {
+  "asset": "v1.8.0/c9b8a93cf57ed76f3f725345027cc1665bf9afc7.jar",
+  "name": "mastery-1.1.6.jar",
+  "uploaded": true
+ },
  "c9d915e0cd3ab3d756ddf31ab409e46667c15272": {
   "asset": "v1.7.1/c9d915e0cd3ab3d756ddf31ab409e46667c15272.jar",
   "name": "harderspawners-1.20-46.25.3.jar",
@@ -1959,6 +2014,11 @@
   "name": "Explorify-v1.6.6.mod.jar",
   "uploaded": true
  },
+ "d8d9612c37a6cece6cd885f33e52c1489467a13f": {
+  "asset": "v1.8.0/d8d9612c37a6cece6cd885f33e52c1489467a13f.jar",
+  "name": "AdvancedAE-1.3.6-1.20.1.jar",
+  "uploaded": true
+ },
  "d8e74ed19903752a97ed0e1d2b1a8bf378bc252f": {
   "asset": "v1.7.1/d8e74ed19903752a97ed0e1d2b1a8bf378bc252f.jar",
   "name": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
@@ -1967,6 +2027,16 @@
  "d9be0ace572fe54be904da1bb0b0cc8711db3b70": {
   "asset": "v1.7.1/d9be0ace572fe54be904da1bb0b0cc8711db3b70.jar",
   "name": "createbigcannons-5.11.4-mc.1.20.1-forge.jar",
+  "uploaded": true
+ },
+ "d9ea324cc1503d769d07e23742dbfeab01fda7ea": {
+  "asset": "v1.8.0/d9ea324cc1503d769d07e23742dbfeab01fda7ea.jar",
+  "name": "aether-redux-2.0.19-1.20.1-neoforge.jar",
+  "uploaded": true
+ },
+ "da5153cf4dc1e202968456e0e263e98484015572": {
+  "asset": "v1.8.0/da5153cf4dc1e202968456e0e263e98484015572.jar",
+  "name": "constructs_casting-2.2.5.jar",
   "uploaded": true
  },
  "dafaeba2507ffc8b301f62569044536e795b8404": {
@@ -1989,6 +2059,11 @@
   "name": "alexsmobs-1.22.9.jar",
   "uploaded": true
  },
+ "dc051b118e9dc431fda11907b096d8b4fd94a7f7": {
+  "asset": "v1.8.0/dc051b118e9dc431fda11907b096d8b4fd94a7f7.jar",
+  "name": "the_bumblezone-7.20.1+1.20.1-forge.jar",
+  "uploaded": true
+ },
  "dc26327631fa34c25139e2d3c95b3274e8978336": {
   "asset": "v1.7.1/dc26327631fa34c25139e2d3c95b3274e8978336.jar",
   "name": "Corgilib-Forge-1.20.1-4.0.3.6.jar",
@@ -1997,6 +2072,11 @@
  "dc79f8c5326b059c8f136765b4bca826147cf2d7": {
   "asset": "v1.7.1/dc79f8c5326b059c8f136765b4bca826147cf2d7.jar",
   "name": "amendments-1.20-2.2.6.jar",
+  "uploaded": true
+ },
+ "ddcfeb1a4cf2c2f07601516d0c1cfdd8f9c5a796": {
+  "asset": "v1.8.0/ddcfeb1a4cf2c2f07601516d0c1cfdd8f9c5a796.jar",
+  "name": "appliedpneumatics-1.20.1-forge-1.0.8.jar",
   "uploaded": true
  },
  "dddab6a5ff092b4535e9fdfb01e1e011afb90e57": {
@@ -2144,6 +2224,11 @@
   "name": "mowzies_cataclysm-1.2.1.jar",
   "uploaded": true
  },
+ "eccb19486572a03730c8245cfc87870a9cad402d": {
+  "asset": "v1.8.0/eccb19486572a03730c8245cfc87870a9cad402d.jar",
+  "name": "aerialhell-0.7.9_forge1.20.1.jar",
+  "uploaded": true
+ },
  "ecf1d9a6e4e69119f9583f90b9587107a75d8195": {
   "asset": "v1.7.1/ecf1d9a6e4e69119f9583f90b9587107a75d8195.jar",
   "name": "malum-1.20.1-1.6.7.jar",
@@ -2162,6 +2247,11 @@
  "ed6fd5eb0c782529be03f199d66d9a7c9eb2a518": {
   "asset": "v1.7.1/ed6fd5eb0c782529be03f199d66d9a7c9eb2a518.jar",
   "name": "megacells-forge-2.4.6-1.20.1.jar",
+  "uploaded": true
+ },
+ "ee1a5e156b230474db0a57ce78174fcb1cd351e2": {
+  "asset": "v1.8.0/ee1a5e156b230474db0a57ce78174fcb1cd351e2.jar",
+  "name": "betterp2p-1.5.0-forge.jar",
   "uploaded": true
  },
  "ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687": {
@@ -2289,6 +2379,16 @@
   "name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
   "uploaded": true
  },
+ "f94b655c8aad2f8c62c64e5bec3ba01742842e84": {
+  "asset": "v1.8.0/f94b655c8aad2f8c62c64e5bec3ba01742842e84.jar",
+  "name": "nowheel-2.1.1+1.20.1forge.jar",
+  "uploaded": true
+ },
+ "f9e2950c6564e509af549458a398a23d2cc5a488": {
+  "asset": "v1.8.0/f9e2950c6564e509af549458a398a23d2cc5a488.jar",
+  "name": "the_deep_void-1.99.5-forge-1.20.1.jar",
+  "uploaded": true
+ },
  "fa3b506a45d3e9c465551cd533fd50c899496e9f": {
   "asset": "v1.7.1/fa3b506a45d3e9c465551cd533fd50c899496e9f.jar",
   "name": "twilightforest-1.20.1-4.3.2508-universal.jar",
@@ -2322,6 +2422,11 @@
  "fb6af601028e399016271bc166fd1de888680de7": {
   "asset": "v1.7.1/fb6af601028e399016271bc166fd1de888680de7.jar",
   "name": "aether-1.20.1-1.5.2-neoforge.jar",
+  "uploaded": true
+ },
+ "fb96de6b5668ff710eda907c89fc19e894a901ae": {
+  "asset": "v1.8.0/fb96de6b5668ff710eda907c89fc19e894a901ae.jar",
+  "name": "schematicenergistics-1.20.1-1.5.6-forge.jar",
   "uploaded": true
  },
  "fc5507e00f1018ee6a17544723436962cdcfae1d": {

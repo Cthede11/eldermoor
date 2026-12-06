@@ -22,6 +22,8 @@
 				"Almost all of it runs on &cForge Energy (FE)&f. Every mod's cables and machines accept each other's power, so mix freely."
 				""
 				"This short chapter shows how to turn Create's rotation into FE - the cheapest way to power your first machines."
+				""
+				"&7This chapter was opened by &fBrass&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "713BD78E09C09942"
@@ -372,7 +374,11 @@
 				"46DEFA49048421CB"
 				"2FEF095F42E49ABF"
 			]
-			description: ["You can make and store FE. Pick your next pillar: &6Immersive Engineering&f, &bMekanism&f or &dApplied Energistics 2&f."]
+			description: [
+				"You can make and store FE. Pick your next pillar: &6Immersive Engineering&f, &bMekanism&f or &dApplied Energistics 2&f."
+				""
+				"&7Also counts towards &fApprentice Engineer&7 (The Crossroads)."
+			]
 			id: "473E3C788E6EAAC2"
 			rewards: [
 				{

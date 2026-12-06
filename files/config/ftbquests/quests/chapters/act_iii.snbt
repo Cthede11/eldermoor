@@ -7,7 +7,14 @@
 	id: "541C0A7DF5FEA0B2"
 	images: [ ]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1EAEAE26CF337A3E"
+			linked_quest: "737F84F1AF5C1376"
+			x: 14.25d
+			y: 0.39d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["35FE140DAE03BB36"]
@@ -22,6 +29,10 @@
 				"Each lord drops the heart of a set of gear found nowhere else."
 				""
 				"&7Engineers: the MekaSuit is built around Ignis's armour, and the Digital Miner needs a Nether Star."
+				""
+				"&7This chapter was opened by &fThe Hero Evolved&7 in &fAct II - The Hero Evolves&7."
+				""
+				"&7Also counts towards &fThe First Grimoire&7 (New Schools)."
 			]
 			hide_until_deps_complete: true
 			id: "28E8CB15B320082F"
@@ -147,6 +158,7 @@
 		}
 		{
 			dependencies: ["7BA7C08604018F4C"]
+			description: ["Drops the &eInfernal Forge&f, Monstrous Horns and a fresh Lava Power Cell."]
 			id: "41A3436F564BA27E"
 			rewards: [
 				{
@@ -273,6 +285,7 @@
 		}
 		{
 			dependencies: ["3B14F3BB72CC246F"]
+			description: ["Drops the &eGauntlet of Guard&f."]
 			id: "152C9E886041A0EE"
 			rewards: [
 				{
@@ -399,7 +412,10 @@
 		}
 		{
 			dependencies: ["4FE44E9474004A4A"]
-			description: ["Excavate from the suspicious sand within the cursed pyramid to wake up and knock down the Ancient Remnant"]
+			description: [
+				"Excavate from the suspicious sand within the cursed pyramid to wake up and knock down the Ancient Remnant"
+				"Drops Sandstorm in a Bottle, Ancient Metal and the Remnant's Skull."
+			]
 			id: "51518968171EA2E3"
 			rewards: [
 				{
@@ -525,6 +541,7 @@
 		}
 		{
 			dependencies: ["6C4C8F43352EEFEE"]
+			description: ["Drops Witherite."]
 			id: "46981868BDD670DA"
 			rewards: [
 				{
@@ -657,6 +674,7 @@
 		}
 		{
 			dependencies: ["171C7B64B60B80E8"]
+			description: ["Drops the &eTidal Claws&f and an Abyssal Egg."]
 			id: "35AF1270DE350B8A"
 			rewards: [
 				{
@@ -789,6 +807,7 @@
 		}
 		{
 			dependencies: ["54A7F58065D55BB3"]
+			description: ["Drops &eIgnitium Ingots&f: Ignitium gear, and the heart of the MekaSuit in this pack."]
 			id: "59FB6F4A0ADA8F9E"
 			rewards: [
 				{
@@ -920,6 +939,7 @@
 		}
 		{
 			dependencies: ["0C79288206F81EE6"]
+			description: ["Drops &eCursium Ingots&f."]
 			id: "6E542258B61DA27E"
 			rewards: [
 				{
@@ -1098,6 +1118,11 @@
 		}
 		{
 			dependencies: ["2B4C09DBC8A78463"]
+			description: [
+				"Drops the &eEssence of the Storm&f and Lacrima."
+				""
+				"&7Also counts towards &fLacrima&7 (Legendary Arms)."
+			]
 			id: "77CB08947CF0B221"
 			rewards: [
 				{
@@ -1248,6 +1273,7 @@
 		}
 		{
 			dependencies: ["3B14F3BB72CC246F"]
+			description: ["Ender Golems guard the Ruined Citadel. They drop Void Cores."]
 			id: "09A369FB6607FE81"
 			optional: true
 			rewards: [

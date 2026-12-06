@@ -17,6 +17,8 @@
 				"On the other side: a whole dimension of sculk, quiet creatures that hunt by sound, and the metal the Warden's armour is made of."
 				""
 				"&7Sneak. Wool muffles footsteps. The Stalker can hear you think."
+				""
+				"&7This chapter was opened by &fThe Heart of the Deep&7 in &fThe Atlas&7."
 			]
 			hide_until_deps_complete: true
 			id: "5004CD1670920A2A"
@@ -63,6 +65,7 @@
 		}
 		{
 			dependencies: ["5004CD1670920A2A"]
+			description: ["Ancient Cities lie deep under the mountains, built around a portal frame that never worked."]
 			id: "794FE0172D244AD8"
 			rewards: [
 				{
@@ -103,6 +106,7 @@
 		}
 		{
 			dependencies: ["794FE0172D244AD8"]
+			description: ["The Warden drops its &eHeart of the Deep&f: the key to the frame."]
 			id: "541F4CDA754F126D"
 			rewards: [
 				{
@@ -192,6 +196,7 @@
 		}
 		{
 			dependencies: ["56DF348B170AD664"]
+			description: ["Step through. Sneak from here on."]
 			id: "3C534E9A0AD22E40"
 			rewards: [
 				{
@@ -589,7 +594,6 @@
 				"1A2ED42EDB65DC78"
 			]
 			description: ["Every biome walked, the sonic boom in your hand and the Warden's armour on your back."]
-			hide_dependency_lines: true
 			id: "60D08BDECD2BA84B"
 			rewards: [
 				{
@@ -628,8 +632,8 @@
 				}
 			]
 			title: "&3&lVoice of the Deep"
-			x: 12.6d
-			y: -1.75d
+			x: 13.25d
+			y: -2.0d
 		}
 	]
 	subtitle: ["Below the bedrock, where the sculk comes from"]

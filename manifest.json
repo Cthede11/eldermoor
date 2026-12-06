@@ -1,6 +1,6 @@
 {
  "pack": "Eldermoor [RPG]",
- "version": "1.7.9",
+ "version": "1.8.0",
  "forge": "47.4.28",
  "minecraft": "1.20.1",
  "files_base": "https://raw.githubusercontent.com/Cthede11/eldermoor/main/files/",
@@ -80,6 +80,7 @@
   "bettervillage-forge-1.20.1-3.3.0-all.jar",
   "blessfulled-0.5.jar",
   "blockui-1.20.1-1.0.190-snapshot.jar",
+  "bloodmagic-1.20.1-3.3.3-45.jar",
   "born_in_chaos_[Forge]1.20.1_1.6.3.jar",
   "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
   "cataclysmiccombat-1.4.jar",
@@ -205,8 +206,8 @@
   },
   {
    "path": "config/advancement_portals-common.toml",
-   "sha1": "5688fc9b5466b83620fac020cc6c021c4d4b4d96",
-   "size": 717
+   "sha1": "73cb4ae2724d75a7172c473085ed50bf20878e7a",
+   "size": 889
   },
   {
    "path": "config/advancementplaques-common.toml",
@@ -960,7 +961,7 @@
   },
   {
    "path": "config/bcc-common.toml",
-   "sha1": "e2fc3b35ec3540f31d385716903069c34b964c42",
+   "sha1": "807050c3e7f160c36992bc5352a351c07e459978",
    "size": 351
   },
   {
@@ -1352,6 +1353,11 @@
    "path": "config/darkdoppelganger-common.toml",
    "sha1": "14b444e02f437926e2a899ccd0e74cc278c074ce",
    "size": 621
+  },
+  {
+   "path": "config/Deep Void Config.toml",
+   "sha1": "2532b7a77c32b549ffd72a78852348f152abb6ec",
+   "size": 12060
   },
   {
    "path": "config/defaultoptions-common.toml",
@@ -1875,308 +1881,323 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/act_i.snbt",
-   "sha1": "fb7a624fa9a571d4229102defed07b3e29b0a582",
-   "size": 33903
+   "sha1": "d77bcfdc231a0a3458b49a4ad1972bdf710662d7",
+   "size": 34790
   },
   {
    "path": "config/ftbquests/quests/chapters/act_ii.snbt",
-   "sha1": "2fcb2abc3262e95a0bebb84316f691c417556290",
-   "size": 30812
+   "sha1": "7ad02616f24342a019a0ebd79670c0ddbb49df73",
+   "size": 31221
   },
   {
    "path": "config/ftbquests/quests/chapters/act_iii.snbt",
-   "sha1": "54a1800d5c53311b66d5c8f302546461751039b0",
-   "size": 40283
+   "sha1": "266be73f0546dc6cb100f5befe8bbb2b4429cac0",
+   "size": 41258
   },
   {
    "path": "config/ftbquests/quests/chapters/act_iv.snbt",
-   "sha1": "f4fd1fd91fb3242db8ec3ba3cbb8403c86ed285d",
-   "size": 37723
+   "sha1": "94e6d005af7a1c4a177c32cfc2bb4031e16dbf4a",
+   "size": 38153
   },
   {
    "path": "config/ftbquests/quests/chapters/ae2.snbt",
-   "sha1": "f00702d7f104140b0fb44de483a3f964ece90963",
-   "size": 84548
+   "sha1": "5868636cb71666c97937534da9ae1d53d875403b",
+   "size": 95050
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/aerial_hell.snbt",
+   "sha1": "0460beadd7176bb4d061a469b47fca73f07fee8b",
+   "size": 18313
   },
   {
    "path": "config/ftbquests/quests/chapters/aether.snbt",
-   "sha1": "ddf0f01bc0c2959317a581c6bd6bef7ae33e28a0",
-   "size": 21691
+   "sha1": "19209d750e0e4b743ea464c172a6906d4fa5623d",
+   "size": 30091
   },
   {
    "path": "config/ftbquests/quests/chapters/alexs_caves.snbt",
-   "sha1": "97870384a145687c08bf29b351b1e45f2613f94b",
-   "size": 24246
+   "sha1": "5eba7ecba091b636fbee9a95c509a76a96f21ce6",
+   "size": 24482
   },
   {
    "path": "config/ftbquests/quests/chapters/apotheosis.snbt",
-   "sha1": "052e993e058711876f807ab8c2a878e3998b6b8a",
-   "size": 88231
+   "sha1": "e9ecb61e1e0f3e6b45650e48563963f0b64c6db7",
+   "size": 88508
   },
   {
    "path": "config/ftbquests/quests/chapters/apprentice.snbt",
-   "sha1": "e1b5bf2f13fb3259ac8caa069f14790839d0db6a",
-   "size": 41051
+   "sha1": "629c12e54ee839c18ef678e28fbf8e6526b944ea",
+   "size": 41137
   },
   {
    "path": "config/ftbquests/quests/chapters/arcanum.snbt",
-   "sha1": "da9c97b003672fa50b67be974a601946560fd3c7",
-   "size": 14998
+   "sha1": "25736d9b239418b9fd4d52b632d5f66177aff84e",
+   "size": 16400
   },
   {
    "path": "config/ftbquests/quests/chapters/archery.snbt",
-   "sha1": "88d67cc49ce12865a99d261c13c7d8d6e0235f0a",
-   "size": 38697
+   "sha1": "4027a9a79ea8a6a2a373a7fb0dd234d25156f9b6",
+   "size": 40715
   },
   {
    "path": "config/ftbquests/quests/chapters/armory.snbt",
-   "sha1": "06af36030fcaf510f7cb3bd2b39358a37799833e",
-   "size": 37998
+   "sha1": "262309bca2bce4703a7459b91f8f80d2ba6791ff",
+   "size": 38165
   },
   {
    "path": "config/ftbquests/quests/chapters/ars.snbt",
-   "sha1": "056319adbceb0d2aef1bb481ccb31242e3bdf0f4",
-   "size": 70970
+   "sha1": "03c0a01fd310da7758cc5784a8a991fbc1b4d3a6",
+   "size": 71854
   },
   {
    "path": "config/ftbquests/quests/chapters/atlas.snbt",
-   "sha1": "9a4be2a785c096e4646484fad237b98098122002",
-   "size": 10038
+   "sha1": "dcd66d313605431b0f579e6ef6c880ea5083a7c8",
+   "size": 14206
   },
   {
    "path": "config/ftbquests/quests/chapters/blood_magic.snbt",
-   "sha1": "301bf61b1f1172b028e22a33833fabdd73a0bc2e",
-   "size": 40257
+   "sha1": "c393eae74738e25139518f838b6dda9f4b7e36e7",
+   "size": 40535
   },
   {
    "path": "config/ftbquests/quests/chapters/blue_skies.snbt",
-   "sha1": "af6d9ea230fb2a4047d3f4a3545b1656cc2b883b",
-   "size": 20307
+   "sha1": "6bb46b58eb3b945837f93203d4501b9e1e2507fa",
+   "size": 20543
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/bumblezone.snbt",
+   "sha1": "6442a768f25e938d0cae79f215f8ac0bc773b53a",
+   "size": 19261
   },
   {
    "path": "config/ftbquests/quests/chapters/colony_defense.snbt",
-   "sha1": "46df0ce53edb9f630750730c2ef47b000f7dc4d6",
-   "size": 29857
+   "sha1": "90d8046400461a51bf9d55a830f3e54d94ef8cb7",
+   "size": 30012
   },
   {
    "path": "config/ftbquests/quests/chapters/colony_founding.snbt",
-   "sha1": "77d93a84d2d4b50d66e9125e88f0c720a13386b2",
-   "size": 29787
+   "sha1": "cda70ea8810682aca7754422754ac19ada4aa0c0",
+   "size": 30215
   },
   {
    "path": "config/ftbquests/quests/chapters/colony_working.snbt",
-   "sha1": "d7076739ac1b17b94eed1becca14c9fdde6b9594",
-   "size": 40004
+   "sha1": "848e672d17a5200b605bd7d5923174a3e8cb0e30",
+   "size": 40167
   },
   {
    "path": "config/ftbquests/quests/chapters/computers.snbt",
-   "sha1": "95016b4eb4b9dcf2ecf58ca087b168d9c43980c3",
-   "size": 18239
+   "sha1": "e1a41de80f956cc697d6f4255778ffe5e302455c",
+   "size": 18317
   },
   {
    "path": "config/ftbquests/quests/chapters/create.snbt",
-   "sha1": "31cfecdba378d97b5de7df2a2462b66ca766df06",
-   "size": 95471
+   "sha1": "0c793b30e025535b482f43c1b140e4a800fd4702",
+   "size": 95547
   },
   {
    "path": "config/ftbquests/quests/chapters/create_plus.snbt",
-   "sha1": "20144618953d0a9ffdd3c0afbd5f24b68ab3bb7a",
-   "size": 24601
+   "sha1": "257270d542f3ca9fe8f4ac238cdd79e7c78d7973",
+   "size": 24681
   },
   {
    "path": "config/ftbquests/quests/chapters/crossroads.snbt",
-   "sha1": "6a6483dd5674418860be75add9a7f840565fc908",
-   "size": 30480
+   "sha1": "24a17c021fba71740819baf004654cb9a615a152",
+   "size": 31944
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/deep_void.snbt",
+   "sha1": "133491adf581cbbdb46bda89e1aeb98ff8022b31",
+   "size": 19462
   },
   {
    "path": "config/ftbquests/quests/chapters/delve.snbt",
-   "sha1": "58dfd6776b016842ba923620abe79da8174f23a5",
-   "size": 24574
+   "sha1": "8d2c270b11745301a7d2903f55e99bae6938a73c",
+   "size": 24650
   },
   {
    "path": "config/ftbquests/quests/chapters/draconic.snbt",
-   "sha1": "f1dc94a929cc73c488af40be55d4b20cc13d09e0",
-   "size": 29167
+   "sha1": "6e9a17caceb0a36c33cbae500b19969a62e2398e",
+   "size": 29244
   },
   {
    "path": "config/ftbquests/quests/chapters/eidolon.snbt",
-   "sha1": "f22cf641c6e0e480c612695c71762372911b6e86",
-   "size": 37609
+   "sha1": "c8dad67438d092ab068fdcb56e38d544e63bdba9",
+   "size": 37833
   },
   {
    "path": "config/ftbquests/quests/chapters/embers.snbt",
-   "sha1": "96bf097b7daba84752d9348c262562d44636900c",
-   "size": 24778
+   "sha1": "4d8e95e41451d6cc662b1663aa3b4e5801babf79",
+   "size": 24858
   },
   {
    "path": "config/ftbquests/quests/chapters/enigmatic.snbt",
-   "sha1": "af04a4778ba86214a06e28fde7b114116167900c",
-   "size": 37584
+   "sha1": "275c7f6bced5487cf00fa85a605437b1ccef8a09",
+   "size": 37744
   },
   {
    "path": "config/ftbquests/quests/chapters/epilogue.snbt",
-   "sha1": "c61d7a6e397ee6321813925d20a2f18c92e217be",
-   "size": 5640
+   "sha1": "c0bc063eafe07b0afc0b1bba83791cbb73804b14",
+   "size": 5906
   },
   {
    "path": "config/ftbquests/quests/chapters/first_days.snbt",
-   "sha1": "e5a58f0f5fdc271fdd64657afa35f38e0928b012",
-   "size": 29490
+   "sha1": "bc79f83087caec90e277d24a0227bf2562ca907c",
+   "size": 29870
   },
   {
    "path": "config/ftbquests/quests/chapters/forbidden.snbt",
-   "sha1": "a8b767e37f6bf0d2a1d70b93e31642daf1bbbceb",
-   "size": 24535
+   "sha1": "672638a02e0b7c994ac6db868b2d8377cf59199f",
+   "size": 24751
   },
   {
    "path": "config/ftbquests/quests/chapters/goety.snbt",
-   "sha1": "7c9871bae66a3554b4e1019fbde348b6f4c113a7",
-   "size": 51472
+   "sha1": "0320a8974c1b13d7aeeef0016b84ce60bef67fc5",
+   "size": 51558
   },
   {
    "path": "config/ftbquests/quests/chapters/grudges.snbt",
-   "sha1": "9e841654cfa7036fe95ff7fd8d12847370cf3206",
-   "size": 27183
+   "sha1": "6168ef35fc4d51db87f25c93ee8edb9a8e5c4dd8",
+   "size": 27242
   },
   {
    "path": "config/ftbquests/quests/chapters/guide.snbt",
-   "sha1": "35073a0687e726724684fe194a524824da21df40",
-   "size": 22622
+   "sha1": "107e767076f029a6057fb3e9e6f8e61071ac6ad5",
+   "size": 22715
   },
   {
    "path": "config/ftbquests/quests/chapters/harder_world.snbt",
-   "sha1": "c10ae21bfb07a98840b18037e97390056fe82028",
-   "size": 23356
+   "sha1": "75169ef404f31b4733d894f3aa2dfeb10a1251f8",
+   "size": 23487
   },
   {
    "path": "config/ftbquests/quests/chapters/home.snbt",
-   "sha1": "7b79bf2b2a977a8190d851f27adcab6c66aea7dc",
-   "size": 24655
+   "sha1": "b25a97eaee62520dcee24e550ab5aa684cb45247",
+   "size": 24731
   },
   {
    "path": "config/ftbquests/quests/chapters/immersive.snbt",
-   "sha1": "098e10db5e0a44874d1c1723c0e6803fe9908020",
-   "size": 57407
+   "sha1": "fb5479556ec64f89828d3988d93018a72c1be8d2",
+   "size": 57665
   },
   {
    "path": "config/ftbquests/quests/chapters/infinity.snbt",
-   "sha1": "627eb57b4c03c8e6ff800c6d919e74a3478b6ca1",
-   "size": 23606
+   "sha1": "23aaaee7b7f1cca36b71bfd8ef78ec048a4e2137",
+   "size": 23962
   },
   {
    "path": "config/ftbquests/quests/chapters/irons.snbt",
-   "sha1": "5bb55936bed386b62201ed09a276cb550d0596c7",
-   "size": 77365
+   "sha1": "9c70c0aedd3ec8a0fa37d0f67e3fdb8997cd7b11",
+   "size": 77552
   },
   {
    "path": "config/ftbquests/quests/chapters/kitchen.snbt",
-   "sha1": "38c0b4a2c050320cd92896ab26a6189804b0f7dc",
-   "size": 61207
+   "sha1": "fe80b4a01f2cde4c11c19c76343219dc47ca472b",
+   "size": 61283
   },
   {
    "path": "config/ftbquests/quests/chapters/legendary_arms.snbt",
-   "sha1": "137ad3a47b6314968884d4b5922e9909b64200b2",
-   "size": 39226
+   "sha1": "f1a583c0a1a8fede4506107195c23d6c07c2b500",
+   "size": 39365
   },
   {
    "path": "config/ftbquests/quests/chapters/logistics.snbt",
-   "sha1": "7c4e7773a3e96614d2617a4a3a58277a31ba038f",
-   "size": 18550
+   "sha1": "771d37b80be0fc31aef96bbfd0cb6b9efafe9ce7",
+   "size": 18628
   },
   {
    "path": "config/ftbquests/quests/chapters/lord_spellbooks.snbt",
-   "sha1": "60c13a4a9ef0c49b0757896d60863e645eff4907",
-   "size": 34250
+   "sha1": "9b309b51b075bb39a21e246c84fb85bba997626c",
+   "size": 34354
   },
   {
    "path": "config/ftbquests/quests/chapters/malum.snbt",
-   "sha1": "257bfeb4104528b31340db6908f4abe52c77187a",
-   "size": 26252
+   "sha1": "3420791dcf29ef3bd49cc0b4d96c98a99bb911eb",
+   "size": 26302
   },
   {
    "path": "config/ftbquests/quests/chapters/mana_artifice.snbt",
-   "sha1": "c387efcdc72f1f50accbede3cacdbf724c23bff3",
-   "size": 27583
+   "sha1": "2ea13b2309d8fc9283b5b4d57a35b8e9264e1e83",
+   "size": 29383
   },
   {
    "path": "config/ftbquests/quests/chapters/mekanism.snbt",
-   "sha1": "55703ff8f3044f65c2ff3ac4f4165f21fb2e30e8",
-   "size": 88963
+   "sha1": "81a35a6a275ba22d6a94517fdb28888b3ac73a12",
+   "size": 89176
   },
   {
    "path": "config/ftbquests/quests/chapters/merchant.snbt",
-   "sha1": "45547368b3ea6eec47a6da3659073aa8bcde0714",
-   "size": 26581
+   "sha1": "33abc2daacd40dceb84caae9f0f7900a50994797",
+   "size": 26663
   },
   {
    "path": "config/ftbquests/quests/chapters/otherside.snbt",
-   "sha1": "5f727bd6491289ad1ed8aca708fb555937bfdca3",
-   "size": 13386
+   "sha1": "8a40678d3423951db9edd91549d1133031c1494d",
+   "size": 13693
   },
   {
    "path": "config/ftbquests/quests/chapters/pneumatic.snbt",
-   "sha1": "eaa0ca70ae6d9c07278a3e8aa7615f2a30cff42e",
-   "size": 50001
+   "sha1": "70a3e9a5c987868be38efb6a71fa1ee558390028",
+   "size": 50219
   },
   {
    "path": "config/ftbquests/quests/chapters/powah.snbt",
-   "sha1": "3140b38a763f07c4cf4f7a5b82fc4c4c5941aa0c",
-   "size": 89051
+   "sha1": "48a52a05b0dcc0b07623d75dea60a6889f511295",
+   "size": 89280
   },
   {
    "path": "config/ftbquests/quests/chapters/reforge.snbt",
-   "sha1": "66f2a20e969db62b308dbe5e2229484675cd47f3",
-   "size": 5676
+   "sha1": "498a75897eb549a3bc77c05d1bf73107163cc5b6",
+   "size": 5759
   },
   {
    "path": "config/ftbquests/quests/chapters/relics.snbt",
-   "sha1": "38a1ad99e74de04f08dc1080d5a423cdef0a0c84",
-   "size": 29397
+   "sha1": "d2b6d07ce38edd05ee562742b342c56ae242f352",
+   "size": 29484
   },
   {
    "path": "config/ftbquests/quests/chapters/siege.snbt",
-   "sha1": "f0e0b8479afc6af8ec391e1b826127620b38f1ea",
-   "size": 23398
+   "sha1": "783b0fac1fc2825597b13a6cbc60e3800a975fa6",
+   "size": 23443
   },
   {
    "path": "config/ftbquests/quests/chapters/sins.snbt",
-   "sha1": "e6e7e7782a9e44c1048a77d4371ccdef3c9faa4e",
-   "size": 15942
+   "sha1": "610397c1564ea121f0ddb611bb88b567c48f0b61",
+   "size": 16413
   },
   {
    "path": "config/ftbquests/quests/chapters/slayer.snbt",
-   "sha1": "6062a1432914d09e83d3c5d582e864b558eb2787",
-   "size": 27801
+   "sha1": "75cd0a0deffe126a8368f1f7b4606561b501ae09",
+   "size": 27953
   },
   {
    "path": "config/ftbquests/quests/chapters/sparks.snbt",
-   "sha1": "49401073166f9d2fa9d1ca0acca9c97efc49a027",
-   "size": 10986
+   "sha1": "8181931e2c5f6fedf3ab8079b05f13e8f89e4169",
+   "size": 11145
   },
   {
    "path": "config/ftbquests/quests/chapters/storage.snbt",
-   "sha1": "bb54dea8ce1aa317bfcf00de4e29c14b8897d1df",
-   "size": 42916
+   "sha1": "469e49491f92f6fa861e69258eaf3920a604de01",
+   "size": 43215
   },
   {
    "path": "config/ftbquests/quests/chapters/tetra.snbt",
-   "sha1": "d1c435a3dd48e8290da096971e25c10582241573",
-   "size": 30696
+   "sha1": "62ea32d05394427c97d2ee3ee38b9c61a3e883c1",
+   "size": 30774
   },
   {
    "path": "config/ftbquests/quests/chapters/tinkers.snbt",
-   "sha1": "0ff4659c3ce0ae7d64897e4ae8564e8f7c2e9f82",
-   "size": 32502
+   "sha1": "da5e2ff9755756108bcb9a581d6e134f59a9b828",
+   "size": 34921
   },
   {
    "path": "config/ftbquests/quests/chapters/wild_legends.snbt",
-   "sha1": "6aa93291854b931f50e790736fca33409e47a07c",
-   "size": 65172
+   "sha1": "3a8fa63e2017b761321571dd157d34f4c71ae75f",
+   "size": 66831
   },
   {
    "path": "config/ftbquests/quests/chapters/workshop.snbt",
-   "sha1": "c4a3be27f4a05624eb7a99f32ad28be463fa2883",
-   "size": 31512
+   "sha1": "e6e43ccfa3a34fd39c48e6dde3da02df2984f4d3",
+   "size": 32989
   },
   {
    "path": "config/ftbquests/quests/data.snbt",
@@ -2525,8 +2546,8 @@
   },
   {
    "path": "config/incontrol/spawn.json",
-   "sha1": "a358d3172d588322676ff7c1d79c3b9becf8dc1b",
-   "size": 8491
+   "sha1": "9a6bb34e9e0a64cdc149ed6bb89f264d3fdb3c4b",
+   "size": 11309
   },
   {
    "path": "config/incontrol/spawner.json",
@@ -2855,8 +2876,8 @@
   },
   {
    "path": "config/majruszsdifficulty.json",
-   "sha1": "5279d5f746bd79e843dbf2d9a075db9748315855",
-   "size": 24951
+   "sha1": "88d1f8d19e9482c86916924f7a2343ce0c60c39c",
+   "size": 25665
   },
   {
    "path": "config/mantle-client.toml",
@@ -2865,8 +2886,8 @@
   },
   {
    "path": "config/mastery-common.toml",
-   "sha1": "dd5f2d9667981ce9b399bdd4f27d240107e58e74",
-   "size": 820
+   "sha1": "52603d88df0390627e4852db12c12c8a72ea44ab",
+   "size": 1206
   },
   {
    "path": "config/Mekanism/additions.toml",
@@ -3022,6 +3043,11 @@
    "path": "config/notenoughanimations.json",
    "sha1": "a47b02b417ae52eb8b3fc7141d16901e44798155",
    "size": 1388
+  },
+  {
+   "path": "config/nowheel.json",
+   "sha1": "1f3d5fe25b63599d45f9394d9b7d365d40a8fd43",
+   "size": 112
   },
   {
    "path": "config/nyfsquiver-client.toml",
@@ -3187,6 +3213,11 @@
    "path": "config/paxi/datapacks/eldermoor_fixes/data/eldermoor/forge/biome_modifier/remove_butcher_house_features.json",
    "sha1": "605b888c93583e6ab49fa19dcc87b86499d47167",
    "size": 148
+  },
+  {
+   "path": "config/paxi/datapacks/eldermoor_fixes/data/eldermoor/forge/biome_modifier/sons_of_sins_spawns.json",
+   "sha1": "3b66f4178cc3b00cb1c0af166f948855d93b9ee4",
+   "size": 785
   },
   {
    "path": "config/paxi/datapacks/eldermoor_fixes/data/eldermoor/tags/worldgen/biome/has_structure/butcher_house.json",
@@ -6705,13 +6736,13 @@
   },
   {
    "path": "config/servercore/config.yml",
-   "sha1": "8285da27cdfa7e1c02b6678b8723cc6e372efb52",
-   "size": 10566
+   "sha1": "0cd5e8473baabcf6087e19165a4b1654022e3212",
+   "size": 8229
   },
   {
    "path": "config/servercore/optimizations.yml",
-   "sha1": "d0c0d5a96f32b856fbd1a8f80dd538b2c87c65ac",
-   "size": 1204
+   "sha1": "eb6e3ff08a3537847345492f2d4c57235b65e6ec",
+   "size": 1203
   },
   {
    "path": "config/shouldersurfing-client.toml",
@@ -7529,6 +7560,41 @@
    "size": 342
   },
   {
+   "path": "kubejs/data/advanced_ae/recipes/quantum_boots.json",
+   "sha1": "9d65c36c93e28f070b426bc7a661ee0eb40ed4b4",
+   "size": 389
+  },
+  {
+   "path": "kubejs/data/advanced_ae/recipes/quantum_chest.json",
+   "sha1": "8d8f9788da61ba001c99b5a9e38c88a8bc7b3425",
+   "size": 399
+  },
+  {
+   "path": "kubejs/data/advanced_ae/recipes/quantum_helmet.json",
+   "sha1": "b413ebaba70596fb777f57a7426c7074affffdf9",
+   "size": 391
+  },
+  {
+   "path": "kubejs/data/advanced_ae/recipes/quantum_leggings.json",
+   "sha1": "aeb11c4c0c8ef805a04397306066126fe934c11b",
+   "size": 395
+  },
+  {
+   "path": "kubejs/data/apotheosis/rarities/common.json",
+   "sha1": "b96700ccbccbdd5c15c01d99ad37fb3f4b42e184",
+   "size": 265
+  },
+  {
+   "path": "kubejs/data/apotheosis/rarities/rare.json",
+   "sha1": "8f8e2feff086a7f2e6697d5b8243b9874b2a1903",
+   "size": 504
+  },
+  {
+   "path": "kubejs/data/apotheosis/rarities/uncommon.json",
+   "sha1": "9a692aaa300b0b00fd12abc8f7ecacfea0bde31c",
+   "size": 312
+  },
+  {
    "path": "kubejs/data/avaritia/recipes/infinity_catalyst.json",
    "sha1": "92fea4088ba501a61bd61f034b3f8c64ac9e1120",
    "size": 1104
@@ -7820,8 +7886,8 @@
   },
   {
    "path": "kubejs/server_scripts/deny_recipes.js",
-   "sha1": "acb880010f034ebf8018bdb0de3e2b549ad44018",
-   "size": 5796
+   "sha1": "0bb1aa5b418af1c1e43bcb21f4b23d59fe7b3782",
+   "size": 6100
   },
   {
    "path": "kubejs/server_scripts/eldermoor_goetyiron.js",
@@ -7884,6 +7950,12 @@
    "asset": "v1.7.1/4c80e2058dcdfa4aa1aab52add7a3a7026dfe3db.jar"
   },
   {
+   "path": "mods/AdvancedAE-1.3.6-1.20.1.jar",
+   "sha1": "d8d9612c37a6cece6cd885f33e52c1489467a13f",
+   "size": 2486306,
+   "asset": "v1.8.0/d8d9612c37a6cece6cd885f33e52c1489467a13f.jar"
+  },
+  {
    "path": "mods/AdvancedPeripherals-1.20.1-0.7.48r.jar",
    "sha1": "c93aa2998b54775dc4859f00530d04965b5c5dd1",
    "size": 885438,
@@ -7908,10 +7980,34 @@
    "asset": "v1.7.1/1a546af04844677542b6914191783c7de15364fc.jar"
   },
   {
+   "path": "mods/aeinfinitybooster-forge-2.1.2+mc1.20.1.jar",
+   "sha1": "450f27d4892f9e0b82df135be728acfa437812ba",
+   "size": 41907,
+   "asset": "v1.8.0/450f27d4892f9e0b82df135be728acfa437812ba.jar"
+  },
+  {
+   "path": "mods/aerialhell-0.7.9_forge1.20.1.jar",
+   "sha1": "eccb19486572a03730c8245cfc87870a9cad402d",
+   "size": 75164746,
+   "asset": "v1.8.0/eccb19486572a03730c8245cfc87870a9cad402d.jar"
+  },
+  {
+   "path": "mods/aeroblender-1.20.1-1.0.1-neoforge.jar",
+   "sha1": "98e6a2a4c312f2aae0eb674ea5a923037378c7da",
+   "size": 21641,
+   "asset": "v1.8.0/98e6a2a4c312f2aae0eb674ea5a923037378c7da.jar"
+  },
+  {
    "path": "mods/aether-1.20.1-1.5.2-neoforge.jar",
    "sha1": "fb6af601028e399016271bc166fd1de888680de7",
    "size": 39746319,
    "asset": "v1.7.1/fb6af601028e399016271bc166fd1de888680de7.jar"
+  },
+  {
+   "path": "mods/aether-redux-2.0.19-1.20.1-neoforge.jar",
+   "sha1": "d9ea324cc1503d769d07e23742dbfeab01fda7ea",
+   "size": 29448522,
+   "asset": "v1.8.0/d9ea324cc1503d769d07e23742dbfeab01fda7ea.jar"
   },
   {
    "path": "mods/AetherVillages-1.20.1-1.0.7-forge.jar",
@@ -7998,10 +8094,28 @@
    "asset": "v1.7.1/8b37889d94b6c1ae5cd31ddde379a1c323c3c501.jar"
   },
   {
+   "path": "mods/appliedcreate-1.20.1-1.1.6.jar",
+   "sha1": "ba1ef07b79920e9f2c7e0cce049e4d3a8fc02c4a",
+   "size": 365373,
+   "asset": "v1.8.0/ba1ef07b79920e9f2c7e0cce049e4d3a8fc02c4a.jar"
+  },
+  {
    "path": "mods/appliedenergistics2-forge-15.4.12.jar",
    "sha1": "4e81984691e35c729880a11f72deb52dcc74d41f",
    "size": 8501298,
    "asset": "v1.7.1/4e81984691e35c729880a11f72deb52dcc74d41f.jar"
+  },
+  {
+   "path": "mods/AppliedFlux-1.20-1.3.7-forge.jar",
+   "sha1": "806d240997d5bb90099e2b501d1b2d41d0963abf",
+   "size": 252283,
+   "asset": "v1.8.0/806d240997d5bb90099e2b501d1b2d41d0963abf.jar"
+  },
+  {
+   "path": "mods/appliedpneumatics-1.20.1-forge-1.0.8.jar",
+   "sha1": "ddcfeb1a4cf2c2f07601516d0c1cfdd8f9c5a796",
+   "size": 451972,
+   "asset": "v1.8.0/ddcfeb1a4cf2c2f07601516d0c1cfdd8f9c5a796.jar"
   },
   {
    "path": "mods/apprentice_codex-1.0.1+mc1.20.1.jar",
@@ -8032,6 +8146,12 @@
    "sha1": "47eb5a14e912eca35817c3de7f9877a59c4712d9",
    "size": 544410,
    "asset": "v1.7.1/47eb5a14e912eca35817c3de7f9877a59c4712d9.jar"
+  },
+  {
+   "path": "mods/ars-mekanica-forge-1.20.1-1.3.0.jar",
+   "sha1": "2993e9d02fa496a8575228979538b4910fcbda49",
+   "size": 48429,
+   "asset": "v1.8.0/2993e9d02fa496a8575228979538b4910fcbda49.jar"
   },
   {
    "path": "mods/ars_additions-1.20.1-1.6.7.jar",
@@ -8148,6 +8268,12 @@
    "asset": "v1.7.1/74eec3644288d57ad1c64fff2551ca82d0b959c0.jar"
   },
   {
+   "path": "mods/betterp2p-1.5.0-forge.jar",
+   "sha1": "ee1a5e156b230474db0a57ce78174fcb1cd351e2",
+   "size": 262299,
+   "asset": "v1.8.0/ee1a5e156b230474db0a57ce78174fcb1cd351e2.jar"
+  },
+  {
    "path": "mods/betterparagliders-0.6.0-1.20.1.jar",
    "sha1": "7355858dc488ce7b646deff0c9f2ff8f1706fcda",
    "size": 36387,
@@ -8196,10 +8322,16 @@
    "asset": "v1.7.1/7081dc1fa98a0d5a86f7f2e125a367f923a5ee52.jar"
   },
   {
-   "path": "mods/bloodmagic-1.20.1-3.3.3-45.jar",
-   "sha1": "ec15dfd15a8b9f3ebb05038038f92c79ff5ceb02",
-   "size": 14419429,
-   "asset": "v1.7.1/ec15dfd15a8b9f3ebb05038038f92c79ff5ceb02.jar"
+   "path": "mods/Blood-Smeltery-1.20.1-1.2.1b.jar",
+   "sha1": "745a082ea5320937b418ed7d263ab5b33fbfb1ce",
+   "size": 430724,
+   "asset": "v1.8.0/745a082ea5320937b418ed7d263ab5b33fbfb1ce.jar"
+  },
+  {
+   "path": "mods/BloodMagic-1.18-1.20.1-3.3.8-50.jar",
+   "sha1": "2b5380bcfebcd475c3389c73cc45e0000692a76a",
+   "size": 15079434,
+   "asset": "v1.8.0/2b5380bcfebcd475c3389c73cc45e0000692a76a.jar"
   },
   {
    "path": "mods/blue_skies-1.20.1-1.3.31.jar",
@@ -8430,6 +8562,12 @@
    "asset": "v1.7.1/e9426c921b5c3c43ed90bf1d8faea8a307c0bc8d.jar"
   },
   {
+   "path": "mods/constructs_casting-2.2.5.jar",
+   "sha1": "da5153cf4dc1e202968456e0e263e98484015572",
+   "size": 2001758,
+   "asset": "v1.8.0/da5153cf4dc1e202968456e0e263e98484015572.jar"
+  },
+  {
    "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
    "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd",
    "size": 115280,
@@ -8494,6 +8632,12 @@
    "sha1": "066572eef380c5d3d34138110cf0c70c55c487bd",
    "size": 638327,
    "asset": "v1.7.1/066572eef380c5d3d34138110cf0c70c55c487bd.jar"
+  },
+  {
+   "path": "mods/create_magics-2.0.0-1.20.1.jar",
+   "sha1": "8bfa950de906ed31403fc50b84bd7d7a9a1f58c5",
+   "size": 54167,
+   "asset": "v1.8.0/8bfa950de906ed31403fc50b84bd7d7a9a1f58c5.jar"
   },
   {
    "path": "mods/create_wizardry-1.20.1-0.4.2.jar",
@@ -8578,6 +8722,12 @@
    "sha1": "10263d3e99807662ff065edce0e470fe62e84b30",
    "size": 573928,
    "asset": "v1.7.1/10263d3e99807662ff065edce0e470fe62e84b30.jar"
+  },
+  {
+   "path": "mods/deep_aether-1.20.1-1.1.7.jar",
+   "sha1": "3f0240c6ae68eb55a16173d22c06689e78442f06",
+   "size": 40503987,
+   "asset": "v1.8.0/3f0240c6ae68eb55a16173d22c06689e78442f06.jar"
   },
   {
    "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
@@ -8688,10 +8838,10 @@
    "asset": "v1.7.1/323054485b7d511da2dfa7db71276f44794d1d24.jar"
   },
   {
-   "path": "mods/eldermoor_tweaks-1.0.5.jar",
-   "sha1": "72fdc79a34f48f535ff889213bb86d61798325f6",
-   "size": 14616,
-   "asset": "v1.7.8/72fdc79a34f48f535ff889213bb86d61798325f6.jar"
+   "path": "mods/eldermoor_tweaks-1.0.11.jar",
+   "sha1": "becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5",
+   "size": 55699,
+   "asset": "v1.8.0/becd5b1b83f1c25f4cd2dca3a5cafd33da884ab5.jar"
   },
   {
    "path": "mods/elenaidodge2-1.1.jar",
@@ -9439,9 +9589,9 @@
   },
   {
    "path": "mods/mastery-1.1.6.jar",
-   "sha1": "1f091e98de6a59d368a4d850e29fa09f074cca50",
-   "size": 393110,
-   "asset": "v1.7.9/1f091e98de6a59d368a4d850e29fa09f074cca50.jar"
+   "sha1": "c9b8a93cf57ed76f3f725345027cc1665bf9afc7",
+   "size": 393225,
+   "asset": "v1.8.0/c9b8a93cf57ed76f3f725345027cc1665bf9afc7.jar"
   },
   {
    "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
@@ -9676,6 +9826,12 @@
    "sha1": "94b051bda7fd0e7f8e8b119db779d3a9c8730f80",
    "size": 1872910,
    "asset": "v1.7.1/94b051bda7fd0e7f8e8b119db779d3a9c8730f80.jar"
+  },
+  {
+   "path": "mods/nowheel-2.1.1+1.20.1forge.jar",
+   "sha1": "f94b655c8aad2f8c62c64e5bec3ba01742842e84",
+   "size": 86856,
+   "asset": "v1.8.0/f94b655c8aad2f8c62c64e5bec3ba01742842e84.jar"
   },
   {
    "path": "mods/nyfsquiver-1.20.1-forge-1.0.1.jar",
@@ -9990,6 +10146,12 @@
    "asset": "v1.7.1/ad93f99d46714c46aaa6a4409aeca506e9fcac99.jar"
   },
   {
+   "path": "mods/schematicenergistics-1.20.1-1.5.6-forge.jar",
+   "sha1": "fb96de6b5668ff710eda907c89fc19e894a901ae",
+   "size": 228900,
+   "asset": "v1.8.0/fb96de6b5668ff710eda907c89fc19e894a901ae.jar"
+  },
+  {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
    "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
    "size": 77732,
@@ -10296,6 +10458,18 @@
    "asset": "v1.7.1/3c2ee629afe860d5d91b754fe09e3823ab975744.jar"
   },
   {
+   "path": "mods/the_bumblezone-7.20.1+1.20.1-forge.jar",
+   "sha1": "dc051b118e9dc431fda11907b096d8b4fd94a7f7",
+   "size": 83315287,
+   "asset": "v1.8.0/dc051b118e9dc431fda11907b096d8b4fd94a7f7.jar"
+  },
+  {
+   "path": "mods/the_deep_void-1.99.5-forge-1.20.1.jar",
+   "sha1": "f9e2950c6564e509af549458a398a23d2cc5a488",
+   "size": 59499806,
+   "asset": "v1.8.0/f9e2950c6564e509af549458a398a23d2cc5a488.jar"
+  },
+  {
    "path": "mods/Tiered-1.20.1-6.0.8-Forge-curiosfix.jar",
    "sha1": "190535d321a7cb71816fdd51e36db84532ef34a3",
    "size": 262811,
@@ -10596,8 +10770,8 @@
   },
   {
    "path": "resourcepacks/Eldermoor Lite Textures.zip",
-   "sha1": "1cf645aa8f68bf2eb916ffc537911bd08ad04991",
-   "size": 13286625
+   "sha1": "0446a373019f40d92842992cd749d1f14194b5b5",
+   "size": 13994509
   },
   {
    "path": "resourcepacks/EmbellishedStone-1.20.1-1.0.0.zip",

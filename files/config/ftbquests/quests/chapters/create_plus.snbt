@@ -23,6 +23,8 @@
 				"&eCreate Jetpack&f - flight, on backtank air."
 				""
 				"Hold &eW&f over any of their items for Ponder, just like Create itself."
+				""
+				"&7This chapter was opened by &fBrass Casing&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "36CDCFE3AA7F3387"

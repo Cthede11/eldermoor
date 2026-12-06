@@ -15,6 +15,8 @@
 				"&5Cataclysm: Spellbooks&f binds the eight Cataclysm lords' power into spellbooks, mage armour and weapons. Each lord's drops make its own set; look them up in JEI."
 				""
 				"&2Magic from the East&f brings two schools of its own, &eSpirit&f and &eSymmetry&f, worked with jade from deep underground. Its shrines and houses stand in the overworld."
+				""
+				"&7This chapter was opened by &fJade&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "6C6F8263E31D8C9E"
@@ -434,6 +436,7 @@
 				""
 				"&7Needs Act III."
 			]
+			hide_until_deps_visible: true
 			id: "39D8654F18038421"
 			rewards: [
 				{

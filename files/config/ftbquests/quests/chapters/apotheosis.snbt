@@ -21,6 +21,8 @@
 				"&9Spawners&f can be picked up with Silk Touch and tuned with everyday items."
 				""
 				"Its guide is the &eApothic Chronicle&f, and JEI shows every infusion, modifier and table recipe."
+				""
+				"&7This chapter was opened by &fThe Table&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "261766B32625B301"
@@ -150,7 +152,11 @@
 		}
 		{
 			dependencies: ["313DD976E085082D"]
-			description: ["Fifteen ordinary bookshelves around the table still reach level 30. Apotheosis's own shelves are how you go past it."]
+			description: [
+				"Fifteen ordinary bookshelves around the table still reach level 30. Apotheosis's own shelves are how you go past it."
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads)."
+			]
 			id: "279696FA9CC14792"
 			rewards: [
 				{
@@ -686,6 +692,10 @@
 			dependencies: [
 				"2651CBC0DA06758F"
 				"7C3F29673DCF8B02"
+			]
+			description: [
+				""
+				"&7Also counts towards &fMagus&7 (The Crossroads)."
 			]
 			id: "46BB7EC961AD8955"
 			rewards: [
@@ -1328,7 +1338,6 @@
 				"0DEA41452AE5A43E"
 			]
 			description: ["Enchant an item while having max Eterna and Arcana, but 0% Quanta."]
-			hide_dependency_lines: true
 			id: "0B80DAB10A85100D"
 			rewards: [
 				{
@@ -1369,8 +1378,8 @@
 				}
 			]
 			title: "Stable Power"
-			x: 31.53d
-			y: -15.19d
+			x: 31.05d
+			y: -20.5d
 		}
 		{
 			dependencies: [
@@ -4116,7 +4125,11 @@
 				"59B27ADADFED78D3"
 				"25C7E9C52F1EF6CD"
 			]
-			description: ["Level 100 enchantments on mythic gear, studded with gems, and a spawner that answers to you. You have ascended."]
+			description: [
+				"Level 100 enchantments on mythic gear, studded with gems, and a spawner that answers to you. You have ascended."
+				""
+				"&7Also counts towards &fArchmage&7 (The Crossroads)."
+			]
 			id: "4308AFA920AE113E"
 			rewards: [
 				{

@@ -15,6 +15,8 @@
 				"A colony really shines once citizens craft things for you. Crafter huts are taught recipes: open the hut -> &eRecipes&f -> &eTeach Recipe&f and lay it out like a crafting grid."
 				""
 				"With a Warehouse and Couriers, crafters request ingredients and deliver results automatically. Builders then request doors, planks, bricks and glass straight from them."
+				""
+				"&7This chapter was opened by &fThe Town Hall&7 in &fFounding a Colony&7."
 			]
 			hide_until_deps_complete: true
 			id: "243BFEECB44BBAA2"
@@ -1817,7 +1819,11 @@
 				"24B31F406F46D315"
 				"2964B607ED7BEF31"
 			]
-			description: ["Your colony feeds, clothes, equips and educates itself. You are free to adventure knowing home takes care of itself."]
+			description: [
+				"Your colony feeds, clothes, equips and educates itself. You are free to adventure knowing home takes care of itself."
+				""
+				"&7Also counts towards &fLord Mayor&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "32B21F62C5D1D2DA"
 			rewards: [

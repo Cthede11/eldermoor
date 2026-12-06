@@ -17,6 +17,8 @@
 				"Most of this mod is &ecurios&f: rings, charms and scrolls worn in their own slots. Open them from the button beside your inventory."
 				""
 				"Many pieces are found, not crafted. The rows on this page are collections: take them in any order."
+				""
+				"&7This chapter was opened by &fThe Acknowledgment&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "3140B91A73A3F6EA"
@@ -1535,7 +1537,11 @@
 				"1C62389F0222C567"
 				"4427B39646D16442"
 			]
-			description: ["Any four of: the Ring of Ender, the Pearl of the Void, Grace of the Creator, the Enchantment Transposer, Etherium armour, the Astral Breaker."]
+			description: [
+				"Any four of: the Ring of Ender, the Pearl of the Void, Grace of the Creator, the Enchantment Transposer, Etherium armour, the Astral Breaker."
+				""
+				"&7Also counts towards &fArchmage&7 (The Crossroads)."
+			]
 			hide_dependency_lines: true
 			id: "70F29AA0BB3FD62D"
 			min_required_dependencies: 4

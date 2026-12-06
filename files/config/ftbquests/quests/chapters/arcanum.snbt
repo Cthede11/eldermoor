@@ -7,7 +7,92 @@
 	id: "1D40C787B496DA04"
 	images: [ ]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40A2028166ED110C"
+			linked_quest: "6FCD43C29A71A6D8"
+			x: 7.25d
+			y: -4.0d
+		}
+		{
+			id: "3D3F67438E2BC152"
+			linked_quest: "63F9B9B0307E25BA"
+			x: 6.0d
+			y: 4.25d
+		}
+		{
+			id: "05BF7AC4B8CCDD26"
+			linked_quest: "41C69551E233AA7F"
+			x: 11.6d
+			y: -3.75d
+		}
+		{
+			id: "0B7D9D58500E7DE0"
+			linked_quest: "3140B91A73A3F6EA"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "1DFC72B92DE6CFE9"
+			linked_quest: "7CE95385238A21CE"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "31800C4DB09AE742"
+			linked_quest: "16F14EB23C4151FB"
+			x: 11.6d
+			y: 2.25d
+		}
+		{
+			id: "56420D6A1A281064"
+			linked_quest: "12DE933BA69E4A2D"
+			x: 11.6d
+			y: 0.25d
+		}
+		{
+			id: "191511D775468E82"
+			linked_quest: "22E915027B067A51"
+			x: 11.6d
+			y: -1.75d
+		}
+		{
+			id: "6E35C732BEC1C5FF"
+			linked_quest: "261766B32625B301"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "370EB05BBA62FD26"
+			linked_quest: "5D24D999FA88CF7F"
+			x: 17.2d
+			y: 3.0d
+		}
+		{
+			id: "032C20A741DA9C82"
+			linked_quest: "5FD0DDCC81E7297A"
+			x: 17.2d
+			y: 1.0d
+		}
+		{
+			id: "466EB43E4375983D"
+			linked_quest: "6C6F8263E31D8C9E"
+			x: 17.2d
+			y: -3.0d
+		}
+		{
+			id: "0DC613E183CBABD3"
+			linked_quest: "1DEB8DE1652F0E11"
+			x: 17.2d
+			y: -1.0d
+		}
+		{
+			id: "12F769B960AA8540"
+			linked_quest: "1CA140D4D8DE97A4"
+			x: 11.6d
+			y: -5.25d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["3189889F0814B72A"]
@@ -18,6 +103,8 @@
 				""
 				"The first row can be opened on your first day. The second row asks for a little blood, in one sense or another."
 				"The third row is the darkest: necromancy, torn spirits and the lords' own grimoires."
+				""
+				"&7This chapter was opened by &fPath of the Mage&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "55068A22ABDD4995"
@@ -106,7 +193,7 @@
 				}
 			]
 			title: "&bArcane Essence"
-			x: 2.5d
+			x: 4.0d
 			y: -4.0d
 		}
 		{
@@ -154,7 +241,7 @@
 				}
 			]
 			title: "&dThe Table"
-			x: 2.5d
+			x: 4.0d
 			y: -2.0d
 		}
 		{
@@ -199,7 +286,7 @@
 				}
 			]
 			title: "&bThe Acknowledgment"
-			x: 2.5d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -244,7 +331,7 @@
 				}
 			]
 			title: "&eSomething in a Chest"
-			x: 2.5d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
@@ -289,7 +376,7 @@
 				}
 			]
 			title: "&5The Codex"
-			x: 2.5d
+			x: 4.0d
 			y: 4.0d
 		}
 		{
@@ -336,7 +423,7 @@
 				}
 			]
 			title: "&cArcane Crystals"
-			x: 6.0d
+			x: 9.6d
 			y: -3.0d
 		}
 		{
@@ -382,7 +469,7 @@
 				}
 			]
 			title: "&9Vinteum"
-			x: 6.0d
+			x: 9.6d
 			y: -1.0d
 		}
 		{
@@ -427,7 +514,7 @@
 				}
 			]
 			title: "&4The Dagger"
-			x: 6.0d
+			x: 9.6d
 			y: 1.0d
 		}
 		{
@@ -472,7 +559,7 @@
 				}
 			]
 			title: "&cA Bloody Bone"
-			x: 6.0d
+			x: 9.6d
 			y: 3.0d
 		}
 		{
@@ -518,7 +605,7 @@
 				}
 			]
 			title: "&dJade"
-			x: 9.5d
+			x: 15.2d
 			y: -3.0d
 		}
 		{
@@ -563,7 +650,7 @@
 				}
 			]
 			title: "&5A Crude Scythe"
-			x: 9.5d
+			x: 15.2d
 			y: 1.0d
 		}
 		{
@@ -611,7 +698,7 @@
 				}
 			]
 			title: "&4The Totem of Roots"
-			x: 9.5d
+			x: 15.2d
 			y: 3.0d
 		}
 		{
@@ -656,7 +743,7 @@
 				}
 			]
 			title: "&bA Worn Notebook"
-			x: 9.5d
+			x: 15.2d
 			y: -1.0d
 		}
 		{
@@ -704,7 +791,7 @@
 				}
 			]
 			title: "&eA Spellbook in Hand"
-			x: 6.0d
+			x: 9.6d
 			y: -5.0d
 		}
 	]

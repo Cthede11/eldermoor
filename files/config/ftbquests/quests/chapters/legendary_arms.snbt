@@ -17,6 +17,8 @@
 				"&bSoulslike Weaponry&f - moonlight blades, trick weapons that change shape, guns, and weapons made from the souls of the Sleepless lords (Act IV)."
 				"&eCelestisynth&f - eight celestial weapons, each with its own skill. They start with a Celestial Core from the Starlit Factory."
 				"&3Cataclysm&f - Scylla's storm weapons."
+				""
+				"&7This chapter was opened by &fThe Hero Evolved&7 in &fAct II - The Hero Evolves&7."
 			]
 			hide_until_deps_complete: true
 			id: "00719670D2A5F3A1"
@@ -507,7 +509,7 @@
 					type: "advancement"
 				}
 			]
-			title: "or pvp boss"
+			title: "Reject the Withering"
 			x: 6.2d
 			y: 0.0d
 		}
@@ -1376,6 +1378,7 @@
 				"&7Dropped by: &fCindaria, Clawdian, Drowned Host, Hippocamtus and others"
 				"&7Dropped by: &fScylla"
 			]
+			hide_until_deps_visible: true
 			id: "2559ECA07070C75A"
 			rewards: [
 				{

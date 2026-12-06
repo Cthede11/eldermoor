@@ -15,6 +15,8 @@
 				"Kill a living thing with a scythe and its &dspirits&f fall out with its drops. Malum is the craft of what to do with them."
 				""
 				"The Encyclopedia Arcana is the whole manual; read it as you go."
+				""
+				"&7This chapter was opened by &fA Crude Scythe&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "5FD0DDCC81E7297A"
@@ -787,7 +789,6 @@
 				"0438D6F909323D83"
 			]
 			description: ["Malignant armour, the Weight of Worlds and a staff that burns spirits."]
-			hide_dependency_lines: true
 			id: "149E2EE97C457941"
 			rewards: [
 				{
@@ -826,8 +827,8 @@
 				}
 			]
 			title: "&5&lSpiritwalker"
-			x: 35.1d
-			y: -1.5d
+			x: 34.25d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5FD0DDCC81E7297A"]

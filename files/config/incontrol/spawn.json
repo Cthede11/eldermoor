@@ -4,15 +4,39 @@
 			"aquamirae:captain_cornelia"
 		],
 		"healthmultiply": 6.0,
-		"damagemultiply": 3.0,
+		"damagemultiply": 5.0,
 		"when": "onjoin"
 	},
 	{
 		"mob": [
 			"aquamirae:maze_mother"
 		],
-		"healthmultiply": 5.0,
+		"healthmultiply": 8.0,
+		"damagemultiply": 3.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"eeeabsmobs:corpse_warlock"
+		],
+		"healthmultiply": 3.0,
 		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"eeeabsmobs:nameless_guardian"
+		],
+		"healthmultiply": 2.0,
+		"damagemultiply": 1.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"legendary_monsters:posessed_paladin"
+		],
+		"healthmultiply": 4.0,
+		"damagemultiply": 1.5,
 		"when": "onjoin"
 	},
 	{
@@ -45,11 +69,26 @@
 	},
 	{
 		"mob": [
+			"alexscaves:forsaken"
+		],
+		"healthmultiply": 5.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
 			"mowziesmobs:frostmaw",
-			"mowziesmobs:umvuthi",
 			"mowziesmobs:sculptor"
 		],
 		"healthmultiply": 5.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"mowziesmobs:umvuthi"
+		],
+		"healthmultiply": 7.0,
 		"damagemultiply": 2.0,
 		"when": "onjoin"
 	},
@@ -63,12 +102,19 @@
 	},
 	{
 		"mob": [
-			"meetyourfight:swampjaw",
 			"meetyourfight:bellringer",
 			"meetyourfight:dame_fortuna"
 		],
 		"healthmultiply": 5.0,
 		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"meetyourfight:swampjaw"
+		],
+		"healthmultiply": 8.0,
+		"damagemultiply": 2.5,
 		"when": "onjoin"
 	},
 	{
@@ -81,12 +127,33 @@
 	},
 	{
 		"mob": [
-			"goety:crone",
-			"goety:minister",
-			"goety:vizier",
-			"goety:skull_lord"
+			"goety:vizier"
 		],
 		"healthmultiply": 4.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"goety:crone"
+		],
+		"healthmultiply": 6.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"goety:skull_lord"
+		],
+		"healthmultiply": 6.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"goety:minister"
+		],
+		"healthmultiply": 8.0,
 		"damagemultiply": 2.0,
 		"when": "onjoin"
 	},
@@ -96,15 +163,29 @@
 			"legendary_monsters:cloud_golem",
 			"legendary_monsters:frostbitten_golem",
 			"legendary_monsters:overgrown_colossus",
-			"legendary_monsters:withered_abomination",
 			"legendary_monsters:skeletosaurus",
 			"legendary_monsters:lava_eater",
-			"legendary_monsters:warped_fungussus",
-			"legendary_monsters:shulker_mimic",
-			"legendary_monsters:endersent",
 			"legendary_monsters:dune_sentinel"
 		],
 		"healthmultiply": 4.0,
+		"damagemultiply": 1.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"legendary_monsters:warped_fungussus",
+			"legendary_monsters:shulker_mimic"
+		],
+		"healthmultiply": 6.0,
+		"damagemultiply": 1.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"legendary_monsters:withered_abomination",
+			"legendary_monsters:endersent"
+		],
+		"healthmultiply": 6.0,
 		"damagemultiply": 1.5,
 		"when": "onjoin"
 	},
@@ -173,8 +254,8 @@
 			"soulsweapons:draugr_boss",
 			"soulsweapons:night_shade"
 		],
-		"healthmultiply": 8.0,
-		"damagemultiply": 2.5,
+		"healthmultiply": 12.0,
+		"damagemultiply": 3.0,
 		"when": "onjoin"
 	},
 	{
@@ -199,10 +280,17 @@
 	},
 	{
 		"mob": [
-			"goety:heresiarch",
+			"goety:heresiarch"
+		],
+		"healthmultiply": 25.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
 			"goety:wither_necromancer"
 		],
-		"healthmultiply": 6.0,
+		"healthmultiply": 12.0,
 		"damagemultiply": 2.0,
 		"when": "onjoin"
 	},
@@ -210,8 +298,8 @@
 		"mob": [
 			"goety:ender_keeper"
 		],
-		"healthmultiply": 8.0,
-		"damagemultiply": 2.5,
+		"healthmultiply": 14.0,
+		"damagemultiply": 3.0,
 		"when": "onjoin"
 	},
 	{
@@ -234,7 +322,7 @@
 		"mob": [
 			"deeperdarker:stalker"
 		],
-		"healthmultiply": 5.0,
+		"healthmultiply": 10.0,
 		"damagemultiply": 2.0,
 		"when": "onjoin"
 	},
@@ -244,6 +332,104 @@
 		],
 		"healthmultiply": 3.0,
 		"damagemultiply": 1.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"deep_aether:eots_controller"
+		],
+		"healthmultiply": 8.0,
+		"damagemultiply": 1.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_bumblezone:cosmic_crystal_entity"
+		],
+		"healthmultiply": 20.0,
+		"damagemultiply": 1.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"aerialhell:mud_cycle_mage"
+		],
+		"healthmultiply": 10.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"aerialhell:lunatic_priest"
+		],
+		"healthmultiply": 5.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"aerialhell:lilith"
+		],
+		"healthmultiply": 7.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"aerialhell:chained_god"
+		],
+		"healthmultiply": 4.0,
+		"damagemultiply": 2.0,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:apostle_boss"
+		],
+		"healthmultiply": 8.0,
+		"damagemultiply": 2.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:weaver_of_souls_boss"
+		],
+		"healthmultiply": 10.0,
+		"damagemultiply": 2.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:primordial_bone_crawler",
+			"the_deep_void:false_hydra"
+		],
+		"healthmultiply": 8.0,
+		"damagemultiply": 2.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:misanthropic_hivemind"
+		],
+		"healthmultiply": 10.0,
+		"damagemultiply": 2.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:hive_watcher"
+		],
+		"healthmultiply": 8.0,
+		"damagemultiply": 2.5,
+		"when": "onjoin"
+	},
+	{
+		"mob": [
+			"the_deep_void:executioner",
+			"the_deep_void:flail_executioner"
+		],
+		"healthmultiply": 10.0,
+		"damagemultiply": 2.5,
 		"when": "onjoin"
 	},
 	{

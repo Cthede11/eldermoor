@@ -7,7 +7,50 @@
 	id: "0FF4F4100F2124D4"
 	images: [ ]
 	order_index: 8
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "46CCAFC4C9B45523"
+			linked_quest: "1216F4E37AE32586"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			id: "4111E450F08176DB"
+			linked_quest: "5E49212A2D433A91"
+			x: 10.8d
+			y: 1.5d
+		}
+		{
+			id: "313ECD97024DE939"
+			linked_quest: "6DBCC890656CD1A3"
+			x: 6.0d
+			y: 4.25d
+		}
+		{
+			id: "46452CF6D9F6E3EE"
+			linked_quest: "5004CD1670920A2A"
+			x: 10.8d
+			y: 3.5d
+		}
+		{
+			id: "7573D11AF553CB5E"
+			linked_quest: "208DC626231953FF"
+			x: -2.25d
+			y: 0.25d
+		}
+		{
+			id: "3FE28BABD9BAA2A0"
+			linked_quest: "5E4E8B37666D6656"
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			id: "62BDA1772A5BB9CF"
+			linked_quest: "06BE1B2A94FD0D06"
+			x: 10.8d
+			y: 5.5d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["077D1686E85C6E51"]
@@ -15,6 +58,8 @@
 				"The top row is the craft of travelling. The gears below are &edoors&f: do what one asks and a new realm's chapter appears."
 				""
 				"The Twilight Forest, the Nether and the End belong to the main story - look in the &cActs&f."
+				""
+				"&7This chapter was opened by &fPath of the Explorer&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "375EFE9AE5CEDE1D"
@@ -103,7 +148,7 @@
 				}
 			]
 			title: "Finding Things"
-			x: 2.5d
+			x: 4.0d
 			y: -2.0d
 		}
 		{
@@ -140,7 +185,7 @@
 				}
 			]
 			title: "A Network"
-			x: 4.0d
+			x: 6.4d
 			y: -2.0d
 		}
 		{
@@ -181,7 +226,7 @@
 				}
 			]
 			title: "By Sea"
-			x: 5.5d
+			x: 8.8d
 			y: -2.0d
 		}
 		{
@@ -220,7 +265,7 @@
 				}
 			]
 			title: "A Long Walk"
-			x: 7.0d
+			x: 11.2d
 			y: -2.0d
 		}
 		{
@@ -270,7 +315,7 @@
 				}
 			]
 			title: "Never Lost"
-			x: 8.5d
+			x: 13.6d
 			y: -2.0d
 		}
 		{
@@ -320,7 +365,7 @@
 				}
 			]
 			title: "&bThe Night Lich's Key"
-			x: 2.5d
+			x: 4.0d
 			y: 1.5d
 		}
 		{
@@ -370,7 +415,7 @@
 				}
 			]
 			title: "&bThe Debris Key"
-			x: 5.5d
+			x: 8.8d
 			y: 1.5d
 		}
 		{
@@ -415,7 +460,7 @@
 				}
 			]
 			title: "&2A Stone Tablet"
-			x: 2.5d
+			x: 4.0d
 			y: 3.5d
 		}
 		{
@@ -460,8 +505,154 @@
 				}
 			]
 			title: "&3The Heart of the Deep"
-			x: 5.5d
+			x: 8.8d
 			y: 3.5d
+		}
+		{
+			dependencies: ["375EFE9AE5CEDE1D"]
+			description: [
+				"Bees remember the Nether's heat. Once you have stood in it, an ender pearl thrown at a bee nest or beehive takes you inside, into a whole dimension of comb and honey."
+				""
+				"&eOpens the chapter: &eThe Bumblezone"
+			]
+			icon: "minecraft:bee_nest"
+			id: "2BEF76CF205453E5"
+			rewards: [
+				{
+					id: "1D3F5314F4447C83"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 3
+					id: "73CC6B3537B60BA7"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "26259CF701F74E83"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Opens The Bumblezone"
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
+					icon: "minecraft:flint_and_steel"
+					id: "4881D4C98792BD1C"
+					title: "We Need to Go Deeper"
+					type: "advancement"
+				}
+			]
+			title: "&eA Humming Hive"
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["375EFE9AE5CEDE1D"]
+			description: [
+				"With the Ender Dragon dead, the Stellar Portal answers: a frame of &eStellar Portal Frame&f blocks from Stellar Debris (deep underground), lit with a &eStellar Lighter&f."
+				""
+				"&eOpens the chapter: &dAerial Hell"
+			]
+			icon: "aerialhell:stellar_portal_frame_block"
+			id: "7AC561D728D373FE"
+			rewards: [
+				{
+					id: "7AB4C86DC35AADA0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 3
+					id: "796832B0D420D6BE"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "6ECB3738E81C3869"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Opens Aerial Hell"
+			tasks: [
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					icon: "minecraft:dragon_head"
+					id: "48A4B11859D6B1D2"
+					title: "Free the End"
+					type: "advancement"
+				}
+			]
+			title: "&dThe Dragon's Sky"
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2AEEBC98551617C9"]
+			description: [
+				"Ignis burned a hole in the world. Since it fell, anyone who drops below the Overworld's bedrock - through &eCrumbling Bedrock&f, or the hole at 0, 0 - lands in the Deep Void instead of dying."
+				""
+				"&cBefore Ignis, the void is still the void."
+				""
+				"&eOpens the chapter: &8The Deep Void"
+			]
+			icon: "the_deep_void:crumbling_bedrock"
+			id: "1DABF6057EE52F33"
+			rewards: [
+				{
+					id: "7C593B3D3CAB3FD9"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 3
+					id: "68077FDF37CA23D2"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					command: "/mastery xp @s exploration 35"
+					elevate_perms: true
+					icon: "minecraft:compass"
+					id: "5F727EFA4DA11A3F"
+					silent: true
+					title: "+35 Exploration experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Opens The Deep Void"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					icon: "cataclysm:bulwark_of_the_flame"
+					id: "2D44EC5E6574C3E0"
+					title: "The Extinguished Fire"
+					type: "advancement"
+				}
+			]
+			title: "&8The Fire Under the Bedrock"
+			x: 8.8d
+			y: 5.5d
 		}
 	]
 	subtitle: ["How to travel far, and four worlds to travel to"]

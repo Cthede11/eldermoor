@@ -17,6 +17,8 @@
 				"Two numbers matter. &eSpeed&f is how fast it turns. &eStress&f is how much the source can carry before everything stops."
 				""
 				"Hold &eW&f while hovering any Create item (Ponder) to watch it being built and used. It is the best manual in the game."
+				""
+				"&7This chapter was opened by &fRotation&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "5BAE3649E3F55F78"

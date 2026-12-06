@@ -15,6 +15,8 @@
 				"Blood Magic trades &clife&f for power. Craft a &6Sacrificial Knife&f and a &6Blood Altar&f, stand next to the altar and right-click the knife. One heart = 200 LP in the altar."
 				""
 				"It hurts. Keep food, or a regeneration source, nearby. &7(The knife will not kill you... usually.)"
+				""
+				"&7This chapter was opened by &fThe Dagger&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "12DE933BA69E4A2D"
@@ -350,6 +352,8 @@
 				"Place &e8 Blank Runes&f in a ring one block below the altar. The Divination Sigil confirms the tier."
 				""
 				"Then make an &6Apprentice Blood Orb&f (block of redstone, 5,000 LP)."
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads)."
 			]
 			id: "16242048190E101C"
 			rewards: [
@@ -986,6 +990,8 @@
 				"Another ring of 28 runes and four tall pillars capped with &eBloodstone&f large bricks. Master Blood Orb: 40,000 LP on a Weak Blood Shard."
 				"&7&fImbued Slate&7 - Made at: &fBlood Altar &7from &fReinforced Slate"
 				"&7&fMaster Blood Orb&7 - Made at: &fBlood Altar &7from &fWeak Blood Shard"
+				""
+				"&7Also counts towards &fMagus&7 (The Crossroads)."
 			]
 			id: "783ED61705E95A76"
 			rewards: [
@@ -1179,7 +1185,11 @@
 				"606F15CF67E1BE54"
 				"5F7F523B8465DBD8"
 			]
-			description: ["A five-tier altar, rituals humming and armour that knows you better than you do. Blood Magic: mastered."]
+			description: [
+				"A five-tier altar, rituals humming and armour that knows you better than you do. Blood Magic: mastered."
+				""
+				"&7Also counts towards &fArchmage&7 (The Crossroads)."
+			]
 			id: "4E39D14798C34D5A"
 			rewards: [
 				{

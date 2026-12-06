@@ -17,6 +17,8 @@
 				"The Codex is the whole manual and it is good. Read the chapter before you build the thing."
 				""
 				"Two currencies matter: &esouls&f, taken from the undead, and &ereputation&f with the dark god or the light one, earned by prayer."
+				""
+				"&7This chapter was opened by &fThe Codex&7 in &fThe Arcanum&7."
 			]
 			hide_until_deps_complete: true
 			id: "63F9B9B0307E25BA"
@@ -1307,6 +1309,10 @@
 				"507FECEF6FA91E48"
 				"1CD0E9ED562742FF"
 				"2FC27227DFC8704A"
+			]
+			description: [
+				""
+				"&7Also counts towards &fAdept&7 (The Crossroads), &fMagus&7 (The Crossroads) and &fArchmage&7 (The Crossroads)."
 			]
 			hide_dependency_lines: true
 			id: "110333CF530DE9BA"

@@ -7,7 +7,32 @@
 	id: "7C7EBC131873CCE9"
 	images: [ ]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "7D0D58CC8DF1357C"
+			linked_quest: "2803A5163716A6D6"
+			x: 31.5d
+			y: 0.88d
+		}
+		{
+			id: "3355DA0825204D8F"
+			linked_quest: "31CC77A0829F99A9"
+			x: 31.5d
+			y: -0.62d
+		}
+		{
+			id: "2E6A59F42220DCDC"
+			linked_quest: "4C3D2328CB128969"
+			x: 31.5d
+			y: 2.38d
+		}
+		{
+			id: "59292A804A722058"
+			linked_quest: "79A042FB70FB1B89"
+			x: 32.75d
+			y: -0.12d
+		}
+	]
 	quests: [
 		{
 			description: [

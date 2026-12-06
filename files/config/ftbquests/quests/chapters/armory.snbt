@@ -17,6 +17,8 @@
 				"Nothing here is locked behind skill levels - if you can make it or find it, you can wield it. Your &6skill trees&f (press ,) add the edge on top."
 				""
 				"&eBetter Combat&f gives every weapon type its own reach, speed and combo. Two-handers sweep, daggers flurry, spears poke from afar."
+				""
+				"&7This chapter was opened by &fPath of the Warrior&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "26766DCCDE3B2C7E"
@@ -1296,7 +1298,11 @@
 				"080EBFCAE2EC764E"
 				"6E7DE818D398ACAD"
 			]
-			description: ["Complete &atwo&f of: a full plate harness, a runic weapon, a Divine set. You know your way around an armoury."]
+			description: [
+				"Complete &atwo&f of: a full plate harness, a runic weapon, a Divine set. You know your way around an armoury."
+				""
+				"&7Also counts towards &fMan-at-Arms&7 (The Crossroads)."
+			]
 			id: "4ED70C028E50D89C"
 			min_required_dependencies: 2
 			rewards: [

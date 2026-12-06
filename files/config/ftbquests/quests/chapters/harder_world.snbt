@@ -22,6 +22,8 @@
 				"Each stage makes monsters tougher (&c+50% health and +35% damage&f in Expert, &5+100% and +70%&f in Master, &6+150% and +100%&f in Legend), unlocks new enemies and tricks, and raises the rewards: more experience and a chance of doubled loot."
 				""
 				"There is no going back. Talk to your friends before somebody lights that portal."
+				""
+				"&7This chapter was opened by &fThe World Fights Back&7 in &fThe Traveller's Guide&7."
 			]
 			hide_until_deps_complete: true
 			id: "453621F5B9157CAE"
@@ -949,6 +951,7 @@
 				""
 				"This is the stage Act IV is fought in. There is nothing after it."
 			]
+			hide_until_deps_visible: true
 			id: "47EBBB39C8611799"
 			rewards: [
 				{

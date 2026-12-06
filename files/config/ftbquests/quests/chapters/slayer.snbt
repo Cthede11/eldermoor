@@ -15,6 +15,8 @@
 				"Somebody has to keep the roads clear, and somebody is willing to pay."
 				""
 				"Each row is a line of work. Contracts get harder, and better paid, from left to right."
+				""
+				"&7This chapter was opened by &fPath of the Warrior&7 in &fThe Crossroads&7."
 			]
 			hide_until_deps_complete: true
 			id: "72107CE1C72F8BEE"
@@ -1119,6 +1121,7 @@
 		}
 		{
 			dependencies: ["7BAE2F92BAD791E2"]
+			description: ["The last sin. Kill one of seven villagers standing in Blood to wake it."]
 			id: "0FAA36B07010E048"
 			rewards: [
 				{
@@ -1150,7 +1153,6 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "The last sin."
 			tasks: [
 				{
 					entity: "sons_of_sins:blud"

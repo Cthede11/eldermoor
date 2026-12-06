@@ -17,6 +17,8 @@
 				"Embers is brass-and-soot machinery that runs on &6Ember&f instead of FE - beamed through the air between emitters and receivers. Nothing else in the pack works like it."
 				""
 				"The &6Ancient Codex&f is the manual. The &6Tinker Hammer&f links and rotates everything."
+				""
+				"&7This chapter was opened by &fDwarven Fire&7 in &fThe Workshop&7."
 			]
 			hide_until_deps_complete: true
 			id: "1F9023F13D94A5A8"
